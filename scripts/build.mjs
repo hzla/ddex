@@ -147,6 +147,27 @@ function renderIndexHtml(manifest, runtimeConfig) {
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <link rel="stylesheet" href="https://play.pokemonshowdown.com/style/font-awesome.css" />
     <link rel="stylesheet" href="${manifest.app}" />
+    <script>
+      (function () {
+        /* Gen 5 interface: on unless switched off. ?gen5ui=1|0 (saved unless embedded) wins, then the saved choice. */
+        try {
+          var params = new URLSearchParams(window.location.search || "");
+          var explicit = params.get("gen5ui");
+          var saved = null;
+          try { saved = localStorage.getItem("gen5ui"); } catch (error) {}
+          var embeddedValue = params.get("embedded");
+          var embedded = params.has("embedded") && !/^(?:0|false|off|no)$/i.test(String(embeddedValue || "").trim());
+          if (explicit === "1" || explicit === "0") {
+            saved = explicit;
+            /* The calc's embedded dex follows the calc's look without changing the saved choice. */
+            if (!embedded) {
+              try { localStorage.setItem("gen5ui", explicit); } catch (error) {}
+            }
+          }
+          if (saved !== "0") document.documentElement.classList.add("gen5ui");
+        } catch (error) {}
+      })();
+    </script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-26211653-3"></script>
     <script>
       window.dataLayer = window.dataLayer || [];

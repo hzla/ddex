@@ -1,0 +1,1153 @@
+/* Gen 5 interface: the dex in the same style as the calc's Unova UI.
+   Everything here is scoped to html.gen5ui, which the head script sets unless
+   ?gen5ui=0 or the saved choice (More > Gen 5 interface) turns it off.
+   Assets live in theme/gen5/; paths are written from /assets/ so they work both
+   from the built chunk and from theme/ in development. */
+
+@font-face { font-family: "G5 Menlo"; font-weight: 100 650; font-display: swap; src: local("Menlo-Regular"), local("Menlo Regular"), url("../theme/gen5/fonts/dejavu-sans-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "G5 Menlo"; font-weight: 651 1000; font-display: swap; src: local("Menlo-Bold"), local("Menlo Bold"), url("../theme/gen5/fonts/dejavu-sans-mono-latin-700-normal.woff2") format("woff2"); }
+
+html.gen5ui {
+  --g5-black: #181818;
+  --g5-ground: #202020;
+  --g5-panel: #282828;
+  --g5-raised: #303030;
+  --g5-edge: #484848;
+  --g5-text: #f0f0f8;
+  --g5-soft: #d8d8e0;
+  --g5-label: #c4c4d0;
+  --g5-muted: #a0a0a0;
+  --g5-fight: #f82018;
+  --g5-bag: #f8c828;
+  --g5-mon: #70d830;
+  --g5-run: #20a0f8;
+  --g5-menu: #393950;
+  --g5-menu-edge: #9c9cac;
+  --g5-menu-on: #275988;
+  --g5-menu-on-edge: #b3cdd5;
+  --g5-selected: #74dbe5;
+  --g5-up: #ff8a80;
+  --g5-down: #8cc0f0;
+  --g5-font: "G5 Menlo", Menlo, "DejaVu Sans Mono", monospace;
+  --g5-hex: polygon(var(--cut, 7px) 0, calc(100% - var(--cut, 7px)) 0, 100% 50%, calc(100% - var(--cut, 7px)) 100%, var(--cut, 7px) 100%, 0 50%);
+  --g5-hex-face: polygon(calc(var(--cut, 7px) - 1px) 0, calc(100% - var(--cut, 7px) + 1px) 0, 100% 50%, calc(100% - var(--cut, 7px) + 1px) 100%, calc(var(--cut, 7px) - 1px) 100%, 0 50%);
+}
+
+/* ---------- Ground and panes ---------- */
+html.gen5ui,
+html.gen5ui body,
+html.gen5ui.ddex-fixed-layout,
+html.gen5ui.ddex-fixed-layout body.ddex-fixed-layout {
+  background: var(--g5-ground) url("../theme/gen5/ui/grid-ground.svg");
+}
+
+html.gen5ui.ddex-fixed-layout .ddex-slot > .pfx-panel {
+  border: 2px solid var(--g5-black);
+  border-radius: 0;
+  background: var(--g5-panel);
+}
+
+html.gen5ui.ddex-fixed-layout .pfx-body,
+html.gen5ui.ddex-fixed-layout h2.pfx-body,
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel form.pokedex,
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .results {
+  background: var(--g5-panel);
+}
+
+html.gen5ui :focus-visible {
+  outline: 2px solid var(--g5-text);
+  outline-offset: 2px;
+}
+
+/* ---------- Sidebar chrome: title bar, section folders, search field ---------- */
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel {
+  container: ddexside / inline-size;
+}
+
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .pfx-body {
+  padding: 0 10px 12px;
+  gap: 10px;
+}
+
+/* Section colours from the BW2 battle menu: Pokémon green, Fight red, Bag yellow, Run blue. */
+html.gen5ui .ddex-sidebar-panel form.pokedex {
+  --sec: var(--g5-menu-on-edge);
+  --sec-tx: var(--g5-selected);
+  --sec-hatch: url("../theme/gen5/ui/hatch-grey.svg");
+  margin: 0 -10px;
+  padding: 0 10px 8px;
+  font-family: var(--g5-font);
+}
+html.gen5ui .ddex-sidebar-panel form.pokedex:has(.tabbar .button.cur[value="pokemon/"]) {
+  --sec: var(--g5-mon);
+  --sec-tx: #9be86a;
+  --sec-hatch: url("../theme/gen5/ui/hatch-green.svg");
+}
+html.gen5ui .ddex-sidebar-panel form.pokedex:has(.tabbar .button.cur[value="moves/"]) {
+  --sec: var(--g5-fight);
+  --sec-tx: var(--g5-up);
+  --sec-hatch: url("../theme/gen5/ui/hatch-red.svg");
+}
+html.gen5ui .ddex-sidebar-panel form.pokedex:has(.tabbar .button.cur[value="encounters/"]) {
+  --sec: var(--g5-run);
+  --sec-tx: var(--g5-down);
+  --sec-hatch: url("../theme/gen5/ui/hatch-blue.svg");
+}
+html.gen5ui .ddex-sidebar-panel form.pokedex:has(.tabbar .button.cur[value="more/"]) {
+  --sec: var(--g5-bag);
+  --sec-tx: var(--g5-bag);
+  --sec-hatch: url("../theme/gen5/ui/hatch-yellow.svg");
+}
+
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .pokedex h1#dex-title,
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .pokedex.aboveresults h1#dex-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 36px;
+  margin: 0 -10px;
+  padding: 0 12px;
+  border-bottom: 2px solid var(--g5-text);
+  background: var(--g5-black);
+  font: 600 15px/1.25 var(--g5-font);
+  text-align: left;
+}
+html.gen5ui .ddex-sidebar-panel h1#dex-title a {
+  overflow: hidden;
+  color: var(--g5-text);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+html.gen5ui .ddex-sidebar-panel h1#dex-title::after {
+  content: "";
+  flex: none;
+  width: 40px;
+  height: 16px;
+  margin-left: auto;
+  background: var(--sec-hatch);
+}
+
+/* Folder tabs, as in the calc */
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .tabbar,
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .tabbar.centered {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  align-items: flex-end;
+  width: auto;
+  margin: 0 -10px !important;
+  padding: 8px 0 0 12px;
+  box-shadow: inset 0 -2px 0 var(--sec);
+  list-style: none;
+  text-align: left;
+}
+html.gen5ui .ddex-sidebar-panel .tabbar li,
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .tabbar .ddex-more-tab {
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .tabbar .button,
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .tabbar .button:hover,
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .tabbar .button:active {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  margin: 0 -10px 0 0;
+  padding: 0 26px 0 14px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: #5a5a5a;
+  color: #a7a7b0;
+  font: 600 15px/1 var(--g5-font);
+  text-decoration: none;
+  text-shadow: none;
+  white-space: nowrap;
+  cursor: pointer;
+  clip-path: polygon(0 100%, 0 0, calc(100% - 14px) 0, 100% 100%);
+}
+html.gen5ui .ddex-sidebar-panel .tabbar .button::before {
+  content: "";
+  position: absolute;
+  inset: 2px 2px 0;
+  z-index: -1;
+  background: linear-gradient(162deg, #1c1c1c 64%, #2b2b2b 64%);
+  clip-path: polygon(0 100%, 0 0, calc(100% - 13px) 0, calc(100% - 1px) 100%);
+}
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .tabbar .button:hover {
+  color: var(--g5-text);
+}
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .tabbar .button.cur,
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .tabbar .button.cur:hover {
+  z-index: 20;
+  height: 37px;
+  margin-bottom: -2px;
+  background: var(--sec);
+  color: var(--sec-tx);
+}
+html.gen5ui .ddex-sidebar-panel .tabbar .button.cur::before {
+  background: var(--g5-ground);
+}
+@container ddexside (max-width: 399.98px) {
+  html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .tabbar,
+  html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .tabbar.centered {
+    padding-left: 8px;
+  }
+  html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .tabbar .button,
+  html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .tabbar .button:hover,
+  html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .tabbar .button:active {
+    height: 30px;
+    padding: 0 18px 0 10px;
+    font-size: 13px;
+  }
+  html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .tabbar .button.cur,
+  html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .tabbar .button.cur:hover {
+    height: 34px;
+  }
+}
+
+/* Search field: a framed well with a magnifier */
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .searchboxwrapper {
+  margin: 10px 0 0;
+}
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .searchbox {
+  height: 40px;
+  padding-left: 34px;
+  border: 2px solid var(--g5-edge);
+  border-radius: 0;
+  background: var(--g5-black) url("../theme/gen5/ui/search.svg") no-repeat 11px center / 16px 16px;
+  color: var(--g5-text);
+  font: 400 14px/36px var(--g5-font);
+}
+html.gen5ui .ddex-sidebar-panel .searchbox::placeholder {
+  color: #8a8a94;
+}
+html.gen5ui .ddex-sidebar-panel .searchbox:focus {
+  border-color: var(--g5-menu-on-edge);
+  outline: none;
+}
+html.gen5ui .ddex-sidebar-panel .searchboxwrapper:has(.searchbox-filters) .searchbox {
+  background-image: none;
+}
+html.gen5ui .ddex-sidebar-panel .searchbox-filters {
+  top: 50%;
+  left: 6px;
+  display: flex;
+  gap: 4px;
+  transform: translateY(-50%);
+}
+html.gen5ui .searchboxwrapper .filter {
+  height: 24px;
+  padding: 0 7px;
+  border: 2px solid var(--g5-menu-on-edge);
+  border-radius: 0;
+  background: var(--g5-menu-on);
+  color: var(--g5-text);
+  font: 600 12px/20px var(--g5-font);
+}
+html.gen5ui .searchboxwrapper .filter.noclear,
+html.gen5ui .searchboxwrapper .filter.noclear:hover {
+  border-color: var(--g5-edge);
+  background: var(--g5-raised);
+  color: var(--g5-label);
+}
+html.gen5ui .searchboxwrapper .filter i {
+  color: var(--g5-label);
+}
+
+/* ---------- Buttons in the sidebar: the calc's hexagonal command button ---------- */
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .ddex-more-actions .button,
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .ddex-more-card a.button,
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel #reset-cache,
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .ddex-rom-upload-trigger {
+  --edge: var(--g5-menu-edge);
+  --face: var(--g5-menu);
+  --cut: 8px;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  min-height: 36px;
+  padding: 0 calc(var(--cut) + 10px);
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: var(--edge);
+  color: var(--g5-text);
+  font: 600 14px/1.2 var(--g5-font);
+  text-align: center;
+  text-decoration: none;
+  text-shadow: none;
+  cursor: pointer;
+  clip-path: var(--g5-hex);
+}
+html.gen5ui .ddex-sidebar-panel .ddex-more-actions .button::before,
+html.gen5ui .ddex-sidebar-panel .ddex-more-card a.button::before,
+html.gen5ui .ddex-sidebar-panel #reset-cache::before,
+html.gen5ui .ddex-sidebar-panel .ddex-rom-upload-trigger::before {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  z-index: -1;
+  background: var(--face);
+  clip-path: var(--g5-hex-face);
+}
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .ddex-more-actions .button:hover,
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .ddex-more-card a.button:hover,
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel #reset-cache:hover,
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .ddex-rom-upload-trigger:hover {
+  --edge: var(--g5-menu-on-edge);
+  background: var(--edge);
+}
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .ddex-more-actions .button:disabled {
+  --edge: var(--g5-edge);
+  --face: var(--g5-raised);
+  color: var(--g5-muted);
+  cursor: default;
+}
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel .ddex-more-actions .button[aria-pressed="true"] {
+  --edge: var(--g5-menu-on-edge);
+  --face: var(--g5-menu-on);
+}
+/* Reset clears saved data, so it gets the red edge the calc uses for removing things. */
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel #reset-cache {
+  --edge: var(--g5-fight);
+  --face: #3a1414;
+}
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel #rom-upload-panel,
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel #override-upload-panel,
+html.gen5ui.ddex-fixed-layout .ddex-sidebar-panel #pixelmon-upload-panel {
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+html.gen5ui .ddex-sidebar-panel #rom-status,
+html.gen5ui .ddex-sidebar-panel #override-upload-status,
+html.gen5ui .ddex-sidebar-panel #pixelmon-upload-status {
+  color: var(--g5-label);
+  font-family: var(--g5-font);
+}
+html.gen5ui .ddex-sidebar-panel .ddex-search-footer {
+  gap: 8px;
+}
+
+/* More panel cards */
+html.gen5ui .ddex-more-card {
+  padding: 12px;
+  border: 2px solid var(--g5-black);
+  border-radius: 0;
+  background: var(--g5-ground);
+  font-family: var(--g5-font);
+}
+html.gen5ui .ddex-more-card h2 {
+  margin: -12px -12px 10px;
+  padding: 6px 12px;
+  border-bottom: 2px solid var(--g5-text);
+  background: var(--g5-black);
+  font: 600 14px/1.3 var(--g5-font);
+}
+html.gen5ui .ddex-more-card p {
+  color: var(--g5-label);
+  font-size: 13px;
+}
+html.gen5ui .ddex-more-actions {
+  gap: 6px;
+}
+
+/* ---------- Entry pane chrome ---------- */
+/* The back button only shows when one pane is showing at a time (under 720px). */
+html.gen5ui.ddex-fixed-layout .ddex-content-panel .pfx-backbutton {
+  gap: 6px;
+  margin: 0 0 12px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--g5-selected);
+  font: 600 14px/28px var(--g5-font);
+}
+html.gen5ui.ddex-fixed-layout .ddex-content-panel .pfx-backbutton:hover {
+  color: var(--g5-text);
+}
+
+html.gen5ui .ddex-empty-detail-inner {
+  font-family: var(--g5-font);
+}
+html.gen5ui .ddex-empty-detail-inner h1 {
+  font: 600 20px/1.3 var(--g5-font);
+}
+html.gen5ui.ddex-fixed-layout .ddex-dex-directory-card {
+  border: 2px solid var(--g5-edge);
+  border-radius: 0;
+  background: var(--g5-black);
+  font: 600 26px/1.15 var(--g5-font);
+}
+html.gen5ui.ddex-fixed-layout .ddex-dex-directory-card:hover,
+html.gen5ui.ddex-fixed-layout .ddex-dex-directory-card:focus {
+  border-color: var(--g5-menu-on-edge);
+  background: var(--g5-menu-on);
+  transform: none;
+}
+
+/* ---------- Desktop sidebar width ---------- */
+/* Matches the mockups: 420px at 1440, 460px from 1630. */
+@media (min-width: 720px) {
+  html.gen5ui.ddex-fixed-layout .ddex-sidebar-slot {
+    flex-basis: clamp(300px, calc(22vw + 104px), 460px);
+    max-width: 460px;
+  }
+}
+
+/* =====================================================================================
+   Phase 2–3: rows, lists and entry pages
+   ===================================================================================== */
+
+/* ---------- Type ---------- */
+html.gen5ui.ddex-fixed-layout body,
+html.gen5ui.ddex-fixed-layout .pfx-body,
+html.gen5ui.ddex-fixed-layout button,
+html.gen5ui.ddex-fixed-layout input,
+html.gen5ui.ddex-fixed-layout select,
+html.gen5ui.ddex-fixed-layout textarea,
+html.gen5ui.ddex-fixed-layout .utilichart h3,
+html.gen5ui.ddex-fixed-layout .dexentry h3,
+html.gen5ui.ddex-fixed-layout .resultheader h3,
+html.gen5ui.ddex-fixed-layout .utilichart .col {
+  font-family: var(--g5-font);
+}
+html.gen5ui.ddex-fixed-layout .pfx-body {
+  color: var(--g5-text);
+  font-variant-numeric: tabular-nums;
+}
+html.gen5ui.ddex-fixed-layout .pfx-body a {
+  color: var(--g5-down);
+}
+html.gen5ui.ddex-fixed-layout .pfx-body a:hover {
+  color: var(--g5-menu-on-edge);
+}
+
+/* ---------- Rows ---------- */
+html.gen5ui .utilichart li > a.ddex-row {
+  margin: 0 0 2px;
+  border: 2px solid transparent;
+  border-radius: 0;
+  background: var(--g5-black);
+  color: var(--g5-text);
+}
+html.gen5ui .utilichart li > a.ddex-row:hover {
+  border-color: var(--g5-menu-edge);
+  background: var(--g5-black);
+}
+html.gen5ui .utilichart li > a.ddex-row.cur,
+html.gen5ui .utilichart li > a.ddex-row:focus-visible {
+  border-color: var(--g5-menu-on-edge);
+  background: var(--g5-menu-on);
+  outline: none;
+}
+html.gen5ui .utilichart li > a.ddex-row > *,
+html.gen5ui .utilichart li > a.ddex-row .ddex-search-detailgroup > *,
+html.gen5ui .utilichart li > a.ddex-row .ddex-encounter-detailgroup > * {
+  border: 0;
+  color: var(--g5-text);
+  font-size: 13px;
+}
+html.gen5ui .utilichart li > a.ddex-row :is(.pokemonnamecol, .shortpokemonnamecol, .namecol, .movenamecol, .shortmovenamecol) {
+  font-size: 14px;
+  font-weight: 600;
+}
+html.gen5ui .utilichart li > a.ddex-row :is(.pokemonnamecol, .shortpokemonnamecol, .namecol, .movenamecol, .shortmovenamecol) small {
+  color: var(--g5-muted);
+  font-size: 12px;
+  font-weight: 400;
+}
+html.gen5ui .utilichart li > a.ddex-row :is(.tagcol, .levelcol) {
+  color: var(--g5-label);
+  font-size: 12px;
+}
+html.gen5ui .utilichart li > a.ddex-row :is(.tagcol, .levelcol) small {
+  font-size: inherit;
+}
+html.gen5ui .utilichart li > a.ddex-row :is(.abilitycol, .movedesccol, .itemdesccol, .abilitydesccol) {
+  color: var(--g5-label);
+  font-size: 12px;
+}
+html.gen5ui .utilichart li > a.ddex-row .abilitycol em {
+  color: var(--g5-soft);
+}
+html.gen5ui .utilichart li > a.ddex-row .ddex-stats > * {
+  color: var(--g5-soft);
+  font-size: 12px;
+}
+html.gen5ui .utilichart li > a.ddex-row .bstcol {
+  color: var(--g5-text);
+  font-weight: 600;
+}
+html.gen5ui .utilichart li > a.ddex-row .ddex-powercol {
+  font-size: 15px;
+  font-weight: 600;
+}
+html.gen5ui .utilichart li > a.ddex-row :is(.ddex-acccol, .pplabelcol) {
+  color: var(--g5-soft);
+}
+html.gen5ui .utilichart .encounter-warning-text {
+  color: var(--g5-up);
+}
+
+/* BW2 type and category plates replace the round icons (the image is pushed out of its box
+   and the plate is drawn as the background). */
+html.gen5ui img.ddex-row-type-icon,
+html.gen5ui .ddex-row .categorycol img {
+  object-position: -9999px 0;
+  border-radius: 0;
+  background: center / 100% 100% no-repeat;
+  image-rendering: pixelated;
+}
+html.gen5ui .utilichart li > a.ddex-row .typecol .ddex-row-type-icon {
+  width: 48px;
+  height: 18px;
+}
+html.gen5ui .utilichart li > a.ddex-row .categorycol img {
+  width: 35px;
+  height: 18px;
+}
+html.gen5ui .utilichart li > a.ddex-row-enc .ddex-enc-move .ddex-row-type-icon {
+  width: 32px;
+  height: 12px;
+}
+
+/* Move rows: the name sits in the BW2 move button of its type, so the separate type column
+   collapses (its sort button moves to the right end of the name column). */
+html.gen5ui .utilichart :is(a.ddex-row-move, .ddex-sortrow-move) {
+  --dx-ty: 0px;
+}
+html.gen5ui .utilichart li > a.ddex-row-move .typecol {
+  display: none;
+}
+html.gen5ui .utilichart .ddex-sortrow-move .movetypesortcol:not(.categorysortcol) {
+  grid-area: nm;
+  justify-self: end;
+  width: auto;
+}
+html.gen5ui .utilichart a.ddex-row-move {
+  --g5-l: url("../theme/gen5/moves/none-l.png");
+  --g5-m: url("../theme/gen5/moves/none-m.png");
+  --g5-r: url("../theme/gen5/moves/none-r.png");
+  padding-top: 3px;
+  padding-bottom: 3px;
+}
+html.gen5ui .utilichart li > a.ddex-row-move :is(.movenamecol, .shortmovenamecol) {
+  position: relative;
+  isolation: isolate;
+  height: 24px;
+  padding: 0 10px;
+  color: #f8f8f8;
+  font: 600 13px/24px var(--g5-font);
+  text-align: center;
+  text-shadow: 1px 0 #585858, 0 1px #585858, 1px 1px #585858;
+}
+html.gen5ui .utilichart li > a.ddex-row-move :is(.movenamecol, .shortmovenamecol)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  padding: 0 27.5px 0 30px;
+  background:
+    var(--g5-l) left top / 30px 100% no-repeat border-box,
+    var(--g5-r) right top / 27.5px 100% no-repeat border-box,
+    var(--g5-m) left top / 3.75px 100% repeat-x content-box;
+  image-rendering: pixelated;
+}
+html.gen5ui .utilichart li > a.ddex-row-move :is(.movenamecol, .shortmovenamecol) :is(b, strong) {
+  color: var(--g5-bag);
+}
+
+/* Group headings in lists and on entry pages: the calc's slanted band */
+html.gen5ui.ddex-fixed-layout .utilichart li.result > h3,
+html.gen5ui.ddex-fixed-layout .utilichart li.resultheader > h3,
+html.gen5ui.ddex-fixed-layout .dexentry h3 {
+  display: flex;
+  align-items: center;
+  min-height: 28px;
+  margin: 10px 0 4px;
+  padding: 0 22px 0 10px;
+  border: 0;
+  background: var(--g5-raised);
+  color: var(--g5-text);
+  font: 600 13px/1.2 var(--g5-font);
+  clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+}
+html.gen5ui.ddex-fixed-layout .utilichart li.result:has(> h3),
+html.gen5ui.ddex-fixed-layout .utilichart li.resultheader {
+  min-height: 0;
+  border: 0;
+}
+
+/* Sort rows and list headers */
+html.gen5ui .utilichart .sortrow.ddex-sortrow {
+  margin: 0;
+  padding: 6px 10px 4px;
+  background: var(--g5-panel);
+}
+html.gen5ui .utilichart .sortrow.ddex-sortrow > *,
+html.gen5ui .utilichart .sortrow.ddex-sortrow .ddex-stats > * {
+  color: var(--g5-muted);
+  font: 400 11px/1.3 var(--g5-font);
+  text-decoration: none;
+}
+html.gen5ui .utilichart .sortrow.ddex-sortrow button:hover {
+  color: var(--g5-text);
+}
+html.gen5ui .utilichart .sortrow.ddex-sortrow button.cur {
+  color: var(--g5-selected);
+  font-weight: 600;
+}
+
+/* Nuzlocke marks */
+html.gen5ui .utilichart li.nuzlocke-caught-here > a.ddex-row {
+  border-color: var(--g5-mon);
+  background: #1a2a12;
+}
+html.gen5ui .utilichart li.nuzlocke-owned-elsewhere > a.ddex-row {
+  opacity: 0.55;
+}
+html.gen5ui .utilichart .ddex-encounter-caught-toggle {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 2px solid var(--g5-menu-edge);
+  border-radius: 0;
+  background: var(--g5-black);
+}
+html.gen5ui .utilichart .ddex-encounter-caught-toggle.active {
+  border-color: var(--g5-mon);
+  background: #1f3a14;
+}
+html.gen5ui .utilichart .ddex-encounter-caught-toggle img {
+  width: 18px;
+  height: 18px;
+}
+html.gen5ui .utilichart li.nuzlocke-location-hit > a.ddex-row {
+  border-color: var(--g5-mon);
+}
+html.gen5ui .utilichart li.nuzlocke-location-missed > a.ddex-row {
+  border-color: var(--g5-fight);
+}
+
+/* Small command buttons inside lists and entry pages: hex, small */
+html.gen5ui.ddex-fixed-layout :is(.ddex-location-missed-toggle, .ddex-encounter-time-button, .ddex-route-toggle-button, .ddex-pk-tabs .button),
+html.gen5ui.ddex-fixed-layout :is(.ddex-location-missed-toggle, .ddex-encounter-time-button, .ddex-route-toggle-button, .ddex-pk-tabs .button):hover {
+  --edge: var(--g5-menu-edge);
+  --face: var(--g5-menu);
+  --cut: 6px;
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  min-height: 24px;
+  margin: 0;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: var(--edge);
+  color: var(--g5-label);
+  font: 500 12px/1 var(--g5-font);
+  text-shadow: none;
+  clip-path: var(--g5-hex);
+}
+html.gen5ui.ddex-fixed-layout :is(.ddex-location-missed-toggle, .ddex-encounter-time-button, .ddex-route-toggle-button, .ddex-pk-tabs .button)::before {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  z-index: -1;
+  background: var(--face);
+  clip-path: var(--g5-hex-face);
+}
+html.gen5ui.ddex-fixed-layout :is(.ddex-encounter-time-button, .ddex-route-toggle-button, .ddex-pk-tabs .button):is(.active, .cur),
+html.gen5ui.ddex-fixed-layout :is(.ddex-encounter-time-button, .ddex-route-toggle-button, .ddex-pk-tabs .button):is(.active, .cur):hover {
+  --edge: var(--g5-menu-on-edge);
+  --face: var(--g5-menu-on);
+  color: var(--g5-text);
+  font-weight: 600;
+}
+html.gen5ui.ddex-fixed-layout .utilichart li .ddex-location-missed-toggle,
+html.gen5ui.ddex-fixed-layout .utilichart li .ddex-location-missed-toggle:hover {
+  position: absolute;
+}
+html.gen5ui.ddex-fixed-layout .utilichart li .ddex-location-missed-toggle.active {
+  --edge: var(--g5-fight);
+  --face: #3a1414;
+  color: var(--g5-up);
+}
+html.gen5ui.ddex-fixed-layout .ddex-pk-tabs .button {
+  min-height: 30px;
+  padding: 0 18px;
+  font-size: 14px;
+}
+
+/* ---------- Entry pages ---------- */
+html.gen5ui.ddex-fixed-layout .ddex-content-panel .pfx-body {
+  padding: 14px 16px 24px;
+}
+html.gen5ui.ddex-fixed-layout .dexentry h1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  margin: 0 0 12px;
+  padding: 0 12px;
+  border-bottom: 2px solid var(--g5-text);
+  background: var(--g5-black);
+  font: 600 18px/1.25 var(--g5-font);
+}
+html.gen5ui.ddex-fixed-layout .dexentry h1 a,
+html.gen5ui.ddex-fixed-layout .dexentry h1 a.subtle {
+  overflow: hidden;
+  color: var(--g5-text);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+html.gen5ui.ddex-fixed-layout .dexentry h1 code {
+  color: var(--g5-muted);
+  font: 400 13px var(--g5-font);
+}
+html.gen5ui.ddex-fixed-layout .dexentry h1::after {
+  content: "";
+  flex: none;
+  width: 40px;
+  height: 16px;
+  margin-left: auto;
+  background: url("../theme/gen5/ui/hatch-grey.svg");
+}
+html.gen5ui.ddex-fixed-layout .dexentry .ddex-history-backbutton {
+  width: 28px;
+  height: 28px;
+  border: 2px solid var(--g5-menu-edge);
+  border-radius: 0;
+  background: var(--g5-menu);
+}
+html.gen5ui.ddex-fixed-layout .dexentry .ddex-history-backbutton:hover {
+  border-color: var(--g5-menu-on-edge);
+  background: var(--g5-menu-on);
+}
+
+html.gen5ui.ddex-fixed-layout .dexentry img.sprite {
+  border: 2px solid var(--g5-black);
+  background: var(--g5-ground) url("../theme/gen5/ui/grid-ground.svg");
+  image-rendering: pixelated;
+}
+html.gen5ui.ddex-fixed-layout .dexentry dt {
+  color: var(--g5-muted);
+  font: 400 12px/1.4 var(--g5-font);
+}
+html.gen5ui.ddex-fixed-layout .dexentry dd {
+  color: var(--g5-text);
+  font-family: var(--g5-font);
+}
+html.gen5ui.ddex-fixed-layout .dexentry dd small,
+html.gen5ui.ddex-fixed-layout .dexentry .minor {
+  color: var(--g5-label);
+}
+html.gen5ui.ddex-fixed-layout .dexentry p {
+  color: var(--g5-soft);
+  font-family: var(--g5-font);
+  line-height: 1.5;
+}
+
+/* Type and category labels on entry pages become BW2 plates */
+html.gen5ui.ddex-fixed-layout .dexentry :is(a, div, span).type {
+  display: inline-block;
+  width: 48px;
+  height: 18px;
+  margin: 0 4px 0 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  color: transparent;
+  font-size: 0;
+  vertical-align: middle;
+  image-rendering: pixelated;
+}
+html.gen5ui.ddex-fixed-layout .dexentry :is(a, div, span).type:is(.physical, .special, .status) {
+  width: 35px;
+}
+
+/* Base stats, like the calc's stat block */
+html.gen5ui.ddex-fixed-layout table.stats {
+  border-spacing: 0 2px;
+  font-family: var(--g5-font);
+}
+html.gen5ui.ddex-fixed-layout table.stats th {
+  color: var(--g5-label);
+  font: 400 12px/1.3 var(--g5-font);
+  text-align: left;
+  white-space: nowrap;
+}
+html.gen5ui.ddex-fixed-layout table.stats td,
+html.gen5ui.ddex-fixed-layout table.stats th {
+  padding: 3px 4px;
+}
+html.gen5ui.ddex-fixed-layout table.stats tr:not(:first-child):not(:last-child) > * {
+  background: var(--g5-ground);
+}
+html.gen5ui.ddex-fixed-layout table.stats td.stat {
+  color: var(--g5-text);
+  font-size: 13px;
+  font-weight: 600;
+}
+html.gen5ui.ddex-fixed-layout table.stats .vnl {
+  font-size: 11px;
+}
+html.gen5ui.ddex-fixed-layout table.stats .vnl.pos {
+  color: var(--g5-up);
+}
+html.gen5ui.ddex-fixed-layout table.stats .vnl.neg {
+  color: var(--g5-down);
+}
+html.gen5ui.ddex-fixed-layout table.stats .statbar span {
+  height: 8px;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+}
+html.gen5ui.ddex-fixed-layout table.stats th.ministat,
+html.gen5ui.ddex-fixed-layout table.stats th.ministat abbr {
+  color: var(--g5-muted);
+  font: 400 11px var(--g5-font);
+  font-style: normal;
+  text-decoration: none;
+}
+html.gen5ui.ddex-fixed-layout table.stats .ministat small {
+  color: var(--g5-soft);
+  font: 400 12px var(--g5-font);
+}
+html.gen5ui.ddex-fixed-layout table.stats .bst {
+  color: var(--g5-text);
+  font-weight: 600;
+}
+html.gen5ui.ddex-fixed-layout table.stats input.textbox {
+  width: 48px;
+  height: 24px;
+  padding: 0 5px;
+  border: 2px solid var(--g5-edge);
+  border-radius: 0;
+  background: var(--g5-black);
+  color: var(--g5-text);
+  font: 400 12px var(--g5-font);
+  text-align: right;
+}
+
+/* Evolutions and formes */
+html.gen5ui.ddex-fixed-layout .dexentry .evo-entry a,
+html.gen5ui.ddex-fixed-layout .dexentry .evo-entry-current .evo-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  height: 36px;
+  padding: 0 12px 0 2px;
+  border: 2px solid var(--g5-edge);
+  background: var(--g5-black);
+  color: var(--g5-text);
+  font-weight: 600;
+  text-decoration: none;
+}
+html.gen5ui.ddex-fixed-layout .dexentry .evo-entry a:hover {
+  border-color: var(--g5-menu-edge);
+  color: var(--g5-text);
+}
+html.gen5ui.ddex-fixed-layout .dexentry .evo-entry-current .evo-name {
+  border-color: var(--g5-menu-on-edge);
+  background: var(--g5-menu-on);
+}
+html.gen5ui.ddex-fixed-layout .dexentry .evo-step {
+  color: var(--g5-label);
+  font-family: var(--g5-font);
+}
+html.gen5ui.ddex-fixed-layout .dexentry .evo-step-arrow {
+  color: var(--g5-muted);
+}
+html.gen5ui.ddex-fixed-layout .dexentry .evo-step-label {
+  color: var(--g5-label);
+  font-size: 11px;
+}
+
+/* Entry tab bars (Moves / Advanced Routing, Encounters / Location Maps): folder tabs */
+html.gen5ui.ddex-fixed-layout .ddex-content-panel .tabbar {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-end;
+  gap: 0;
+  margin: 0 0 10px;
+  padding: 8px 0 0 2px;
+  box-shadow: inset 0 -2px 0 #8cc0f0;
+  list-style: none;
+}
+html.gen5ui.ddex-fixed-layout .ddex-content-panel .tabbar li {
+  margin: 0;
+  padding: 0;
+}
+html.gen5ui.ddex-fixed-layout .ddex-content-panel .tabbar .button,
+html.gen5ui.ddex-fixed-layout .ddex-content-panel .tabbar .button:hover {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  margin: 0 -10px 0 0;
+  padding: 0 26px 0 14px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: #5a5a5a;
+  color: #a7a7b0;
+  font: 600 14px/1 var(--g5-font);
+  text-decoration: none;
+  white-space: nowrap;
+  clip-path: polygon(0 100%, 0 0, calc(100% - 14px) 0, 100% 100%);
+}
+html.gen5ui.ddex-fixed-layout .ddex-content-panel .tabbar .button::before {
+  content: "";
+  position: absolute;
+  inset: 2px 2px 0;
+  z-index: -1;
+  background: linear-gradient(162deg, #1c1c1c 64%, #2b2b2b 64%);
+  clip-path: polygon(0 100%, 0 0, calc(100% - 13px) 0, calc(100% - 1px) 100%);
+}
+html.gen5ui.ddex-fixed-layout .ddex-content-panel .tabbar .button:hover {
+  color: var(--g5-text);
+}
+html.gen5ui.ddex-fixed-layout .ddex-content-panel .tabbar .button.cur,
+html.gen5ui.ddex-fixed-layout .ddex-content-panel .tabbar .button.cur:hover {
+  z-index: 20;
+  height: 37px;
+  margin-bottom: -2px;
+  background: #8cc0f0;
+  color: var(--g5-selected);
+}
+html.gen5ui.ddex-fixed-layout .ddex-content-panel .tabbar .button.cur::before {
+  background: var(--g5-ground);
+}
+
+/* Encounter section headings keep their colour words; the time buttons are hex buttons */
+html.gen5ui.ddex-fixed-layout .ddex-encounter-header-row {
+  flex: 1;
+}
+html.gen5ui.ddex-fixed-layout .ddex-encounter-time-controls {
+  gap: 2px;
+}
+
+/* ---------- BW2 type plates (generated list, one rule per type) ---------- */
+html.gen5ui img.ddex-row-type-icon[data-type="normal"], html.gen5ui .dexentry .type.normal { background-image: url("../theme/gen5/types/normal.png"); }
+html.gen5ui img.ddex-row-type-icon[data-type="fighting"], html.gen5ui .dexentry .type.fighting { background-image: url("../theme/gen5/types/fighting.png"); }
+html.gen5ui img.ddex-row-type-icon[data-type="flying"], html.gen5ui .dexentry .type.flying { background-image: url("../theme/gen5/types/flying.png"); }
+html.gen5ui img.ddex-row-type-icon[data-type="poison"], html.gen5ui .dexentry .type.poison { background-image: url("../theme/gen5/types/poison.png"); }
+html.gen5ui img.ddex-row-type-icon[data-type="ground"], html.gen5ui .dexentry .type.ground { background-image: url("../theme/gen5/types/ground.png"); }
+html.gen5ui img.ddex-row-type-icon[data-type="rock"], html.gen5ui .dexentry .type.rock { background-image: url("../theme/gen5/types/rock.png"); }
+html.gen5ui img.ddex-row-type-icon[data-type="bug"], html.gen5ui .dexentry .type.bug { background-image: url("../theme/gen5/types/bug.png"); }
+html.gen5ui img.ddex-row-type-icon[data-type="ghost"], html.gen5ui .dexentry .type.ghost { background-image: url("../theme/gen5/types/ghost.png"); }
+html.gen5ui img.ddex-row-type-icon[data-type="steel"], html.gen5ui .dexentry .type.steel { background-image: url("../theme/gen5/types/steel.png"); }
+html.gen5ui img.ddex-row-type-icon[data-type="fire"], html.gen5ui .dexentry .type.fire { background-image: url("../theme/gen5/types/fire.png"); }
+html.gen5ui img.ddex-row-type-icon[data-type="water"], html.gen5ui .dexentry .type.water { background-image: url("../theme/gen5/types/water.png"); }
+html.gen5ui img.ddex-row-type-icon[data-type="grass"], html.gen5ui .dexentry .type.grass { background-image: url("../theme/gen5/types/grass.png"); }
+html.gen5ui img.ddex-row-type-icon[data-type="electric"], html.gen5ui .dexentry .type.electric { background-image: url("../theme/gen5/types/electric.png"); }
+html.gen5ui img.ddex-row-type-icon[data-type="psychic"], html.gen5ui .dexentry .type.psychic { background-image: url("../theme/gen5/types/psychic.png"); }
+html.gen5ui img.ddex-row-type-icon[data-type="ice"], html.gen5ui .dexentry .type.ice { background-image: url("../theme/gen5/types/ice.png"); }
+html.gen5ui img.ddex-row-type-icon[data-type="dragon"], html.gen5ui .dexentry .type.dragon { background-image: url("../theme/gen5/types/dragon.png"); }
+html.gen5ui img.ddex-row-type-icon[data-type="dark"], html.gen5ui .dexentry .type.dark { background-image: url("../theme/gen5/types/dark.png"); }
+html.gen5ui img.ddex-row-type-icon[data-type="fairy"], html.gen5ui .dexentry .type.fairy { background-image: url("../theme/gen5/types/fairy.png"); }
+html.gen5ui .ddex-row .categorycol img[alt="Physical"], html.gen5ui .dexentry .type.physical { background-image: url("../theme/gen5/types/cat-physical.png"); }
+html.gen5ui .ddex-row .categorycol img[alt="Special"], html.gen5ui .dexentry .type.special { background-image: url("../theme/gen5/types/cat-special.png"); }
+html.gen5ui .ddex-row .categorycol img[alt="Status"], html.gen5ui .dexentry .type.status { background-image: url("../theme/gen5/types/cat-status.png"); }
+
+/* ---------- BW2 move-button frames, by the row's move type ---------- */
+html.gen5ui a.ddex-row-move[data-type="normal"] { --g5-l: url("../theme/gen5/moves/normal-l.png"); --g5-m: url("../theme/gen5/moves/normal-m.png"); --g5-r: url("../theme/gen5/moves/normal-r.png"); }
+html.gen5ui a.ddex-row-move[data-type="fighting"] { --g5-l: url("../theme/gen5/moves/fighting-l.png"); --g5-m: url("../theme/gen5/moves/fighting-m.png"); --g5-r: url("../theme/gen5/moves/fighting-r.png"); }
+html.gen5ui a.ddex-row-move[data-type="flying"] { --g5-l: url("../theme/gen5/moves/flying-l.png"); --g5-m: url("../theme/gen5/moves/flying-m.png"); --g5-r: url("../theme/gen5/moves/flying-r.png"); }
+html.gen5ui a.ddex-row-move[data-type="poison"] { --g5-l: url("../theme/gen5/moves/poison-l.png"); --g5-m: url("../theme/gen5/moves/poison-m.png"); --g5-r: url("../theme/gen5/moves/poison-r.png"); }
+html.gen5ui a.ddex-row-move[data-type="ground"] { --g5-l: url("../theme/gen5/moves/ground-l.png"); --g5-m: url("../theme/gen5/moves/ground-m.png"); --g5-r: url("../theme/gen5/moves/ground-r.png"); }
+html.gen5ui a.ddex-row-move[data-type="rock"] { --g5-l: url("../theme/gen5/moves/rock-l.png"); --g5-m: url("../theme/gen5/moves/rock-m.png"); --g5-r: url("../theme/gen5/moves/rock-r.png"); }
+html.gen5ui a.ddex-row-move[data-type="bug"] { --g5-l: url("../theme/gen5/moves/bug-l.png"); --g5-m: url("../theme/gen5/moves/bug-m.png"); --g5-r: url("../theme/gen5/moves/bug-r.png"); }
+html.gen5ui a.ddex-row-move[data-type="ghost"] { --g5-l: url("../theme/gen5/moves/ghost-l.png"); --g5-m: url("../theme/gen5/moves/ghost-m.png"); --g5-r: url("../theme/gen5/moves/ghost-r.png"); }
+html.gen5ui a.ddex-row-move[data-type="steel"] { --g5-l: url("../theme/gen5/moves/steel-l.png"); --g5-m: url("../theme/gen5/moves/steel-m.png"); --g5-r: url("../theme/gen5/moves/steel-r.png"); }
+html.gen5ui a.ddex-row-move[data-type="fire"] { --g5-l: url("../theme/gen5/moves/fire-l.png"); --g5-m: url("../theme/gen5/moves/fire-m.png"); --g5-r: url("../theme/gen5/moves/fire-r.png"); }
+html.gen5ui a.ddex-row-move[data-type="water"] { --g5-l: url("../theme/gen5/moves/water-l.png"); --g5-m: url("../theme/gen5/moves/water-m.png"); --g5-r: url("../theme/gen5/moves/water-r.png"); }
+html.gen5ui a.ddex-row-move[data-type="grass"] { --g5-l: url("../theme/gen5/moves/grass-l.png"); --g5-m: url("../theme/gen5/moves/grass-m.png"); --g5-r: url("../theme/gen5/moves/grass-r.png"); }
+html.gen5ui a.ddex-row-move[data-type="electric"] { --g5-l: url("../theme/gen5/moves/electric-l.png"); --g5-m: url("../theme/gen5/moves/electric-m.png"); --g5-r: url("../theme/gen5/moves/electric-r.png"); }
+html.gen5ui a.ddex-row-move[data-type="psychic"] { --g5-l: url("../theme/gen5/moves/psychic-l.png"); --g5-m: url("../theme/gen5/moves/psychic-m.png"); --g5-r: url("../theme/gen5/moves/psychic-r.png"); }
+html.gen5ui a.ddex-row-move[data-type="ice"] { --g5-l: url("../theme/gen5/moves/ice-l.png"); --g5-m: url("../theme/gen5/moves/ice-m.png"); --g5-r: url("../theme/gen5/moves/ice-r.png"); }
+html.gen5ui a.ddex-row-move[data-type="dragon"] { --g5-l: url("../theme/gen5/moves/dragon-l.png"); --g5-m: url("../theme/gen5/moves/dragon-m.png"); --g5-r: url("../theme/gen5/moves/dragon-r.png"); }
+html.gen5ui a.ddex-row-move[data-type="dark"] { --g5-l: url("../theme/gen5/moves/dark-l.png"); --g5-m: url("../theme/gen5/moves/dark-m.png"); --g5-r: url("../theme/gen5/moves/dark-r.png"); }
+html.gen5ui a.ddex-row-move[data-type="fairy"] { --g5-l: url("../theme/gen5/moves/fairy-l.png"); --g5-m: url("../theme/gen5/moves/fairy-m.png"); --g5-r: url("../theme/gen5/moves/fairy-r.png"); }
+
+/* Move page: power, accuracy and PP as a row of tiles */
+html.gen5ui.ddex-fixed-layout .dexentry dl:is(.powerentry, .accuracyentry, .ppentry) {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 110px;
+  margin: 0 2px 12px 0;
+  padding: 8px 10px;
+  background: var(--g5-black);
+  vertical-align: top;
+}
+html.gen5ui.ddex-fixed-layout .dexentry dl:is(.powerentry, .accuracyentry, .ppentry) dd {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+html.gen5ui.ddex-fixed-layout .dexentry dl:is(.powerentry, .accuracyentry, .ppentry) dd small {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+/* ---------- Phase 4: location pages, nuzlocke, Advanced Routing ---------- */
+/* Nuzlocke summary on a location page */
+html.gen5ui.ddex-fixed-layout .dexentry .nuzlocke-summary {
+  margin: 0 0 12px;
+  padding: 6px 10px;
+  border: 2px solid var(--g5-edge);
+  border-radius: 0;
+  background: var(--g5-black);
+  font-family: var(--g5-font);
+}
+html.gen5ui.ddex-fixed-layout .dexentry .nuzlocke-summary.nuzlocke-summary-hit {
+  border-color: var(--g5-mon);
+  background: #1a2a12;
+}
+html.gen5ui.ddex-fixed-layout .dexentry .nuzlocke-summary.nuzlocke-summary-missed {
+  border-color: var(--g5-fight);
+  background: #2a1414;
+}
+html.gen5ui.ddex-fixed-layout .dexentry .nuzlocke-summary :is(.nuzlocke-summary-species, .nuzlocke-summary-source) {
+  color: var(--g5-soft);
+  font-size: 13px;
+}
+
+/* Buttons in Advanced Routing and the nuzlocke summary: hex buttons */
+html.gen5ui.ddex-fixed-layout :is(.ddex-advanced-routing-panel .button, .dexentry .nuzlocke-summary .ddex-nuzlocke-missed-toggle),
+html.gen5ui.ddex-fixed-layout :is(.ddex-advanced-routing-panel .button, .dexentry .nuzlocke-summary .ddex-nuzlocke-missed-toggle):hover {
+  --edge: var(--g5-menu-edge);
+  --face: var(--g5-menu);
+  --cut: 7px;
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  height: auto;
+  padding: 4px 16px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: var(--edge);
+  color: var(--g5-text);
+  font: 600 13px/1.25 var(--g5-font);
+  text-shadow: none;
+  clip-path: var(--g5-hex);
+}
+html.gen5ui.ddex-fixed-layout :is(.ddex-advanced-routing-panel .button, .dexentry .nuzlocke-summary .ddex-nuzlocke-missed-toggle)::before {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  z-index: -1;
+  background: var(--face);
+  clip-path: var(--g5-hex-face);
+}
+html.gen5ui.ddex-fixed-layout :is(.ddex-advanced-routing-panel .button, .dexentry .nuzlocke-summary .ddex-nuzlocke-missed-toggle):hover {
+  --edge: var(--g5-menu-on-edge);
+}
+html.gen5ui.ddex-fixed-layout .dexentry .nuzlocke-summary .ddex-nuzlocke-missed-toggle.active {
+  --edge: var(--g5-fight);
+  --face: #3a1414;
+  color: var(--g5-up);
+}
+
+/* Form fields on entry pages: framed wells */
+html.gen5ui.ddex-fixed-layout .ddex-content-panel :is(select.textbox, input.textbox, input[type="text"], input[type="number"], input[type="search"]) {
+  height: 30px;
+  padding: 0 8px;
+  border: 2px solid var(--g5-edge);
+  border-radius: 0;
+  background: var(--g5-black);
+  color: var(--g5-text);
+  font: 400 13px/26px var(--g5-font);
+}
+html.gen5ui.ddex-fixed-layout .ddex-content-panel :is(select.textbox, input.textbox, input[type="text"], input[type="number"], input[type="search"]):focus {
+  border-color: var(--g5-menu-on-edge);
+  outline: none;
+}
+html.gen5ui.ddex-fixed-layout .ddex-content-panel input[type="checkbox"] {
+  accent-color: var(--g5-menu-on);
+}
+html.gen5ui.ddex-fixed-layout .ddex-advanced-routing-panel {
+  border: 2px solid var(--g5-black);
+  border-radius: 0;
+  background: var(--g5-ground);
+  font-family: var(--g5-font);
+}
+html.gen5ui.ddex-fixed-layout :is(.ddex-advanced-note, .ddex-advanced-control, .ddex-route-panel-summary, .ddex-route-panel-meta) {
+  color: var(--g5-label);
+  font-family: var(--g5-font);
+}
+html.gen5ui.ddex-fixed-layout :is(.ddex-advanced-section, .ddex-advanced-flow-step, .ddex-route-panel) {
+  border-color: var(--g5-edge);
+  border-radius: 0;
+  background: var(--g5-black);
+}
+html.gen5ui.ddex-fixed-layout .ddex-advanced-highlight {
+  color: var(--g5-selected);
+}
+
+/* Where a Pokémon is found (its own page): same frame as the rows */
+html.gen5ui.ddex-fixed-layout .utilichart li.ddex-route-result > a,
+html.gen5ui.ddex-fixed-layout .utilichart li.ddex-route-result .ddex-route-result-inner {
+  border-color: transparent;
+  border-radius: 0;
+  background: var(--g5-black);
+}
+html.gen5ui.ddex-fixed-layout .utilichart li.ddex-route-result .col {
+  border-color: var(--g5-edge);
+  color: var(--g5-text);
+  font-family: var(--g5-font);
+}
+
+/* One pane at a time under 720px: panes are full width, without a frame. */
+@media (max-width: 719.98px) {
+  html.gen5ui.ddex-fixed-layout:not(.ddex-calc-modal) .ddex-slot > .pfx-panel {
+    border: 0;
+  }
+}
+
+/* Location Maps */
+html.gen5ui.ddex-fixed-layout .dexentry .location-map-gallery h2 {
+  font: 600 14px/1.3 var(--g5-font);
+}
+html.gen5ui.ddex-fixed-layout .dexentry .location-map {
+  border: 2px solid var(--g5-black);
+  border-radius: 0;
+  background: var(--g5-ground);
+}
+html.gen5ui.ddex-fixed-layout .dexentry .location-map img {
+  image-rendering: pixelated;
+}

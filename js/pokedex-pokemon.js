@@ -623,6 +623,8 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
       basePokemon = BattlePokedex[cleanString(template.baseSpecies)]
     }
     if (template.evos) {
+      var EVO_ARROW_TOKEN = "<!--ddex-evo-arrow-->";
+      var showHackMethods = !!(basePokemon && basePokemon.evoMethods && basePokemon.evoMethods.length > 0);
       buf += '<table class="evos"><tr><td>';
       var evos = [template];
       var seenEvos = []
@@ -638,15 +640,11 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
           if (!template || !template.exists) continue;
           if (i <= 0) {
             if (!evos[0].exists) {
-              if (evos[1] === "Dustox") {
-                buf +=
-                  '</td><td class="arrow"><span>&rarr;<br />&rarr;</span></td><td>';
-              } else if (template.prevo) {
-                buf +=
-                  '</td><td class="arrow"><div class="evo-param">' + 
-                  '<abbr title="' +
-                  this.getEvoMethod(template) +
-                  '">&rarr;</abbr></div></td><td>';
+              if (evos[1] === "Dustox" || template.prevo) {
+                // Filled in after this stage's entries: one method per entry, beside its arrow.
+                // The arrow and the stage's entries share a cell, so a wrapped chain keeps
+                // each arrow with the Pokémon it leads to.
+                buf += '</td><td class="evo-stage">' + EVO_ARROW_TOKEN + '<div class="evo-stage-entries">';
               } else {
                 buf += '</td><td class="arrow"><span>&rarr;</span></td><td>';
               }
@@ -696,8 +694,12 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
           }
         }
 
+        var stageArrowSteps = [];
         for (var k = 0; k < groupedEntries.length; k++) {
           template = groupedEntries[k].template;
+          if (template.prevo) {
+            stageArrowSteps.push(this.getEvolutionArrowLabel(template, showHackMethods));
+          }
           var nameText = template.forme
             ? template.baseSpecies
             : template.name;
@@ -705,25 +707,20 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
             '<span class="picon evo-name-icon" style="' +
             Dex.getPokemonIcon(template) +
             '"></span>';
-          var labelHtml = template === pokemon
-            ? ""
-            : `<span class="evo-name-label">${nameText}</span>`;
+          var labelHtml = `<span class="evo-name-label">${nameText}</span>`;
           var nameHtml = `<span class="evo-name">${iconHtml}${labelHtml}</span>`;
-          var descHtml = groupedEntries[k].evoDescriptions
-            .map(function (desc) {
-              return `<div class="evo-desc">${desc}</div>`;
-            })
-            .join("");
 
+          // The evolution method is shown on the arrow that leads to each entry
+          // (getEvolutionArrowLabel), so entries carry only the Pokémon.
           if (template === pokemon) {
-            buf += `<div class="evo-entry evo-entry-current">${nameHtml}${descHtml}</div>`;
+            buf += `<div class="evo-entry evo-entry-current" aria-current="page">${nameHtml}</div>`;
           } else {
             buf +=
               '<div class="evo-entry"><a href="/pokemon/' +
               template.id +
               '" data-target="replace">' +
               nameHtml +
-              "</a>" + descHtml + "</div>";
+              "</a></div>";
           }
 
           if (!seenEvos.includes(template.name)) {
@@ -736,6 +733,23 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
               nextStageEvos.push(nextEvoName);
             }
           }
+        }
+        if (buf.indexOf(EVO_ARROW_TOKEN) !== -1) {
+          var arrowHtml = '<div class="evo-param">';
+          if (!stageArrowSteps.length) stageArrowSteps.push({ label: "", title: "" });
+          for (var a = 0; a < stageArrowSteps.length; a++) {
+            var step = stageArrowSteps[a];
+            arrowHtml +=
+              '<div class="evo-step"' +
+              (step.title ? ' title="' + Dex.escapeHTML(step.title) + '"' : "") +
+              ">" +
+              '<span class="evo-step-label">' + (step.label || "") + "</span>" +
+              '<span class="evo-step-arrow" aria-hidden="true">&rarr;</span>' +
+              "</div>";
+          }
+          arrowHtml += "</div>";
+          buf = buf.replace(EVO_ARROW_TOKEN, arrowHtml);
+          buf += "</div>";
         }
         evos = nextStageEvos.length ? nextStageEvos : null;
 
@@ -869,6 +883,7 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
     }
 
     buf += '<ul class="utilichart nokbd ddex-pokemon-move-list">';
+    buf += BattleSearch.renderMoveListHeader();
     buf += '<li class="resultheader"><h3>Level-up</h3></li>';
 
     var learnset = getMergedLearnsetForPokemon(pokemon);
@@ -1404,6 +1419,31 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
         return null;
     }
   },
+  // How `template` evolves from its prevo, for the arrow before it: the ROM's method when the
+  // game's data has one, otherwise the standard method.
+  getEvolutionArrowLabel: function (template, useHackMethods) {
+    var fallback = this.getEvoMethod(template) || "";
+    if (!useHackMethods || !template || !template.prevo) {
+      return { label: Dex.escapeHTML(fallback), title: fallback };
+    }
+    var prevoId = cleanString(template.prevo);
+    var prevoData = BattlePokedex[prevoId];
+    var prevoTemplate = Dex.species.get(template.prevo);
+    var evoList = (prevoData && prevoData.evos) || (prevoTemplate && prevoTemplate.evos) || [];
+    var branchIndex = -1;
+    for (var i = 0; i < evoList.length; i++) {
+      if (toID(evoList[i]) === template.id) {
+        branchIndex = i;
+        break;
+      }
+    }
+    var params = prevoData && prevoData.evoParams;
+    if (branchIndex < 0 || !params || typeof params[branchIndex] === "undefined") {
+      return { label: Dex.escapeHTML(fallback), title: fallback };
+    }
+    var label = this.getEvolutionBranchDisplay(prevoData, branchIndex, template, params[branchIndex]);
+    return { label: label || Dex.escapeHTML(fallback), title: fallback };
+  },
   getEvolutionBranchDisplay: function (evoSource, branchIndex, targetTemplate, evoData) {
     var displayValue = this.normalizeEvolutionDisplayValue(evoData);
     // Method IDs are ROM-engine-specific, while exported method names retain
@@ -1839,7 +1879,7 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
         );
       }
     }
-    this.$(".ddex-pokemon-move-list").html(buf);
+    this.$(".ddex-pokemon-move-list").html(BattleSearch.renderMoveListHeader() + buf);
   },
   renderDetails: function () {
     var pokemon = Dex.species.get(this.id);

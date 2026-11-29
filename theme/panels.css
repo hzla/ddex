@@ -1,3 +1,6 @@
+/* Legacy styles sit in a cascade layer so the row layouts (rows.css) and the Gen 5 skin
+   (gen5.css) can override them without out-specifying them. */
+@layer ddex-legacy {
 /**
  * Panels CSS file
  *
@@ -442,7 +445,8 @@ body.ddex-fixed-layout {
 }
 
 .ddex-fixed-layout .ddex-sidebar-slot {
-	flex: 0 0 440px;
+	/* 440px from 1440 wide, shrinking to 300px at 1090 and below. */
+	flex: 0 0 clamp(300px, calc(40vw - 136px), 440px);
 	max-width: 440px;
 }
 
@@ -622,42 +626,53 @@ body.ddex-fixed-layout {
 	}
 }
 
-@media (max-width: 1040px) {
+/* Under 1100px: the two panes stay side by side, with less padding. */
+@media (max-width: 1099.98px) {
 	body.ddex-fixed-layout {
-		overflow: auto;
+		padding: 10px;
 	}
 
 	.ddex-fixed-layout .ddex-shell {
-		flex-direction: column;
+		--ddex-shell-gap: 10px;
+		height: calc(100vh - 20px);
+	}
+}
+
+/* Under 720px: one pane at a time. The list shows until an entry opens; the entry has a back
+   button to the list. The page itself scrolls (no scroll boxes inside it). The calc's embedded
+   modal keeps its own single-pane layout. */
+@media (max-width: 719.98px) {
+	html.ddex-fixed-layout:not(.ddex-calc-modal),
+	html.ddex-fixed-layout:not(.ddex-calc-modal) body.ddex-fixed-layout {
+		height: auto;
+	}
+
+	html.ddex-fixed-layout:not(.ddex-calc-modal) body.ddex-fixed-layout {
+		overflow: visible !important;
+		padding: 0;
+	}
+
+	html.ddex-fixed-layout:not(.ddex-calc-modal) .ddex-shell {
+		display: block;
 		height: auto;
 		min-height: 100vh;
 	}
 
-	.ddex-fixed-layout .ddex-sidebar-slot {
-		flex: 0 0 auto;
-		max-width: none;
+	html.ddex-fixed-layout:not(.ddex-calc-modal) .ddex-shell.ddex-has-detail > .ddex-sidebar-slot,
+	html.ddex-fixed-layout:not(.ddex-calc-modal) .ddex-shell:not(.ddex-has-detail) > .ddex-content-slot {
+		display: none;
 	}
 
-	.ddex-fixed-layout .ddex-sidebar-slot > .pfx-panel {
+	html.ddex-fixed-layout:not(.ddex-calc-modal) .ddex-slot > .pfx-panel {
 		height: auto;
-		max-height: 24vh;
+		min-height: 100vh;
+		overflow: visible;
+		border: 0;
+		border-radius: 0;
 	}
 
-	.ddex-fixed-layout .ddex-content-slot {
-		flex: 1 1 auto;
-		min-height: 0;
-	}
-
-	.ddex-fixed-layout .ddex-content-slot > .pfx-panel {
-		height: calc(76vh - 40px);
-		max-height: none;
-		overflow: scroll;
-	}
-
-	.ddex-fixed-layout .ddex-content-panel .pfx-body {
-		min-height: 0;
-		overflow: auto;
-		-webkit-overflow-scrolling: touch;
+	html.ddex-fixed-layout:not(.ddex-calc-modal) .ddex-content-panel .pfx-backbutton {
+		display: inline-flex !important;
 	}
 }
 
@@ -744,4 +759,5 @@ body.ddex-fixed-layout {
 		margin: 0 auto;
 		max-width: 605px;
 	}
+}
 }

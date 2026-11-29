@@ -257,6 +257,19 @@ var PokedexSearchPanel = Panels.Panel.extend({
       }
       buf += "</div>";
     }
+    var gen5On = document.documentElement.classList.contains("gen5ui");
+    buf += '<div class="ddex-more-card ddex-interface-card">';
+    buf += "<h2>Interface</h2>";
+    buf += "<p>The Gen 5 interface matches the calc's Unova look. Your choice is saved in this browser.</p>";
+    buf += '<div class="ddex-more-actions">';
+    buf +=
+      '<button type="button" class="button ddex-gen5-toggle" aria-pressed="' +
+      (gen5On ? "true" : "false") +
+      '">Gen 5 interface: ' +
+      (gen5On ? "on" : "off") +
+      "</button>";
+    buf += "</div>";
+    buf += "</div>";
     buf += "</section>";
     this.$results.html(buf);
     if (pixelmon) this.filterPixelmonTrainers();

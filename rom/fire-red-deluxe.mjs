@@ -23,6 +23,7 @@ const SPECIES_ALIASES = {
   VENUSAURM: "Venusaur-Mega", CHARIZARDX: "Charizard-Mega-X", BLASTOISEM: "Blastoise-Mega",
   "KANGA-M": "Kangaskhan-Mega", "ALAKAZAM-M": "Alakazam-Mega", "GENGAR-M": "Gengar-Mega",
   "BEEDRILL-M": "Beedrill-Mega", "MEWTWO-Y": "Mewtwo-Mega-Y",
+  "PIDGEOT-M": "Pidgeot-Mega", "PINSIR-M": "Pinsir-Mega",
 };
 const MOVE_ALIASES = {
   "D. Iron Bash": "Double Iron Bash", "D Iron Bash": "Double Iron Bash",
@@ -31,8 +32,8 @@ const MOVE_ALIASES = {
 export const FIRE_RED_DELUXE_SPRITE_ALIASES = {
   GARTICUNO: "Articuno-Galar", GAPDOS: "Zapdos-Galar", GOLTRES: "Moltres-Galar",
   "ARTICUNO-K": "Articuno", "ZAPDOS-K": "Zapdos", "MOLTRES-K": "Moltres",
-  "RAICHU-X": "Raichu", "RAICHU-Y": "Raichu", "CLEFABLE-M": "Clefable",
-  DRAGONITEM: "Dragonite", URSAPLUFF: "Ursaring",
+  "RAICHU-X": "Raichu-Mega-X", "RAICHU-Y": "Raichu-Mega-Y", "CLEFABLE-M": "Clefable-Mega",
+  DRAGONITEM: "Dragonite-Mega", URSAPLUFF: "Ursaring",
   "Pikachu-Flying": "Pikachu", "Pikachu-Surfing": "Pikachu",
 };
 const toId = value => String(value).toLowerCase().replace(/[^a-z0-9]/g, "");

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import test from "node:test";
 import vm from "node:vm";
-import { resolveFireRedDeluxeSpecies } from "../rom/fire-red-deluxe.mjs";
+import { FIRE_RED_DELUXE_SPRITE_ALIASES, resolveFireRedDeluxeSpecies } from "../rom/fire-red-deluxe.mjs";
 
 function load(slug) {
   const scope = { exports: {} };
@@ -14,13 +14,21 @@ function load(slug) {
 
 test("Fire Red Deluxe resolves shortened regional forms without conflating variants", () => {
   for (const [raw, expected] of [["corsola-g", "Corsola-Galar"], ["GROWLITHEH", "Growlithe-Hisui"],
-    ["FARFETCHDG", "Farfetch’d-Galar"], ["TAUROS-PA", "Tauros-Paldea-Aqua"]]) {
+    ["FARFETCHDG", "Farfetch’d-Galar"], ["TAUROS-PA", "Tauros-Paldea-Aqua"],
+    ["pidgeot-m", "Pidgeot-Mega"], ["PINSIR-M", "Pinsir-Mega"]]) {
     assert.equal(resolveFireRedDeluxeSpecies(raw), expected);
   }
   assert.equal(resolveFireRedDeluxeSpecies("Corsola"), "Corsola");
 });
 
-for (const [slug, count, moveCount] of [["frd", 403, 354], ["frdnormal", 393, 354]]) {
+test("Fire Red Deluxe regeneration preserves the Z-A Mega sprite aliases", () => {
+  for (const [raw, sprite] of [["CLEFABLE-M", "Clefable-Mega"], ["RAICHU-X", "Raichu-Mega-X"],
+    ["RAICHU-Y", "Raichu-Mega-Y"], ["DRAGONITEM", "Dragonite-Mega"]]) {
+    assert.equal(FIRE_RED_DELUXE_SPRITE_ALIASES[raw], sprite);
+  }
+});
+
+for (const [slug, count, moveCount] of [["frd", 405, 354], ["frdnormal", 393, 354]]) {
   const { dex, index } = load(slug);
   test(`${slug} exports ROM stats, regional forms and Gen 3 move categories`, () => {
     assert.equal(Object.keys(dex.poks).length, count);
@@ -35,9 +43,19 @@ for (const [slug, count, moveCount] of [["frd", 403, 354], ["frdnormal", 393, 35
     assert.deepEqual(dex.moves.Fly.recoil, [25, 100]);
     if (slug === "frd") {
       assert.equal(dex.moves["Weather Ball (Water)"].t, "Water");
-      assert.equal(dex.moves["Weather Ball (Water)"].pp, 10);
+      assert.equal(dex.moves["Weather Ball (Water)"].pp, 15);
       assert.equal(dex.moves["Weather Ball (Fire)"].t, "Fire");
       assert.equal(dex.moves["Weather Ball"].t, "Normal");
+      assert.deepEqual(dex.poks["Pidgeot-Mega"].bs, { hp: 83, at: 145, df: 80, sp: 131, sa: 80, sd: 80 });
+      assert.deepEqual(dex.poks["Pidgeot-Mega"].abs, ["Limber"]);
+      assert.deepEqual(dex.poks["Pinsir-Mega"].bs, { hp: 75, at: 155, df: 120, sp: 105, sa: 65, sd: 90 });
+      assert.deepEqual(dex.poks["Pinsir-Mega"].abs, ["Hyper Cutter"]);
+      assert.ok(!dex.poks["PIDGEOT-M"]);
+      assert.ok(!dex.poks["PINSIR-M"]);
+      assert.deepEqual(dex.poks.Ditto.learnset_info.learnset, [[1, "Pound"], [25, "Recover"], [40, "Transform"]]);
+      assert.ok(dex.poks.Mew.learnset_info.learnset.some(([level, move]) => level === 70 && move === "Transform"));
+      assert.ok(dex.poks.Butterfree.learnset_info.tms.includes("Calm Mind"));
+      assert.ok(!dex.poks["Sandy Shocks"].learnset_info.tms.includes("Ice Beam"));
     }
   });
 
@@ -59,5 +77,8 @@ for (const [slug, count, moveCount] of [["frd", 403, 354], ["frdnormal", 393, 35
       }
     }
     for (const id of ["corsolagalar", "growlithehisui", "farfetchdgalar"]) assert.ok(entries.has(`${id}:pokemon`), id);
+    if (slug === "frd") {
+      for (const id of ["pidgeotmega", "pinsirmega"]) assert.ok(entries.has(`${id}:pokemon`), id);
+    }
   });
 }

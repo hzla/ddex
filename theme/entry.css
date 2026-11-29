@@ -1,0 +1,201 @@
+/* Entry pages (Pokémon, move, item, ability, location…), for both looks.
+   Layout answers to the width of the entry pane (a size container), not the window. */
+
+.ddex-fixed-layout .ddex-content-panel {
+  container: dxentry / inline-size;
+}
+
+.ddex-fixed-layout .ddex-detail-shell {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+}
+.ddex-fixed-layout .ddex-detail-primary,
+.ddex-fixed-layout .ddex-detail-secondary {
+  min-width: 0;
+}
+.ddex-fixed-layout .ddex-detail-primary {
+  container: dxprimary / inline-size;
+}
+
+@container dxentry (min-width: 900px) {
+  .ddex-fixed-layout .ddex-detail-shell {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 28px;
+  }
+  .ddex-fixed-layout .ddex-detail-shell:has(> .ddex-detail-secondary-empty) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Location pages stay one column at every width, so encounter tables get the full width and
+   their one-line row layout (rows.css) applies on desktop. Land tables come first, then water. */
+.ddex-fixed-layout .ddex-detail-shell.ddex-encounter-layout,
+.ddex-fixed-layout .ddex-detail-shell.ddex-encounter-layout:has(> .ddex-detail-secondary-empty) {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+}
+
+/* Pokémon page under 900px: Info and Moves become tabs (added by ddex-ui.js). */
+.ddex-fixed-layout .ddex-pk-tabs {
+  display: none;
+}
+@container dxentry (max-width: 899.98px) {
+  .ddex-fixed-layout .ddex-pk-tabs {
+    display: flex;
+  }
+  .ddex-fixed-layout .ddex-detail-shell[data-pk-tab="info"] > .ddex-detail-secondary,
+  .ddex-fixed-layout .ddex-detail-shell[data-pk-tab="moves"] > .ddex-detail-primary {
+    display: none;
+  }
+}
+
+/* Base stats table: the bar takes the spare width; min−/max+ show when there's room. */
+.ddex-fixed-layout table.stats {
+  width: 100%;
+  margin-top: 0;
+  table-layout: auto;
+}
+.ddex-fixed-layout table.stats td[style*="width"] {
+  width: auto !important;
+}
+.ddex-fixed-layout table.stats td.statbar {
+  width: 100%;
+  min-width: 40px;
+}
+.ddex-fixed-layout table.stats .statbar span {
+  max-width: 100%;
+}
+.ddex-fixed-layout table.stats td.stat,
+.ddex-fixed-layout table.stats td.bst {
+  width: auto;
+  gap: 4px;
+  white-space: nowrap;
+}
+.ddex-fixed-layout table.stats td,
+.ddex-fixed-layout table.stats th {
+  padding-left: 4px;
+  padding-right: 4px;
+}
+.ddex-fixed-layout table.stats .ministat,
+.ddex-fixed-layout table.stats th.ministat {
+  display: table-cell;
+  width: auto;
+  padding: 1px 4px;
+  white-space: nowrap;
+}
+@container dxprimary (max-width: 459.98px) {
+  .ddex-fixed-layout table.stats tr > :nth-child(4).ministat:not([colspan]),
+  .ddex-fixed-layout table.stats tr > :nth-child(7).ministat:not([colspan]) {
+    display: none;
+  }
+}
+@container dxprimary (max-width: 339.98px) {
+  .ddex-fixed-layout table.stats .ministat:not([colspan]) {
+    display: none;
+  }
+}
+
+.ddex-fixed-layout .ddex-pk-tabs {
+  gap: 8px;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+}
+.ddex-fixed-layout .ddex-pk-tabs li {
+  margin: 0;
+  padding: 0;
+}
+.ddex-fixed-layout .ddex-pk-tabs .button {
+  padding: 6px 16px;
+}
+
+/* The "at level" field spans the min/max columns; take it out of the column layout so hiding
+   columns at narrow widths doesn't widen the table. */
+.ddex-fixed-layout table.stats {
+  position: relative;
+}
+.ddex-fixed-layout table.stats tr:last-child > td.ministat[colspan] {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  padding: 0;
+  white-space: nowrap;
+}
+
+/* Evolution chains wrap instead of widening the page. */
+.ddex-fixed-layout table.evos,
+.ddex-fixed-layout table.evos > tbody,
+.ddex-fixed-layout table.evos > tbody > tr {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  max-width: 100%;
+}
+.ddex-fixed-layout table.evos > tbody {
+  width: 100%;
+}
+.ddex-fixed-layout table.evos > tbody > tr {
+  gap: 2px 4px;
+}
+.ddex-fixed-layout table.evos > tbody > tr > td {
+  display: block;
+}
+
+/* Evolution chain: Pokémon chips, with the method written over the arrow that leads to each one.
+   An arrow and the stage it leads to share a cell, so a chain that wraps keeps them together.
+   Each arrow step is as tall as a chip, so branched evolutions line up with their arrows. */
+.ddex-fixed-layout table.evos > tbody > tr {
+  gap: 6px 4px;
+}
+.ddex-fixed-layout table.evos > tbody > tr > td {
+  padding: 0;
+  vertical-align: middle;
+}
+.ddex-fixed-layout table.evos > tbody > tr > td:first-child,
+.ddex-fixed-layout table.evos .evo-stage-entries {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.ddex-fixed-layout table.evos td.evo-stage {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.ddex-fixed-layout table.evos .evo-entry {
+  display: flex;
+  align-items: center;
+  min-height: 36px;
+}
+.ddex-fixed-layout table.evos .evo-param {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.ddex-fixed-layout table.evos .evo-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 4px;
+  font-size: 11px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.ddex-fixed-layout table.evos .evo-step-label:empty {
+  display: none;
+}
+.ddex-fixed-layout table.evos .evo-step-arrow {
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* Sprite: a fixed gap to the type/size details beside it. */
+.ddex-fixed-layout .dexentry img.sprite {
+  margin: 0 16px 12px 0;
+}

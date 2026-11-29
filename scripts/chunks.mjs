@@ -39,6 +39,7 @@ export const scriptChunks = {
     "js/pokedex-moves.js",
     "js/pokedex-encounters.js",
     "js/pokedex-search.js",
+    "js/ddex-ui.js",
     "js/router.js",
   ],
   "rom-tools": [
@@ -52,6 +53,9 @@ export const styleChunks = {
     "theme/main.css",
     "theme/utilichart.css",
     "theme/pokedex.css",
+    "theme/rows.css",
+    "theme/entry.css",
+    "theme/gen5.css",
   ],
   embedded: [
     "theme/embedded.css",

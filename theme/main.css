@@ -1,3 +1,6 @@
+/* Legacy styles sit in a cascade layer so the row layouts (rows.css) and the Gen 5 skin
+   (gen5.css) can override them without out-specifying them. */
+@layer ddex-legacy {
 input:focus,
 select:focus,
 textarea:focus,
@@ -215,4 +218,5 @@ a.subtle:hover {
 	align-items: center;
 	gap: 8px;
 	min-width: 120px;
+}
 }

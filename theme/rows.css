@@ -1,0 +1,414 @@
+/* Result rows, for both looks.
+
+   Every list (ul.utilichart) is a size container, and every row is a CSS grid whose areas are
+   named after its cells. The template depends on the width of the LIST, not the window, so the
+   same row works in the sidebar, the entry pane, the calc's embedded dex and a phone.
+   Medium is the default template; wide and narrow come from @container rules. Text cells end in
+   an ellipsis instead of growing, numbers sit in ch columns, and a cell that no longer fits moves
+   to a second line or is dropped in a fixed order. Sort rows and list headers use the same
+   templates, so their labels sit over their values.
+
+   The legacy stylesheets are in the "ddex-legacy" cascade layer; these rules are unlayered, so
+   they win without needing higher specificity. */
+
+.utilichart {
+  container: dxlist / inline-size;
+}
+
+/* ---------- Row and cell reset ---------- */
+.utilichart li > a.ddex-row,
+.utilichart .sortrow.ddex-sortrow {
+  display: grid;
+  align-items: center;
+  justify-content: stretch;
+  column-gap: 8px;
+  row-gap: 2px;
+  width: auto;
+  max-width: none;
+  height: auto;
+  min-height: 0;
+  box-sizing: border-box;
+  padding: 4px 8px;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.utilichart li > a.ddex-row > *,
+.utilichart li > a.ddex-row .ddex-search-detailgroup > *,
+.utilichart li > a.ddex-row .ddex-encounter-detailgroup > *,
+.utilichart .sortrow.ddex-sortrow > *,
+.utilichart .sortrow.ddex-sortrow .ddex-stats > * {
+  float: none;
+  display: block;
+  flex: none;
+  justify-self: stretch;
+  width: auto;
+  min-width: 0;
+  max-width: none;
+  height: auto;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  line-height: 1.3;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.utilichart li > a.ddex-row .ddex-search-detailgroup,
+.utilichart li > a.ddex-row .ddex-encounter-detailgroup {
+  display: contents;
+}
+
+/* Per-row labels (Power, Acc, PP, HP…) are replaced by the list's header row. */
+.utilichart li > a.ddex-row .ddex-stats em,
+.utilichart li > a.ddex-row .bstcol em,
+.utilichart li > a.ddex-row .labelcol em,
+.utilichart li > a.ddex-row .pplabelcol em {
+  display: none;
+}
+
+/* ---------- Cells → areas ---------- */
+.utilichart .ddex-row .tagcol, .utilichart .ddex-sortrow .tagsortcol { grid-area: tg; }
+.utilichart .ddex-row .levelcol { grid-area: lv; }
+.utilichart .ddex-row .iconcol, .utilichart .ddex-row .itemiconcol, .utilichart .ddex-sortrow .numsortcol { grid-area: ic; }
+.utilichart .ddex-row :is(.pokemonnamecol, .shortpokemonnamecol, .namecol, .movenamecol, .shortmovenamecol),
+.utilichart .ddex-sortrow :is(.pnamesortcol, .movenamesortcol) { grid-area: nm; }
+.utilichart .ddex-row .typecol, .utilichart .ddex-sortrow .typesortcol, .utilichart .ddex-sortrow .movetypesortcol { grid-area: ty; }
+.utilichart .ddex-row .categorycol, .utilichart .ddex-sortrow .categorysortcol { grid-area: ct; }
+.utilichart .ddex-row .ddex-powercol, .utilichart .ddex-sortrow .powersortcol { grid-area: pw; }
+.utilichart .ddex-row .ddex-acccol, .utilichart .ddex-sortrow .accuracysortcol { grid-area: ac; }
+.utilichart .ddex-row .pplabelcol, .utilichart .ddex-sortrow .ppsortcol { grid-area: pp; }
+.utilichart .ddex-row :is(.movedesccol, .itemdesccol, .abilitydesccol), .utilichart .ddex-sortrow .descsortcol { grid-area: ds; }
+.utilichart .ddex-row .abilitycol, .utilichart .ddex-sortrow .abilitysortcol { grid-area: ab; }
+.utilichart .ddex-row .encountermovecol, .utilichart .ddex-sortrow .movessortcol { grid-area: mv; }
+.utilichart .ddex-row .ddex-stats, .utilichart .ddex-sortrow .ddex-stats { grid-area: st; }
+.utilichart .ddex-row .bstcol, .utilichart .ddex-sortrow .bstsortcol { grid-area: bst; }
+.utilichart .ddex-row .nuzlocke-sprite-strip { grid-area: strip; }
+.utilichart .ddex-row :is(.filtercol, .illegalcol) { grid-column: 1 / -1; }
+
+/* ---------- Shared cell styles ---------- */
+.utilichart li > a.ddex-row .iconcol {
+  width: 40px;
+  height: 30px;
+}
+.utilichart li > a.ddex-row .iconcol span {
+  width: 40px;
+  height: 30px;
+  transform: none;
+}
+.utilichart li > a.ddex-row .typecol {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.utilichart li > a.ddex-row .typecol .ddex-row-type-icon,
+.utilichart li > a.ddex-row .typecol .ddex-row-type-icon-missing {
+  flex: none;
+  margin: 0;
+  width: 20px;
+  height: 20px;
+}
+.utilichart li > a.ddex-row .categorycol img {
+  display: block;
+  width: 32px;
+  height: 14px;
+}
+.utilichart li > a.ddex-row .abilitycol .ddex-ab + .ddex-ab::before {
+  content: " / ";
+  opacity: 0.6;
+}
+.utilichart :is(.ddex-row, .ddex-sortrow) .ddex-stats {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  column-gap: 2px;
+}
+.utilichart :is(.ddex-row, .ddex-sortrow) .ddex-stats > *,
+.utilichart :is(.ddex-row, .ddex-sortrow) :is(.bstcol, .bstsortcol, .ddex-powercol, .ddex-acccol, .pplabelcol, .powersortcol, .accuracysortcol, .ppsortcol) {
+  display: block;
+  text-align: right;
+}
+.utilichart li > a.ddex-row .bstcol {
+  font-weight: 700;
+}
+.utilichart li > a.ddex-row .ddex-power-value {
+  font-size: inherit;
+}
+
+/* ---------- Pokémon rows ----------
+   Medium (340–679): two lines; the six stats sit under types + BST.
+   Wide (680+, 720+ with a tag): one line. Narrow (<340): stats move to the sort row. */
+.utilichart :is(a.ddex-row-mon, .ddex-sortrow-mon) {
+  grid-template-columns: 40px minmax(0, 1fr) 100px 44px;
+  grid-template-areas: "ic nm ty bst" "ic ab st st";
+}
+.utilichart :is(a.ddex-row-mon.ddex-row-tag, .ddex-sortrow-mon.ddex-sortrow-tag) {
+  grid-template-columns: 36px 40px minmax(0, 1fr) 100px 44px;
+  grid-template-areas: "tg ic nm ty bst" "tg ic ab st st";
+}
+.utilichart :is(a.ddex-row-mon.ddex-row-compact, .ddex-sortrow-mon.ddex-sortrow-compact) {
+  grid-template-columns: 40px 40px minmax(0, 1fr) 100px;
+  grid-template-areas: "tg ic nm ty";
+}
+@container dxlist (min-width: 680px) {
+  .utilichart :is(a.ddex-row-mon, .ddex-sortrow-mon):not(.ddex-row-tag, .ddex-sortrow-tag) {
+    grid-template-columns: 40px minmax(11ch, 1fr) 100px minmax(15ch, 1.2fr) 220px 44px;
+    grid-template-areas: "ic nm ty ab st bst";
+  }
+  .utilichart :is(a.ddex-row-mon, .ddex-sortrow-mon):not(.ddex-row-tag, .ddex-sortrow-tag) .ddex-stats {
+    column-gap: 6px;
+  }
+}
+@container dxlist (min-width: 720px) {
+  .utilichart :is(a.ddex-row-mon.ddex-row-tag, .ddex-sortrow-mon.ddex-sortrow-tag):not(.ddex-row-compact, .ddex-sortrow-compact) {
+    grid-template-columns: 36px 40px minmax(11ch, 1fr) 100px minmax(15ch, 1.2fr) 220px 44px;
+    grid-template-areas: "tg ic nm ty ab st bst";
+  }
+}
+@container dxlist (max-width: 339.98px) {
+  .utilichart a.ddex-row-mon {
+    grid-template-columns: 40px 100px minmax(0, 1fr) 40px;
+    grid-template-areas: "ic nm nm bst" "ic ty ab ab";
+  }
+  .utilichart a.ddex-row-mon.ddex-row-tag:not(.ddex-row-compact) {
+    grid-template-columns: 32px 40px 100px minmax(0, 1fr) 40px;
+    grid-template-areas: "tg ic nm nm bst" "tg ic ty ab ab";
+  }
+  .utilichart a.ddex-row-mon.ddex-row-compact {
+    grid-template-columns: 32px 40px minmax(0, 1fr) auto;
+  }
+  .utilichart a.ddex-row-mon .ddex-stats {
+    display: none;
+  }
+  /* The sort row becomes a wrapping line of sort buttons. */
+  .utilichart .sortrow.ddex-sortrow-mon {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 10px;
+  }
+  .utilichart .sortrow.ddex-sortrow-mon .ddex-stats {
+    display: contents;
+  }
+}
+
+/* Ability page: the list is about abilities, so they get the whole second line and wrap. */
+.utilichart.ddex-ability-pokemon-list a.ddex-row-mon {
+  grid-template-columns: 40px minmax(0, 1fr) 100px;
+  grid-template-areas: "ic nm ty" "ic ab ab";
+}
+.utilichart.ddex-ability-pokemon-list li > a.ddex-row-mon .abilitycol {
+  white-space: normal;
+}
+
+/* ---------- Move rows ----------
+   Medium (360–559): no description. Wide adds it; narrow drops the category. */
+.utilichart li > a.ddex-row.ddex-row-move,
+.utilichart .sortrow.ddex-sortrow.ddex-sortrow-move {
+  column-gap: 6px;
+}
+.utilichart :is(a.ddex-row-move, .ddex-sortrow-move) {
+  --dx-ty: 24px;
+  grid-template-columns: minmax(140px, 1fr) var(--dx-ty) 34px 4ch 4ch 3ch;
+  grid-template-areas: "nm ty ct pw ac pp";
+  column-gap: 6px;
+}
+.utilichart :is(a.ddex-row-move.ddex-row-tag, .ddex-sortrow-move.ddex-sortrow-tag) {
+  grid-template-columns: 34px minmax(140px, 1fr) var(--dx-ty) 34px 4ch 4ch 3ch;
+  grid-template-areas: "tg nm ty ct pw ac pp";
+}
+.utilichart li > a.ddex-row-move .movedesccol,
+.utilichart .ddex-sortrow-move .descsortcol {
+  display: none;
+}
+@container dxlist (min-width: 560px) {
+  .utilichart :is(a.ddex-row-move, .ddex-sortrow-move) {
+    grid-template-columns: minmax(150px, 200px) var(--dx-ty) 34px 4ch 4ch 3ch minmax(0, 1fr);
+    grid-template-areas: "nm ty ct pw ac pp ds";
+    column-gap: 8px;
+  }
+  .utilichart :is(a.ddex-row-move.ddex-row-tag, .ddex-sortrow-move.ddex-sortrow-tag) {
+    grid-template-columns: 34px minmax(150px, 200px) var(--dx-ty) 34px 4ch 4ch 3ch minmax(0, 1fr);
+    grid-template-areas: "tg nm ty ct pw ac pp ds";
+  }
+  .utilichart li > a.ddex-row-move .movedesccol,
+  .utilichart .ddex-sortrow-move .descsortcol {
+    display: block;
+  }
+}
+@container dxlist (max-width: 359.98px) {
+  .utilichart :is(a.ddex-row-move, .ddex-sortrow-move) {
+    grid-template-columns: minmax(80px, 1fr) var(--dx-ty) 4ch 4ch 3ch;
+    grid-template-areas: "nm ty pw ac pp";
+    column-gap: 5px;
+  }
+  .utilichart :is(a.ddex-row-move.ddex-row-tag, .ddex-sortrow-move.ddex-sortrow-tag) {
+    grid-template-columns: 30px minmax(80px, 1fr) var(--dx-ty) 4ch 4ch 3ch;
+    grid-template-areas: "tg nm ty pw ac pp";
+    column-gap: 5px;
+  }
+  .utilichart li > a.ddex-row-move .categorycol,
+  .utilichart .ddex-sortrow-move .categorysortcol {
+    display: none;
+  }
+}
+
+/* ---------- Encounter rows (location pages) ----------
+   Wide (700+): one line. Medium (480–699): abilities beside the four moves.
+   Narrow: types and abilities on line 2, the moves on lines 3–4. */
+/* The caught toggle is positioned over the row's right edge (legacy CSS); leave room for it. */
+.utilichart li.ddex-encounter-result-with-toggle > a.ddex-row-enc {
+  padding-right: 40px;
+}
+.utilichart a.ddex-row-enc {
+  grid-template-columns: 44px 48px 40px minmax(0, 1fr) 100px;
+  grid-template-areas: "tg lv ic nm ty" "ab ab ab mv mv";
+  row-gap: 4px;
+}
+.utilichart li > a.ddex-row-enc .encounterabilitycol {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  white-space: normal;
+}
+.utilichart li > a.ddex-row-enc .encountermovecol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px 10px;
+}
+.utilichart li > a.ddex-row-enc .ddex-enc-move {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.utilichart li > a.ddex-row-enc .ddex-enc-move .ddex-row-type-icon {
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+.utilichart li > a.ddex-row-enc .ddex-enc-move-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@container dxlist (min-width: 700px) {
+  .utilichart a.ddex-row-enc {
+    grid-template-columns: 44px 48px 40px minmax(10ch, 0.8fr) 100px minmax(16ch, 1fr) minmax(250px, 1.4fr);
+    grid-template-areas: "tg lv ic nm ty ab mv";
+    column-gap: 10px;
+  }
+}
+@container dxlist (max-width: 479.98px) {
+  .utilichart a.ddex-row-enc {
+    grid-template-columns: 40px 48px 40px minmax(0, 1fr);
+    grid-template-areas: "tg lv ic nm" "ty ty ty ab" "mv mv mv mv";
+  }
+  .utilichart li > a.ddex-row-enc .encounterabilitycol {
+    -webkit-line-clamp: 1;
+  }
+}
+
+/* ---------- Location rows (Areas list) ---------- */
+.utilichart a.ddex-row-loc {
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "nm strip";
+}
+/* Location rows hold a hover button (Missed) positioned over them; keep them as tall as it. */
+.utilichart li > a.ddex-row.ddex-row-loc {
+  min-height: 36px;
+}
+.utilichart li.result:has(> a.ddex-row) {
+  min-height: 0;
+}
+.utilichart a.ddex-row-loc.ddex-row-tag {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas: "tg nm strip";
+}
+.utilichart li > a.ddex-row-loc .nuzlocke-sprite-strip {
+  display: flex;
+  align-items: center;
+}
+@container dxlist (max-width: 339.98px) {
+  .utilichart a.ddex-row-loc {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "nm" "strip";
+  }
+  .utilichart a.ddex-row-loc.ddex-row-tag {
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas: "tg nm" "strip strip";
+  }
+}
+
+/* ---------- Item and ability rows ---------- */
+.utilichart a.ddex-row-item {
+  grid-template-columns: 24px minmax(10ch, 16ch) minmax(0, 1fr);
+  grid-template-areas: "ic nm ds";
+}
+.utilichart a.ddex-row-ability {
+  grid-template-columns: minmax(10ch, 16ch) minmax(0, 1fr);
+  grid-template-areas: "nm ds";
+}
+.utilichart li > a.ddex-row-item .itemiconcol {
+  width: 24px;
+  height: 24px;
+}
+.utilichart li > a:is(.ddex-row-item, .ddex-row-ability) :is(.itemdesccol, .abilitydesccol) {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  white-space: normal;
+}
+@container dxlist (max-width: 379.98px) {
+  .utilichart a.ddex-row-item {
+    grid-template-columns: 24px minmax(0, 1fr);
+    grid-template-areas: "ic nm" "ic ds";
+  }
+  .utilichart a.ddex-row-ability {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "nm" "ds";
+  }
+}
+
+/* ---------- Sort rows and list headers ---------- */
+.utilichart li.ddex-sort-row {
+  height: auto;
+  min-height: 0;
+}
+.utilichart .sortrow.ddex-sortrow {
+  border: 1px solid transparent;
+  border-top: 0;
+  border-bottom: 0;
+  margin: 0 5px;
+}
+.utilichart .sortrow.ddex-sortrow > *,
+.utilichart .sortrow.ddex-sortrow .ddex-stats > * {
+  border: 0;
+  background: none;
+  font-size: 11px;
+  cursor: default;
+}
+.utilichart .sortrow.ddex-sortrow > button,
+.utilichart .sortrow.ddex-sortrow .ddex-stats > button {
+  cursor: pointer;
+}
+
+/* "Where to find it" rows on a Pokémon page: the Route button stays on the row. */
+.utilichart .ddex-route-result-inner {
+  flex-wrap: nowrap;
+  align-items: center;
+}
+.utilichart .ddex-route-result-inner > .ddex-route-location-link {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.utilichart .ddex-route-result-inner .ddex-route-location-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.utilichart .ddex-route-result-inner > .ddex-route-toggle-button {
+  flex: none;
+}

@@ -16,6 +16,30 @@
       href="/theme/utilichart.css?b35a"
     />
     <link rel="stylesheet" href="/theme/pokedex.css?b35b" />
+    <link rel="stylesheet" href="/theme/rows.css?r1" />
+    <link rel="stylesheet" href="/theme/entry.css?e1" />
+    <link rel="stylesheet" href="/theme/gen5.css?g5b" />
+    <script>
+      (function () {
+        /* Gen 5 interface: on unless switched off. ?gen5ui=1|0 (saved unless embedded) wins, then the saved choice. */
+        try {
+          var params = new URLSearchParams(window.location.search || "");
+          var explicit = params.get("gen5ui");
+          var saved = null;
+          try { saved = localStorage.getItem("gen5ui"); } catch (error) {}
+          var embeddedValue = params.get("embedded");
+          var embedded = params.has("embedded") && !/^(?:0|false|off|no)$/i.test(String(embeddedValue || "").trim());
+          if (explicit === "1" || explicit === "0") {
+            saved = explicit;
+            /* The calc's embedded dex follows the calc's look without changing the saved choice. */
+            if (!embedded) {
+              try { localStorage.setItem("gen5ui", explicit); } catch (error) {}
+            }
+          }
+          if (saved !== "0") document.documentElement.classList.add("gen5ui");
+        } catch (error) {}
+      })();
+    </script>
     <script>
       (function () {
         var params = new URLSearchParams(window.location.search || "");
@@ -115,8 +139,9 @@
     <script src="/js/pokedex-moves.js?2"></script>
     <script src="/js/pokedex-encounters.js?8"></script>
     <script src="/js/pokedex-search.js?3"></script>
+    <script src="/js/ddex-ui.js?1"></script>
     <script type="module" src="/rom/loader.js?c"></script>
-    <script src="/js/overrides.js?frdeluxe1"></script>
+    <script src="/js/overrides.js?wishy-washy-redux-20261114"></script>
     <script src="/js/nuzlocke-box.js?1"></script>
     <script src="/js/router.js?2"></script>
 

@@ -2336,7 +2336,11 @@ async function loadRequestedGameOverrides(gameName) {
   if (!gameName) return false;
   const sourceGameName = normalizeGameSourceKey(gameName);
   if (!sourceGameName) return false;
-  const versionQuery = sourceGameName === "badem" ? "?v=1.0.8.3-full" : "";
+  const versionQuery = {
+    badem: "?v=1.0.8.3-full",
+    frd: "?v=20261106",
+    wishywashywhite2redux: "?v=20261114",
+  }[sourceGameName] || "";
   clearRomCache();
   game = sourceGameName;
   if (gameTitles[gameName] || gameTitles[sourceGameName]) {

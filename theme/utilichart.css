@@ -1,3 +1,6 @@
+/* Legacy styles sit in a cascade layer so the row layouts (rows.css) and the Gen 5 skin
+   (gen5.css) can override them without out-specifying them. */
+@layer ddex-legacy {
 .utilichart, .utilichart li {
 	list-style-type: none;
 	margin: 0;
@@ -466,4 +469,5 @@ ul {
 	.sortrow {
 		display: none;
 	}
+}
 }

@@ -82,6 +82,8 @@
       Dex.escapeHTML(withDexBase("/img/typeicons/" + typeName + ".png")) +
       '" alt="' +
       Dex.escapeHTML(typeName) +
+      '" data-type="' +
+      Dex.escapeHTML(toID(typeName)) +
       '" />'
     );
   }
@@ -121,6 +123,55 @@
     }
 
     return entries;
+  }
+
+  // One span per ability, so rows can lay them out on one line with separators.
+  function joinAbilityEntries(entries) {
+    var buf = "";
+    for (var i = 0; i < entries.length; i++) {
+      buf += '<span class="ddex-ab">' + entries[i] + "</span>";
+    }
+    return buf;
+  }
+
+  // Adds row classes to an attribute string that may already carry class="cur".
+  function withRowClass(attrs, className) {
+    attrs = attrs || "";
+    if (/\sclass="/.test(attrs)) {
+      return attrs.replace(/\sclass="/, ' class="' + className + " ");
+    }
+    return attrs + ' class="' + className + '"';
+  }
+
+  function rowTypeId(type) {
+    return toID(type || "") || "unknown";
+  }
+
+  // Type, category, power, accuracy and PP cells shared by every move row.
+  // Accuracy 101 (and true) means the move can't miss, shown as a dash.
+  function renderMoveStatCells(move, pp) {
+    var accuracy = move.accuracy;
+    var accuracyText =
+      accuracy && accuracy !== true && Number(accuracy) <= 100 ? accuracy : "&mdash;";
+    var power =
+      move.category !== "Status" && move.basePower ? move.basePower : "&mdash;";
+    return (
+      '<span class="col typecol ddex-move-typecol">' +
+      getRowTypeIcon(move.type) +
+      "</span> " +
+      '<span class="col categorycol ddex-move-categorycol">' +
+      Dex.getCategoryIcon(move.category) +
+      "</span> " +
+      '<span class="col labelcol ddex-powercol"><em>Power</em> <span class="ddex-power-value">' +
+      power +
+      "</span></span> " +
+      '<span class="col labelcol ddex-acccol"><em>Acc</em> ' +
+      accuracyText +
+      "</span> " +
+      '<span class="col pplabelcol"><em>PP</em> ' +
+      pp +
+      "</span> "
+    );
   }
 
   //
@@ -461,7 +512,7 @@
     return "Error: not found";
   };
   Search.prototype.renderPokemonSortRow = function () {
-    var buf = '<li class="result ddex-sort-row"><div class="sortrow">';
+    var buf = '<li class="result ddex-sort-row"><div class="sortrow ddex-sortrow ddex-sortrow-mon">';
     buf +=
       '<button class="sortcol numsortcol' +
       (!this.sortCol ? " cur" : "") +
@@ -480,6 +531,7 @@
       '<button class="sortcol abilitysortcol' +
       (this.sortCol === "ability" ? " cur" : "") +
       '" data-sort="ability">Abilities</button>';
+    buf += '<span class="ddex-stats">';
     buf +=
       '<button class="sortcol statsortcol' +
       (this.sortCol === "hp" ? " cur" : "") +
@@ -511,15 +563,16 @@
       '<button class="sortcol statsortcol' +
       (this.sortCol === "spe" ? " cur" : "") +
       '" data-sort="spe">Spe</button>';
+    buf += "</span>";
     buf +=
-      '<button class="sortcol statsortcol' +
+      '<button class="sortcol statsortcol bstsortcol' +
       (this.sortCol === "bst" ? " cur" : "") +
       '" data-sort="bst">BST</button>';
     buf += "</div></li>";
     return buf;
   };
   Search.prototype.renderMoveSortRow = function () {
-    var buf = '<li class="result ddex-sort-row"><div class="sortrow">';
+    var buf = '<li class="result ddex-sort-row"><div class="sortrow ddex-sortrow ddex-sortrow-move">';
     buf +=
       '<button class="sortcol movenamesortcol' +
       (this.sortCol === "name" ? " cur" : "") +
@@ -529,7 +582,7 @@
       (this.sortCol === "type" ? " cur" : "") +
       '" data-sort="type">Type</button>';
     buf +=
-      '<button class="sortcol movetypesortcol' +
+      '<button class="sortcol movetypesortcol categorysortcol' +
       (this.sortCol === "category" ? " cur" : "") +
       '" data-sort="category">Cat</button>';
     buf +=
@@ -562,7 +615,7 @@
         ' href="' + Search.urlRoot + "pokemon/" + id + '" data-target="push"';
     var buf =
       '<li class="result"><a' +
-      attrs +
+      withRowClass(attrs, "ddex-row ddex-row-mon") +
       ' data-entry="pokemon|' +
       BattleLog.escapeHTML(pokemon.name) +
       '">';
@@ -638,7 +691,7 @@
 
       return (
         '<span class="col abilitycol ddex-stacked-abilitycol">' +
-        abilityEntries.join("<br />") +
+        joinAbilityEntries(abilityEntries) +
         "</span>"
       );
     }
@@ -653,29 +706,24 @@
 
     // base stats
     var stats = pokemon.baseStats;
-    buf +=
-      '<span class="col statcol"><em>HP</em><br />' + stats.hp + "</span> ";
-    buf +=
-      '<span class="col statcol"><em>Atk</em><br />' + stats.atk + "</span> ";
-    buf +=
-      '<span class="col statcol"><em>Def</em><br />' + stats.def + "</span> ";
+    buf += '<span class="ddex-stats">';
+    buf += '<span class="col statcol"><em>HP</em> ' + stats.hp + "</span>";
+    buf += '<span class="col statcol"><em>Atk</em> ' + stats.atk + "</span>";
+    buf += '<span class="col statcol"><em>Def</em> ' + stats.def + "</span>";
     if (gen >= 2) {
-      buf +=
-        '<span class="col statcol"><em>SpA</em><br />' + stats.spa + "</span> ";
-      buf +=
-        '<span class="col statcol"><em>SpD</em><br />' + stats.spd + "</span> ";
+      buf += '<span class="col statcol"><em>SpA</em> ' + stats.spa + "</span>";
+      buf += '<span class="col statcol"><em>SpD</em> ' + stats.spd + "</span>";
     } else {
-      buf +=
-        '<span class="col statcol"><em>Spc</em><br />' + stats.spa + "</span> ";
+      buf += '<span class="col statcol"><em>Spc</em> ' + stats.spa + "</span>";
     }
-    buf +=
-      '<span class="col statcol"><em>Spe</em><br />' + stats.spe + "</span> ";
+    buf += '<span class="col statcol"><em>Spe</em> ' + stats.spe + "</span>";
+    buf += "</span> ";
     var bst = 0;
     for (i in stats) {
       if (i === "spd" && gen === 1) continue;
       bst += stats[i];
     }
-    buf += '<span class="col bstcol"><em>BST<br />' + bst + "</em></span> ";
+    buf += '<span class="col bstcol"><em>BST</em> ' + bst + "</span> ";
 
     buf += "</a></li>";
 
@@ -697,7 +745,7 @@
         '" data-target="push"';
     var buf =
       "<a" +
-      attrs +
+      withRowClass(attrs, "ddex-row ddex-row-mon ddex-row-tag" + (options && options.compact ? " ddex-row-compact" : "")) +
       ' data-entry="pokemon|' +
       BattleLog.escapeHTML(pokemon.name) +
       '">';
@@ -743,40 +791,23 @@
     var abilityEntries = collectUniqueAbilityEntries(pokemon.abilities);
     buf += '<span class="ddex-search-detailgroup">';
     buf += '<span class="col abilitycol ddex-stacked-abilitycol">';
-    buf += abilityEntries.length ? abilityEntries.join("<br />") : "";
+    buf += joinAbilityEntries(abilityEntries);
     buf += "</span>";
     buf += "</span>";
 
     // base stats
-    buf += '<span style="float:left;min-height:26px">';
-    buf +=
-      '<span class="col statcol"><em>HP</em><br />' +
-      pokemon.baseStats.hp +
-      "</span> ";
-    buf +=
-      '<span class="col statcol"><em>Atk</em><br />' +
-      pokemon.baseStats.atk +
-      "</span> ";
-    buf +=
-      '<span class="col statcol"><em>Def</em><br />' +
-      pokemon.baseStats.def +
-      "</span> ";
-    buf +=
-      '<span class="col statcol"><em>SpA</em><br />' +
-      pokemon.baseStats.spa +
-      "</span> ";
-    buf +=
-      '<span class="col statcol"><em>SpD</em><br />' +
-      pokemon.baseStats.spd +
-      "</span> ";
-    buf +=
-      '<span class="col statcol"><em>Spe</em><br />' +
-      pokemon.baseStats.spe +
-      "</span> ";
+    var tagStats = pokemon.baseStats;
+    buf += '<span class="ddex-stats">';
+    buf += '<span class="col statcol"><em>HP</em> ' + tagStats.hp + "</span>";
+    buf += '<span class="col statcol"><em>Atk</em> ' + tagStats.atk + "</span>";
+    buf += '<span class="col statcol"><em>Def</em> ' + tagStats.def + "</span>";
+    buf += '<span class="col statcol"><em>SpA</em> ' + tagStats.spa + "</span>";
+    buf += '<span class="col statcol"><em>SpD</em> ' + tagStats.spd + "</span>";
+    buf += '<span class="col statcol"><em>Spe</em> ' + tagStats.spe + "</span>";
+    buf += "</span> ";
     var bst = 0;
-    for (i in pokemon.baseStats) bst += pokemon.baseStats[i];
-    buf += '<span class="col bstcol"><em>BST<br />' + bst + "</em></span> ";
-    buf += "</span>";
+    for (i in tagStats) bst += tagStats[i];
+    buf += '<span class="col bstcol"><em>BST</em> ' + bst + "</span> ";
 
     buf += "</a>";
 
@@ -833,8 +864,8 @@
         id +
         '" data-target="push"';
     var buf =
-      '<li class="' + rowClass + '"><a ' +
-      attrs +
+      '<li class="' + rowClass + '"><a' +
+      withRowClass(" " + attrs, "ddex-row ddex-row-loc ddex-row-tag") +
       ' data-entry="encounters|' +
       BattleLog.escapeHTML(zone.name) +
       '">';
@@ -917,7 +948,7 @@
     }
     var buf =
       "<a" +
-      attrs +
+      withRowClass(attrs, "ddex-row ddex-row-enc") +
       extraAttrs +
       ' data-entry="pokemon|' +
       BattleLog.escapeHTML(pokemon.name) +
@@ -962,7 +993,7 @@
     });
     buf += '<span class="ddex-encounter-detailgroup ddex-encounter-abilities-group">';
     buf += '<span class="col abilitycol encounterabilitycol">';
-    buf += abilityEntries.length ? abilityEntries.join("<br />") : "-";
+    buf += abilityEntries.length ? joinAbilityEntries(abilityEntries) : "-";
     buf += "</span>";
     buf += "</span>";
 
@@ -976,11 +1007,18 @@
       if (warningMoves[moveEntry.id]) {
         moveName = '<span class="encounter-warning-text">' + moveName + "</span>";
       }
-      moveEntries.push(moveName);
+      var moveData = Dex.moves.get(moveEntry.id || moveEntry.name || "");
+      var moveType = moveEntry.type || (moveData && moveData.exists ? moveData.type : "");
+      moveEntries.push(
+        '<span class="ddex-enc-move">' +
+          (moveType ? getRowTypeIcon(moveType) : "") +
+          '<span class="ddex-enc-move-name">' + moveName + "</span>" +
+        "</span>",
+      );
     }
     buf += '<span class="ddex-encounter-detailgroup ddex-encounter-moves-group">';
     buf += '<span class="col abilitycol encountermovecol">';
-    buf += moveEntries.length ? moveEntries.join("<br />") : "-";
+    buf += moveEntries.length ? moveEntries.join("") : "-";
     buf += "</span>";
     buf += "</span>";
 
@@ -1004,7 +1042,7 @@
         ' href="' + Search.urlRoot + "items/" + id + '" data-target="push"';
     var buf =
       '<li class="result"><a' +
-      attrs +
+      withRowClass(attrs, "ddex-row ddex-row-item") +
       ' data-entry="item|' +
       BattleLog.escapeHTML(item.name) +
       '">';
@@ -1057,7 +1095,7 @@
         ' href="' + Search.urlRoot + "abilities/" + id + '" data-target="push"';
     var buf =
       '<li class="result"><a' +
-      attrs +
+      withRowClass(attrs, "ddex-row ddex-row-ability") +
       ' data-entry="ability|' +
       BattleLog.escapeHTML(ability.name) +
       '">';
@@ -1150,7 +1188,7 @@
     // piggyback off moves
     var buf =
       '<li class="' + rowClass + '"><a' +
-      attrs +
+      withRowClass(attrs, "ddex-row ddex-row-loc") +
       ' data-entry="move|' +
       BattleLog.escapeHTML(location.name) +
       '">';
@@ -1221,7 +1259,8 @@
         ' href="' + Search.urlRoot + "moves/" + id + '" data-target="push"';
     var buf =
       '<li class="result"><a' +
-      attrs +
+      withRowClass(attrs, "ddex-row ddex-row-move") +
+      ' data-type="' + rowTypeId(move.type) + '"' +
       ' data-entry="move|' +
       BattleLog.escapeHTML(move.name) +
       '">';
@@ -1264,27 +1303,10 @@
       return buf;
     }
 
-    // type
-    buf += '<span class="col typecol">';
-    buf += getRowTypeIcon(move.type);
-    buf += Dex.getCategoryIcon(move.category);
-    buf += "</span> ";
-
-    // power, accuracy, pp
+    // type, category, power, accuracy, pp
     var pp = move.pp === 1 || move.noPPBoosts ? move.pp : (move.pp * 8) / 5;
     if (this.engine && this.engine.dex.gen < 3) pp = Math.min(61, pp);
-    buf +=
-      '<span class="col labelcol">' +
-      "<em>Power</em><br />" +
-      (move.category !== "Status" ? move.basePower || "&mdash;" : "&mdash;") +
-      "</span> ";
-    buf +=
-      '<span class="col labelcol"><em>Acc</em><br />' +
-      (move.accuracy && move.accuracy !== true
-        ? move.accuracy 
-        : "&mdash;") +
-      "</span> ";
-    buf += '<span class="col pplabelcol"><em>PP</em><br />' + pp + "</span> ";
+    buf += renderMoveStatCells(move, pp);
 
     // desc
     buf +=
@@ -1307,7 +1329,8 @@
         '" data-target="push"';
     var buf =
       "<a" +
-      attrs +
+      withRowClass(attrs, "ddex-row ddex-row-move") +
+      ' data-type="' + rowTypeId(move.type) + '"' +
       ' data-entry="move|' +
       BattleLog.escapeHTML(move.name) +
       '">';
@@ -1329,27 +1352,10 @@
       return buf;
     }
 
-    // type
-    buf += '<span class="col typecol">';
-    buf += getRowTypeIcon(move.type);
-    buf += Dex.getCategoryIcon(move.category);
-    buf += "</span> ";
-
-    // power, accuracy, pp
+    // type, category, power, accuracy, pp
     var pp = move.pp === 1 || move.noPPBoosts ? move.pp : (move.pp * 8) / 5;
     if (this.engine && this.engine.dex.gen < 3) pp = Math.min(61, pp);
-    buf +=
-      '<span class="col labelcol">' +
-      "<em>Power</em><br />" +
-      (move.category !== "Status" ? move.basePower || "&mdash;" : "&mdash;") +
-      "</span> ";
-    buf +=
-      '<span class="col labelcol"><em>Acc</em><br />' +
-      (move.accuracy && move.accuracy !== true
-        ? move.accuracy
-        : "&mdash;") +
-      "</span> ";
-    buf += '<span class="col pplabelcol"><em>PP</em><br />' + pp + "</span> ";
+    buf += renderMoveStatCells(move, pp);
 
     // desc
     buf +=
@@ -1378,7 +1384,8 @@
         '" data-target="push"';
     var buf =
       '<li class="result"><a' +
-      attrs +
+      withRowClass(attrs, "ddex-row ddex-row-move ddex-row-tag") +
+      ' data-type="' + rowTypeId(move.type) + '"' +
       ' data-entry="move|' +
       BattleLog.escapeHTML(move.name) +
       '">';
@@ -1398,32 +1405,8 @@
       return buf;
     }
 
-    // type + category
-    buf += '<span class="col typecol ddex-move-typecol">';
-    buf += getRowTypeIcon(move.type);
-    buf += "</span> ";
-    buf += '<span class="col categorycol ddex-move-categorycol">';
-    buf += Dex.getCategoryIcon(move.category);
-    buf += "</span> ";
-
-    // power, accuracy, pp
-    buf +=
-      '<span class="col labelcol ddex-powercol">' +
-      "<em>Power</em>" +
-      '<span class="ddex-power-value">' +
-      (move.category !== "Status" ? move.basePower || "&mdash;" : "&mdash;") +
-      "</span>" +
-      "</span> ";
-    buf +=
-      '<span class="col labelcol"><em>Acc</em><br />' +
-      (move.accuracy && move.accuracy !== true
-        ? move.accuracy
-        : "&mdash;") +
-      "</span> ";
-    buf +=
-      '<span class="col pplabelcol"><em>PP</em><br />' +
-      (move.pp !== 1 ? parseInt((move.pp * 8) / 5) : move.pp) +
-      "</span> ";
+    // type, category, power, accuracy, pp
+    buf += renderMoveStatCells(move, move.pp !== 1 ? parseInt((move.pp * 8) / 5) : move.pp);
 
     // desc
     var moveDesc = options && options.hideDescription ? "" : BattleLog.escapeHTML(move.shortDesc || move.desc);
@@ -1698,6 +1681,22 @@
   Search.renderCategoryRow = Search.prototype.renderCategoryRow;
   Search.renderEggGroupRow = Search.prototype.renderEggGroupRow;
   Search.renderTierRow = Search.prototype.renderTierRow;
+  // Column labels for lists of moves that have no sort row (a Pokémon's learnset).
+  Search.renderMoveListHeader = function (tagLabel) {
+    return (
+      '<li class="result ddex-sort-row ddex-list-head" aria-hidden="true">' +
+      '<div class="sortrow ddex-sortrow ddex-sortrow-move ddex-sortrow-tag">' +
+      '<span class="tagsortcol">' + (tagLabel || "Lv") + "</span>" +
+      '<span class="movenamesortcol">Move</span>' +
+      '<span class="movetypesortcol">Type</span>' +
+      '<span class="categorysortcol">Cat</span>' +
+      '<span class="powersortcol">Pow</span>' +
+      '<span class="accuracysortcol">Acc</span>' +
+      '<span class="ppsortcol">PP</span>' +
+      '<span class="descsortcol">Description</span>' +
+      "</div></li>"
+    );
+  };
 
   exports.BattleSearch = Search;
 })(window, jQuery);

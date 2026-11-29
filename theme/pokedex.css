@@ -1,3 +1,6 @@
+/* Legacy styles sit in a cascade layer so the row layouts (rows.css) and the Gen 5 skin
+   (gen5.css) can override them without out-specifying them. */
+@layer ddex-legacy {
 .pokedex {
 	margin: 0 10px;
 	text-align: center;
@@ -2792,4 +2795,5 @@ h1 a, h1 a.subtle {
 }
 .ddex-fixed-layout #pixelmon-upload-status.is-error {
   color: #ff8a80;
+}
 }

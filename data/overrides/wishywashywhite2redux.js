@@ -106,6 +106,17 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Grass Pledge",
+          "Seed Bomb",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -240,6 +251,17 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Grass Pledge",
+          "Seed Bomb",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -388,6 +410,20 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Grass Pledge",
+          "Frenzy Plant",
+          "Seed Bomb",
+          "Block",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -499,6 +535,16 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Fire Pledge",
+          "Thunder Punch",
+          "Fire Punch",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -626,6 +672,16 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Fire Pledge",
+          "Thunder Punch",
+          "Fire Punch",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -792,6 +848,20 @@ overrides = {
           "Cut",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Fire Pledge",
+          "Blast Burn",
+          "Thunder Punch",
+          "Fire Punch",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Roost",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -906,6 +976,17 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Water Pledge",
+          "Ice Punch",
+          "Iron Defense",
+          "Icy Wind",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -1040,6 +1121,17 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Water Pledge",
+          "Ice Punch",
+          "Iron Defense",
+          "Icy Wind",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -1193,6 +1285,20 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Water Pledge",
+          "Hydro Cannon",
+          "Signal Beam",
+          "Ice Punch",
+          "Iron Defense",
+          "Icy Wind",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -1235,7 +1341,12 @@ overrides = {
             "Bug Bite"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": [
+          "Bug Bite",
+          "Electroweb",
+          "Snore"
+        ]
       },
       "abs": [
         "Shield Dust",
@@ -1285,7 +1396,12 @@ overrides = {
             "Harden"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": [
+          "Bug Bite",
+          "Iron Defense",
+          "Electroweb"
+        ]
       },
       "abs": [
         "Shed Skin",
@@ -1423,6 +1539,17 @@ overrides = {
           "Swagger",
           "U-turn",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Electroweb",
+          "Snore",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -1466,7 +1593,11 @@ overrides = {
             "Bug Bite"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": [
+          "Bug Bite",
+          "Electroweb"
+        ]
       },
       "abs": [
         "Shield Dust",
@@ -1517,7 +1648,12 @@ overrides = {
             "Harden"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": [
+          "Bug Bite",
+          "Iron Defense",
+          "Electroweb"
+        ]
       },
       "abs": [
         "Shed Skin",
@@ -1641,6 +1777,18 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Drill Run",
+          "Electroweb",
+          "Snore",
+          "Knock Off",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -1749,6 +1897,14 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Uproar",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -1877,6 +2033,14 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Uproar",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -2011,6 +2175,15 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Uproar",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -2126,6 +2299,17 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Uproar",
+          "Last Resort",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -2274,6 +2458,17 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Uproar",
+          "Last Resort",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -2372,6 +2567,16 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Drill Run",
+          "Uproar",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -2500,6 +2705,16 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Drill Run",
+          "Uproar",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -2622,6 +2837,20 @@ overrides = {
           "Swagger",
           "Substitute",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Gunk Shot",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Giga Drain",
+          "Gastro Acid",
+          "Spite",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -2783,6 +3012,20 @@ overrides = {
           "Swagger",
           "Substitute",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Gunk Shot",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Giga Drain",
+          "Gastro Acid",
+          "Spite",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -2898,6 +3141,17 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Thunder Punch",
+          "Magnet Rise",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -2989,6 +3243,17 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Thunder Punch",
+          "Magnet Rise",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -3121,6 +3386,15 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Earth Power",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -3281,6 +3555,15 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Earth Power",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -3392,6 +3675,13 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Iron Tail",
+          "Snore",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -3516,6 +3806,13 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Iron Tail",
+          "Snore",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -3645,6 +3942,24 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Earth Power",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Nature Power",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -3756,6 +4071,14 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Drill Run",
+          "Iron Tail",
+          "Snore",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -3879,6 +4202,14 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Drill Run",
+          "Iron Tail",
+          "Snore",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -4007,6 +4338,25 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Drill Run",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Earth Power",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Nature Power",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -4166,6 +4516,35 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Bounce",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Gravity",
+          "Last Resort",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Heal Bell",
+          "Drain Punch",
+          "After You",
+          "Nature Power",
+          "Trick",
+          "Wonder Room",
+          "Endeavor",
+          "Recycle",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -4272,6 +4651,35 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Bounce",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Gravity",
+          "Last Resort",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Heal Bell",
+          "Drain Punch",
+          "After You",
+          "Nature Power",
+          "Trick",
+          "Wonder Room",
+          "Endeavor",
+          "Recycle",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -4404,6 +4812,18 @@ overrides = {
           "Psych Up",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Foul Play",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Role Play",
+          "Pain Split",
+          "Spite",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -4498,6 +4918,18 @@ overrides = {
           "Dream Eater",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Foul Play",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Role Play",
+          "Pain Split",
+          "Spite",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -4627,6 +5059,30 @@ overrides = {
           "Substitute",
           "Wild Charge",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Bounce",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Gravity",
+          "Last Resort",
+          "Icy Wind",
+          "Hyper Voice",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Heal Bell",
+          "Pain Split",
+          "Drain Punch",
+          "Nature Power",
+          "Endeavor",
+          "Recycle",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -4731,6 +5187,31 @@ overrides = {
           "Substitute",
           "Wild Charge",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Bounce",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Gravity",
+          "Last Resort",
+          "Icy Wind",
+          "Hyper Voice",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Heal Bell",
+          "Pain Split",
+          "Drain Punch",
+          "Nature Power",
+          "Magic Room",
+          "Endeavor",
+          "Recycle",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -4841,6 +5322,18 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Uproar",
+          "Zen Headbutt",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -4977,6 +5470,18 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Uproar",
+          "Zen Headbutt",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -5078,6 +5583,16 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Gastro Acid",
+          "Worry Seed",
+          "After You",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -5200,6 +5715,17 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Drain Punch",
+          "Gastro Acid",
+          "Worry Seed",
+          "After You",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -5296,6 +5822,17 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Drain Punch",
+          "Gastro Acid",
+          "Worry Seed",
+          "After You",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -5406,6 +5943,17 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Seed Bomb",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "After You",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -5546,6 +6094,17 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Seed Bomb",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "After You",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -5654,6 +6213,15 @@ overrides = {
           "Struggle Bug",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Zen Headbutt",
+          "Snore",
+          "Giga Drain",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -5800,6 +6368,17 @@ overrides = {
           "Swagger",
           "U-turn",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Zen Headbutt",
+          "Snore",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -5913,6 +6492,13 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Uproar",
+          "Earth Power",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -6058,6 +6644,13 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Uproar",
+          "Earth Power",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -6181,6 +6774,22 @@ overrides = {
           "U-turn",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Gunk Shot",
+          "Uproar",
+          "Foul Play",
+          "Last Resort",
+          "Icy Wind",
+          "Dark Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Spite",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -6336,6 +6945,22 @@ overrides = {
           "U-turn",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Gunk Shot",
+          "Uproar",
+          "Foul Play",
+          "Last Resort",
+          "Icy Wind",
+          "Dark Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Spite",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -6465,6 +7090,19 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Ice Punch",
+          "Icy Wind",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Role Play",
+          "Worry Seed",
+          "Wonder Room",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -6623,6 +7261,20 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Low Kick",
+          "Ice Punch",
+          "Icy Wind",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Role Play",
+          "Worry Seed",
+          "Wonder Room",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -6758,6 +7410,24 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Dual Chop",
+          "Seed Bomb",
+          "Low Kick",
+          "Gunk Shot",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Iron Tail",
+          "Role Play",
+          "Spite",
+          "Nature Power",
+          "Endeavor",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -6912,6 +7582,24 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Dual Chop",
+          "Seed Bomb",
+          "Low Kick",
+          "Gunk Shot",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Iron Tail",
+          "Role Play",
+          "Spite",
+          "Nature Power",
+          "Endeavor",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -7044,6 +7732,15 @@ overrides = {
           "Rock Smash",
           "Snarl",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Nature Power",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -7145,6 +7842,17 @@ overrides = {
           "Rock Smash",
           "Snarl",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Iron Head",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Nature Power",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -7251,6 +7959,14 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Icy Wind",
+          "Snore",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -7383,6 +8099,15 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Ice Punch",
+          "Icy Wind",
+          "Snore",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -7498,6 +8223,15 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Ice Punch",
+          "Icy Wind",
+          "Snore",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -7569,6 +8303,28 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Foul Play",
+          "Gravity",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Drain Punch",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -7712,6 +8468,28 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Foul Play",
+          "Gravity",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Drain Punch",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -7846,6 +8624,28 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Foul Play",
+          "Gravity",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Drain Punch",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -7970,6 +8770,20 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Dual Chop",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Superpower",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -8114,6 +8928,20 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Dual Chop",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Superpower",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -8252,6 +9080,20 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Dual Chop",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Superpower",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -8359,6 +9201,17 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Giga Drain",
+          "Gastro Acid",
+          "Worry Seed",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -8486,6 +9339,18 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Seed Bomb",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Giga Drain",
+          "Gastro Acid",
+          "Worry Seed",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -8595,6 +9460,18 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Seed Bomb",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Giga Drain",
+          "Gastro Acid",
+          "Worry Seed",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -8720,6 +9597,15 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Magic Coat",
+          "Icy Wind",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Giga Drain",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -8867,6 +9753,15 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Magic Coat",
+          "Icy Wind",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Giga Drain",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -8994,6 +9889,17 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Thunder Punch",
+          "Fire Punch",
+          "Block",
+          "Earth Power",
+          "Iron Defense",
+          "Superpower",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -9142,6 +10048,17 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Thunder Punch",
+          "Fire Punch",
+          "Block",
+          "Earth Power",
+          "Iron Defense",
+          "Superpower",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -9286,6 +10203,18 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Thunder Punch",
+          "Fire Punch",
+          "Block",
+          "Earth Power",
+          "Iron Defense",
+          "Superpower",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -9396,6 +10325,14 @@ overrides = {
           "Substitute",
           "Wild Charge",
           "Strength"
+        ],
+        "tutors": [
+          "Bounce",
+          "Low Kick",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -9541,6 +10478,15 @@ overrides = {
           "Substitute",
           "Wild Charge",
           "Strength"
+        ],
+        "tutors": [
+          "Drill Run",
+          "Bounce",
+          "Low Kick",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -9678,6 +10624,22 @@ overrides = {
           "Surf",
           "Strength",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magic Coat",
+          "Block",
+          "Icy Wind",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "After You",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -9846,6 +10808,26 @@ overrides = {
           "Surf",
           "Strength",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Ice Punch",
+          "Magic Coat",
+          "Block",
+          "Foul Play",
+          "Iron Defense",
+          "Icy Wind",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Drain Punch",
+          "After You",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -9972,6 +10954,17 @@ overrides = {
           "Substitute",
           "Flash Cannon",
           "Wild Charge"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magic Coat",
+          "Gravity",
+          "Magnet Rise",
+          "Iron Defense",
+          "Electroweb",
+          "Snore",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -10128,6 +11121,17 @@ overrides = {
           "Substitute",
           "Flash Cannon",
           "Wild Charge"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magic Coat",
+          "Gravity",
+          "Magnet Rise",
+          "Iron Defense",
+          "Electroweb",
+          "Snore",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -10258,6 +11262,20 @@ overrides = {
           "Substitute",
           "Cut",
           "Fly"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Uproar",
+          "Last Resort",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -10361,6 +11379,14 @@ overrides = {
           "Pluck",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Uproar",
+          "Snore",
+          "Knock Off",
+          "Roost",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -10493,6 +11519,15 @@ overrides = {
           "Pluck",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Uproar",
+          "Snore",
+          "Knock Off",
+          "Sky Attack",
+          "Roost",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -10611,6 +11646,15 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Drill Run",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -10761,6 +11805,15 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Drill Run",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -10886,6 +11939,16 @@ overrides = {
           "Swagger",
           "Substitute",
           "Strength"
+        ],
+        "tutors": [
+          "Gunk Shot",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Snore",
+          "Pain Split",
+          "Giga Drain",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -11036,6 +12099,18 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Gunk Shot",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Dark Pulse",
+          "Snore",
+          "Pain Split",
+          "Giga Drain",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -11151,6 +12226,12 @@ overrides = {
           "Substitute",
           "Surf",
           "Dive"
+        ],
+        "tutors": [
+          "Iron Defense",
+          "Icy Wind",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -11252,6 +12333,13 @@ overrides = {
           "Substitute",
           "Surf",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Iron Defense",
+          "Icy Wind",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -11375,6 +12463,25 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Foul Play",
+          "Icy Wind",
+          "Dark Pulse",
+          "Snore",
+          "Knock Off",
+          "Pain Split",
+          "Giga Drain",
+          "Spite",
+          "Trick",
+          "Wonder Room",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -11521,6 +12628,25 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Foul Play",
+          "Icy Wind",
+          "Dark Pulse",
+          "Snore",
+          "Knock Off",
+          "Pain Split",
+          "Giga Drain",
+          "Spite",
+          "Trick",
+          "Wonder Room",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -11662,6 +12788,27 @@ overrides = {
           "Trick Room",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Foul Play",
+          "Icy Wind",
+          "Dark Pulse",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Pain Split",
+          "Giga Drain",
+          "Drain Punch",
+          "Spite",
+          "Trick",
+          "Wonder Room",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -11812,6 +12959,17 @@ overrides = {
           "Flash Cannon",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Block",
+          "Earth Power",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -11957,6 +13115,24 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Foul Play",
+          "Zen Headbutt",
+          "Role Play",
+          "Drain Punch",
+          "Trick",
+          "Magic Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -12121,6 +13297,24 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Foul Play",
+          "Zen Headbutt",
+          "Role Play",
+          "Drain Punch",
+          "Trick",
+          "Magic Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -12243,6 +13437,14 @@ overrides = {
           "Surf",
           "Strength",
           "Dive"
+        ],
+        "tutors": [
+          "Iron Defense",
+          "Superpower",
+          "Icy Wind",
+          "Snore",
+          "Knock Off",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -12392,6 +13594,14 @@ overrides = {
           "Surf",
           "Strength",
           "Dive"
+        ],
+        "tutors": [
+          "Iron Defense",
+          "Superpower",
+          "Icy Wind",
+          "Snore",
+          "Knock Off",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -12508,6 +13718,14 @@ overrides = {
           "Swagger",
           "Substitute",
           "Wild Charge"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magic Coat",
+          "Foul Play",
+          "Magnet Rise",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -12650,6 +13868,14 @@ overrides = {
           "Swagger",
           "Substitute",
           "Wild Charge"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magic Coat",
+          "Foul Play",
+          "Magnet Rise",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -12771,6 +13997,18 @@ overrides = {
           "Substitute",
           "Trick Room",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Uproar",
+          "Block",
+          "Gravity",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -12883,6 +14121,19 @@ overrides = {
           "Substitute",
           "Trick Room",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Low Kick",
+          "Block",
+          "Gravity",
+          "Zen Headbutt",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -13010,6 +14261,22 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Low Kick",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Earth Power",
+          "Iron Defense",
+          "Icy Wind",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -13165,6 +14432,23 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Low Kick",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Earth Power",
+          "Iron Defense",
+          "Icy Wind",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Endeavor",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -13295,6 +14579,17 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Bounce",
+          "Low Kick",
+          "Superpower",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -13428,6 +14723,18 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Snore",
+          "Role Play",
+          "Drain Punch",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -13564,6 +14871,19 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Icy Wind",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -13693,6 +15013,14 @@ overrides = {
           "Gyro Ball",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Uproar",
+          "Dark Pulse",
+          "Snore",
+          "Pain Split",
+          "Spite",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -13832,6 +15160,14 @@ overrides = {
           "Gyro Ball",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Uproar",
+          "Dark Pulse",
+          "Snore",
+          "Pain Split",
+          "Spite",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -13957,6 +15293,21 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Drill Run",
+          "Uproar",
+          "Earth Power",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Spite",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -14116,6 +15467,26 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Drill Run",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Earth Power",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Spite",
+          "Endeavor",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -14276,6 +15647,28 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Gravity",
+          "Last Resort",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "Drain Punch",
+          "Nature Power",
+          "Endeavor",
+          "Recycle",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -14405,6 +15798,18 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Pain Split",
+          "Giga Drain",
+          "Worry Seed",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -14555,6 +15960,24 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Low Kick",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Drain Punch",
+          "Spite",
+          "Nature Power",
+          "Endeavor",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -14655,6 +16078,15 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Bounce",
+          "Icy Wind",
+          "Dragon Pulse",
+          "Snore",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -14781,6 +16213,15 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Bounce",
+          "Icy Wind",
+          "Dragon Pulse",
+          "Snore",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -14901,6 +16342,16 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Drill Run",
+          "Bounce",
+          "Icy Wind",
+          "Aqua Tail",
+          "Snore",
+          "Knock Off",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -15031,6 +16482,16 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Drill Run",
+          "Bounce",
+          "Icy Wind",
+          "Aqua Tail",
+          "Snore",
+          "Knock Off",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -15155,6 +16616,16 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magic Coat",
+          "Gravity",
+          "Icy Wind",
+          "Snore",
+          "Pain Split",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -15255,6 +16726,19 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magic Coat",
+          "Gravity",
+          "Icy Wind",
+          "Snore",
+          "Pain Split",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -15421,6 +16905,29 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Foul Play",
+          "Iron Defense",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Snore",
+          "Role Play",
+          "Drain Punch",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -15553,6 +17060,14 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Snore",
+          "Knock Off",
+          "Tailwind",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -15709,6 +17224,25 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Ice Punch",
+          "Magic Coat",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Role Play",
+          "Heal Bell",
+          "Drain Punch",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Recycle",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -15832,6 +17366,21 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Dual Chop",
+          "Signal Beam",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magnet Rise",
+          "Electroweb",
+          "Iron Tail",
+          "Snore",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -15965,6 +17514,18 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Dual Chop",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -16104,6 +17665,16 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Iron Defense",
+          "Superpower",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -16228,6 +17799,21 @@ overrides = {
           "Rock Smash",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Iron Head",
+          "Uproar",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Role Play",
+          "Spite",
+          "Nature Power",
+          "Endeavor",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -16270,7 +17856,10 @@ overrides = {
             "Flail"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": [
+          "Bounce"
+        ]
       },
       "abs": [
         "Swift Swim",
@@ -16397,6 +17986,20 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Bounce",
+          "Uproar",
+          "Icy Wind",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Spite",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -16521,6 +18124,22 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Iron Head",
+          "Drill Run",
+          "Block",
+          "Icy Wind",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -16555,7 +18174,8 @@ overrides = {
             "Transform"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Limber",
@@ -16661,6 +18281,16 @@ overrides = {
           "Work Up",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Last Resort",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -16799,6 +18429,19 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Last Resort",
+          "Icy Wind",
+          "Aqua Tail",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -16918,6 +18561,18 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Magnet Rise",
+          "Last Resort",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -17035,6 +18690,18 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Last Resort",
+          "Superpower",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Heal Bell",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -17157,6 +18824,24 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magic Coat",
+          "Foul Play",
+          "Gravity",
+          "Magnet Rise",
+          "Last Resort",
+          "Electroweb",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Pain Split",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -17285,6 +18970,16 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Earth Power",
+          "Iron Defense",
+          "Icy Wind",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -17424,6 +19119,16 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Earth Power",
+          "Iron Defense",
+          "Icy Wind",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -17531,6 +19236,16 @@ overrides = {
           "Rock Smash",
           "Surf",
           "Waterfall"
+        ],
+        "tutors": [
+          "Earth Power",
+          "Iron Defense",
+          "Icy Wind",
+          "Snore",
+          "Knock Off",
+          "Giga Drain",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -17680,6 +19395,19 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Low Kick",
+          "Earth Power",
+          "Iron Defense",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Snore",
+          "Knock Off",
+          "Giga Drain",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -17818,6 +19546,20 @@ overrides = {
           "Rock Smash",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Earth Power",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -17955,6 +19697,25 @@ overrides = {
           "Rock Smash",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Seed Bomb",
+          "Gunk Shot",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Last Resort",
+          "Superpower",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "After You",
+          "Outrage",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -18075,6 +19836,15 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Fly"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Icy Wind",
+          "Snore",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -18198,6 +19968,15 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Fly"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -18321,6 +20100,14 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Fly"
+        ],
+        "tutors": [
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -18437,6 +20224,17 @@ overrides = {
           "Substitute",
           "Surf",
           "Waterfall"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Icy Wind",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -18573,6 +20371,17 @@ overrides = {
           "Substitute",
           "Surf",
           "Waterfall"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Icy Wind",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -18749,6 +20558,25 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Iron Head",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Roost",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -18911,6 +20739,30 @@ overrides = {
           "Trick Room",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Foul Play",
+          "Gravity",
+          "Icy Wind",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Role Play",
+          "Drain Punch",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -19094,6 +20946,68 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Helping Hand",
+          "Super Fang",
+          "Dual Chop",
+          "Signal Beam",
+          "Iron Head",
+          "Seed Bomb",
+          "Drill Run",
+          "Bounce",
+          "Low Kick",
+          "Gunk Shot",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Block",
+          "Earth Power",
+          "Foul Play",
+          "Gravity",
+          "Magnet Rise",
+          "Iron Defense",
+          "Last Resort",
+          "Superpower",
+          "Electroweb",
+          "Icy Wind",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Heat Wave",
+          "Role Play",
+          "Heal Bell",
+          "Tailwind",
+          "Sky Attack",
+          "Pain Split",
+          "Giga Drain",
+          "Drain Punch",
+          "Roost",
+          "Gastro Acid",
+          "Worry Seed",
+          "Spite",
+          "After You",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Endeavor",
+          "Outrage",
+          "Recycle",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -19204,6 +21118,17 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Grass Pledge",
+          "Seed Bomb",
+          "Magic Coat",
+          "Iron Tail",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -19336,6 +21261,17 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Grass Pledge",
+          "Seed Bomb",
+          "Magic Coat",
+          "Iron Tail",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -19477,6 +21413,19 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Grass Pledge",
+          "Frenzy Plant",
+          "Seed Bomb",
+          "Magic Coat",
+          "Iron Tail",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -19591,6 +21540,12 @@ overrides = {
           "Substitute",
           "Wild Charge",
           "Cut"
+        ],
+        "tutors": [
+          "Fire Pledge",
+          "Snore",
+          "Heat Wave",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -19725,6 +21680,12 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Fire Pledge",
+          "Snore",
+          "Heat Wave",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -19878,6 +21839,16 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Fire Pledge",
+          "Blast Burn",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Snore",
+          "Heat Wave",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -20003,6 +21974,20 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Water Pledge",
+          "Low Kick",
+          "Uproar",
+          "Ice Punch",
+          "Block",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Spite",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -20147,6 +22132,20 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Water Pledge",
+          "Low Kick",
+          "Uproar",
+          "Ice Punch",
+          "Block",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Spite",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -20305,6 +22304,23 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Water Pledge",
+          "Hydro Cannon",
+          "Low Kick",
+          "Uproar",
+          "Ice Punch",
+          "Block",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Spite",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -20424,6 +22440,23 @@ overrides = {
           "Substitute",
           "Cut",
           "Surf"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Super Fang",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Last Resort",
+          "Aqua Tail",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Nature Power",
+          "Trick",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -20570,6 +22603,23 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Super Fang",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Last Resort",
+          "Aqua Tail",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Nature Power",
+          "Trick",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -20695,6 +22745,18 @@ overrides = {
           "Pluck",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Uproar",
+          "Magic Coat",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -20842,6 +22904,18 @@ overrides = {
           "Pluck",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Uproar",
+          "Magic Coat",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -20953,6 +23027,19 @@ overrides = {
           "Swagger",
           "U-turn",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Uproar",
+          "Thunder Punch",
+          "Ice Punch",
+          "Snore",
+          "Knock Off",
+          "Tailwind",
+          "Giga Drain",
+          "Drain Punch",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -21089,6 +23176,19 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Uproar",
+          "Thunder Punch",
+          "Ice Punch",
+          "Snore",
+          "Knock Off",
+          "Tailwind",
+          "Giga Drain",
+          "Drain Punch",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -21204,6 +23304,15 @@ overrides = {
           "Poison Jab",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Bounce",
+          "Foul Play",
+          "Electroweb",
+          "Giga Drain",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -21345,6 +23454,15 @@ overrides = {
           "Poison Jab",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Bounce",
+          "Foul Play",
+          "Electroweb",
+          "Giga Drain",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -21474,6 +23592,20 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Uproar",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Giga Drain",
+          "Roost",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -21491,7 +23623,7 @@ overrides = {
       ],
       "items": [
         "None",
-        "DeepSeaScale",
+        "Deep Sea Scale",
         "None"
       ],
       "bs": {
@@ -21593,6 +23725,14 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Bounce",
+          "Icy Wind",
+          "Snore",
+          "Heal Bell",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -21622,7 +23762,7 @@ overrides = {
       ],
       "items": [
         "None",
-        "DeepSeaScale",
+        "Deep Sea Scale",
         "None"
       ],
       "bs": {
@@ -21742,6 +23882,15 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Bounce",
+          "Icy Wind",
+          "Aqua Tail",
+          "Snore",
+          "Heal Bell",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -21821,6 +23970,16 @@ overrides = {
           "Swagger",
           "Substitute",
           "Wild Charge"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Uproar",
+          "Magnet Rise",
+          "Iron Tail",
+          "Snore",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -21914,6 +24073,27 @@ overrides = {
           "Grass Knot",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Gravity",
+          "Last Resort",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Role Play",
+          "After You",
+          "Nature Power",
+          "Trick",
+          "Wonder Room",
+          "Endeavor",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -22002,6 +24182,24 @@ overrides = {
           "Swagger",
           "Substitute",
           "Wild Charge"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Bounce",
+          "Uproar",
+          "Magic Coat",
+          "Gravity",
+          "Last Resort",
+          "Icy Wind",
+          "Hyper Voice",
+          "Snore",
+          "Role Play",
+          "Heal Bell",
+          "Pain Split",
+          "Nature Power",
+          "Endeavor",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -22127,6 +24325,20 @@ overrides = {
           "Swagger",
           "Substitute",
           "Rock Smash"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Last Resort",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Heal Bell",
+          "After You",
+          "Trick",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -22271,6 +24483,23 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Fly"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magic Coat",
+          "Last Resort",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Heat Wave",
+          "Heal Bell",
+          "Tailwind",
+          "Drain Punch",
+          "Roost",
+          "After You",
+          "Trick",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -22412,6 +24641,21 @@ overrides = {
           "U-turn",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magic Coat",
+          "Zen Headbutt",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Pain Split",
+          "Giga Drain",
+          "Roost",
+          "Trick",
+          "Magic Room",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -22560,6 +24804,23 @@ overrides = {
           "Substitute",
           "Trick Room",
           "Fly"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magic Coat",
+          "Foul Play",
+          "Zen Headbutt",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Pain Split",
+          "Giga Drain",
+          "Roost",
+          "Trick",
+          "Magic Room",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -22673,6 +24934,15 @@ overrides = {
           "Swagger",
           "Substitute",
           "Wild Charge"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magnet Rise",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "After You",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -22811,6 +25081,17 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Thunder Punch",
+          "Fire Punch",
+          "Magnet Rise",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "After You",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -22961,6 +25242,18 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Thunder Punch",
+          "Fire Punch",
+          "Magnet Rise",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "After You",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -23045,6 +25338,18 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Uproar",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Drain Punch",
+          "Gastro Acid",
+          "Worry Seed",
+          "After You",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -23164,6 +25469,20 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Bounce",
+          "Ice Punch",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -23307,6 +25626,20 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Bounce",
+          "Ice Punch",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -23446,6 +25779,22 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Earth Power",
+          "Foul Play",
+          "Snore",
+          "Role Play",
+          "After You",
+          "Nature Power",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -23539,6 +25888,17 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Bounce",
+          "Ice Punch",
+          "Icy Wind",
+          "Hyper Voice",
+          "Snore",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -23666,6 +26026,17 @@ overrides = {
           "Swagger",
           "U-turn",
           "Substitute"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Bounce",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -23817,6 +26188,17 @@ overrides = {
           "Swagger",
           "U-turn",
           "Substitute"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Bounce",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -23970,6 +26352,17 @@ overrides = {
           "Swagger",
           "U-turn",
           "Substitute"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Bounce",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -24094,6 +26487,25 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Bounce",
+          "Low Kick",
+          "Gunk Shot",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Foul Play",
+          "Last Resort",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Spite",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -24223,6 +26635,20 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Uproar",
+          "Earth Power",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "After You",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -24358,6 +26784,20 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Uproar",
+          "Earth Power",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "After You",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -24475,6 +26915,16 @@ overrides = {
           "Swagger",
           "U-turn",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Uproar",
+          "Snore",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -24600,6 +27050,16 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Ice Punch",
+          "Earth Power",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "After You",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -24739,6 +27199,16 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Ice Punch",
+          "Earth Power",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "After You",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -24859,6 +27329,22 @@ overrides = {
           "Substitute",
           "Trick Room",
           "Cut"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Magic Coat",
+          "Last Resort",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -24976,6 +27462,21 @@ overrides = {
           "Substitute",
           "Snarl",
           "Cut"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Foul Play",
+          "Last Resort",
+          "Dark Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "Spite",
+          "Nature Power",
+          "Wonder Room",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -25099,6 +27600,19 @@ overrides = {
           "Substitute",
           "Snarl",
           "Fly"
+        ],
+        "tutors": [
+          "Uproar",
+          "Foul Play",
+          "Icy Wind",
+          "Dark Pulse",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Spite",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -25264,6 +27778,26 @@ overrides = {
           "Surf",
           "Strength",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Ice Punch",
+          "Magic Coat",
+          "Block",
+          "Foul Play",
+          "Iron Defense",
+          "Icy Wind",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Drain Punch",
+          "After You",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -25385,6 +27919,24 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Uproar",
+          "Magic Coat",
+          "Foul Play",
+          "Icy Wind",
+          "Dark Pulse",
+          "Hyper Voice",
+          "Snore",
+          "Heal Bell",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -25431,7 +27983,8 @@ overrides = {
             "Hidden Power"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Levitate",
@@ -25477,7 +28030,8 @@ overrides = {
             "Destiny Bond"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Shadow Tag",
@@ -25612,6 +28166,21 @@ overrides = {
           "Trick Room",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Foul Play",
+          "Gravity",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Trick",
+          "Recycle",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -25728,6 +28297,17 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Drill Run",
+          "Gravity",
+          "Iron Defense",
+          "Snore",
+          "Pain Split",
+          "Giga Drain",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -25894,6 +28474,20 @@ overrides = {
           "Flash Cannon",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Drill Run",
+          "Block",
+          "Gravity",
+          "Magnet Rise",
+          "Iron Defense",
+          "Snore",
+          "Pain Split",
+          "Giga Drain",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -26037,6 +28631,22 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Drill Run",
+          "Magic Coat",
+          "Last Resort",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Pain Split",
+          "Roost",
+          "Spite",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -26170,6 +28780,19 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Earth Power",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Tailwind",
+          "Roost",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -26346,6 +28969,20 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Block",
+          "Earth Power",
+          "Magnet Rise",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -26479,6 +29116,19 @@ overrides = {
           "Rock Smash",
           "Snarl",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Last Resort",
+          "Superpower",
+          "Hyper Voice",
+          "Snore",
+          "Heal Bell",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -26635,6 +29285,21 @@ overrides = {
           "Rock Smash",
           "Snarl",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Last Resort",
+          "Superpower",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -26769,6 +29434,15 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Bounce",
+          "Icy Wind",
+          "Aqua Tail",
+          "Snore",
+          "Pain Split",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -26907,6 +29581,17 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Iron Head",
+          "Iron Defense",
+          "Superpower",
+          "Snore",
+          "Knock Off",
+          "Tailwind",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -27042,6 +29727,19 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Helping Hand",
+          "Earth Power",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Gastro Acid",
+          "After You",
+          "Nature Power",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -27173,6 +29871,16 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Helping Hand",
+          "Low Kick",
+          "Iron Defense",
+          "Snore",
+          "Knock Off",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -27312,6 +30020,19 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Low Kick",
+          "Ice Punch",
+          "Foul Play",
+          "Icy Wind",
+          "Dark Pulse",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Spite",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -27446,6 +30167,18 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Gunk Shot",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Last Resort",
+          "Superpower",
+          "Hyper Voice",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -27586,6 +30319,20 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Low Kick",
+          "Gunk Shot",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Last Resort",
+          "Superpower",
+          "Hyper Voice",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -27697,6 +30444,15 @@ overrides = {
           "Swagger",
           "Substitute",
           "Rock Smash"
+        ],
+        "tutors": [
+          "Earth Power",
+          "Iron Defense",
+          "Snore",
+          "Heat Wave",
+          "Pain Split",
+          "After You",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -27845,6 +30601,16 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Earth Power",
+          "Iron Defense",
+          "Snore",
+          "Heat Wave",
+          "Pain Split",
+          "After You",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -27964,6 +30730,15 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Earth Power",
+          "Superpower",
+          "Icy Wind",
+          "Snore",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -28114,6 +30889,15 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Earth Power",
+          "Superpower",
+          "Icy Wind",
+          "Snore",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -28262,6 +31046,16 @@ overrides = {
           "Rock Smash",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Magic Coat",
+          "Earth Power",
+          "Iron Defense",
+          "Icy Wind",
+          "Snore",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -28374,6 +31168,15 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Seed Bomb",
+          "Bounce",
+          "Gunk Shot",
+          "Icy Wind",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -28528,6 +31331,16 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Seed Bomb",
+          "Bounce",
+          "Gunk Shot",
+          "Icy Wind",
+          "Bind",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -28587,6 +31400,17 @@ overrides = {
           "Pluck",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Seed Bomb",
+          "Bounce",
+          "Gunk Shot",
+          "Ice Punch",
+          "Icy Wind",
+          "Sky Attack",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -28727,6 +31551,20 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Iron Head",
+          "Seed Bomb",
+          "Bounce",
+          "Gunk Shot",
+          "Icy Wind",
+          "Aqua Tail",
+          "Snore",
+          "Tailwind",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -28850,6 +31688,18 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Fly"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Iron Defense",
+          "Icy Wind",
+          "Dark Pulse",
+          "Snore",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -28978,6 +31828,20 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Snarl"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Uproar",
+          "Foul Play",
+          "Dark Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Role Play",
+          "Spite",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -29133,6 +31997,20 @@ overrides = {
           "Rock Smash",
           "Snarl",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Uproar",
+          "Foul Play",
+          "Dark Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Role Play",
+          "Spite",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -29253,6 +32131,17 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Signal Beam",
+          "Iron Head",
+          "Bounce",
+          "Icy Wind",
+          "Dragon Pulse",
+          "Snore",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -29358,6 +32247,20 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Gunk Shot",
+          "Earth Power",
+          "Last Resort",
+          "Superpower",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -29493,6 +32396,23 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Bounce",
+          "Gunk Shot",
+          "Block",
+          "Earth Power",
+          "Iron Defense",
+          "Last Resort",
+          "Superpower",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -29619,6 +32539,24 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magic Coat",
+          "Foul Play",
+          "Gravity",
+          "Magnet Rise",
+          "Last Resort",
+          "Electroweb",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Pain Split",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -29760,6 +32698,21 @@ overrides = {
           "Substitute",
           "Trick Room",
           "Wild Charge"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Bounce",
+          "Uproar",
+          "Gravity",
+          "Last Resort",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Role Play",
+          "Spite",
+          "Magic Room",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -29830,7 +32783,8 @@ overrides = {
             "Sketch"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Technician",
@@ -29902,6 +32856,15 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Low Kick",
+          "Uproar",
+          "Snore",
+          "Role Play",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -30047,6 +33010,16 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Drill Run",
+          "Low Kick",
+          "Snore",
+          "Role Play",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -30171,6 +33144,24 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Uproar",
+          "Ice Punch",
+          "Magic Coat",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Snore",
+          "Role Play",
+          "Heal Bell",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Recycle",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -30296,6 +33287,21 @@ overrides = {
           "Substitute",
           "Wild Charge",
           "Rock Smash"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Dual Chop",
+          "Signal Beam",
+          "Low Kick",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magnet Rise",
+          "Electroweb",
+          "Snore",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -30419,6 +33425,18 @@ overrides = {
           "Swagger",
           "Substitute",
           "Rock Smash"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Dual Chop",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -30553,6 +33571,23 @@ overrides = {
           "Rock Smash",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Iron Head",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "After You",
+          "Nature Power",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -30702,6 +33737,29 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Gravity",
+          "Last Resort",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "Drain Punch",
+          "Nature Power",
+          "Endeavor",
+          "Recycle",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -30825,6 +33883,14 @@ overrides = {
           "Snarl",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Iron Head",
+          "Magnet Rise",
+          "Iron Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -30949,6 +34015,13 @@ overrides = {
           "Snarl",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -31070,6 +34143,15 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Iron Head",
+          "Icy Wind",
+          "Iron Tail",
+          "Snore",
+          "Tailwind",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -31189,6 +34271,20 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Snarl"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Uproar",
+          "Earth Power",
+          "Iron Defense",
+          "Superpower",
+          "Dark Pulse",
+          "Iron Tail",
+          "Snore",
+          "Spite",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -31328,6 +34424,20 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Snarl"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Uproar",
+          "Earth Power",
+          "Iron Defense",
+          "Superpower",
+          "Dark Pulse",
+          "Iron Tail",
+          "Snore",
+          "Spite",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -31502,6 +34612,28 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Low Kick",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Earth Power",
+          "Foul Play",
+          "Iron Defense",
+          "Superpower",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Spite",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -31645,6 +34777,26 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Iron Head",
+          "Earth Power",
+          "Icy Wind",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Tailwind",
+          "Sky Attack",
+          "Giga Drain",
+          "Roost",
+          "Trick",
+          "Wonder Room",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -31787,6 +34939,20 @@ overrides = {
           "Rock Smash",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Iron Head",
+          "Earth Power",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Giga Drain",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -31912,6 +35078,28 @@ overrides = {
           "Substitute",
           "Trick Room",
           "Cut"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Seed Bomb",
+          "Uproar",
+          "Magic Coat",
+          "Earth Power",
+          "Last Resort",
+          "Zen Headbutt",
+          "Snore",
+          "Synthesis",
+          "Heal Bell",
+          "Giga Drain",
+          "Worry Seed",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -32020,6 +35208,20 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Grass Pledge",
+          "Seed Bomb",
+          "Low Kick",
+          "Thunder Punch",
+          "Iron Tail",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Drain Punch",
+          "Worry Seed",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -32155,6 +35357,20 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Grass Pledge",
+          "Seed Bomb",
+          "Low Kick",
+          "Thunder Punch",
+          "Iron Tail",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Drain Punch",
+          "Worry Seed",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -32301,6 +35517,23 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Grass Pledge",
+          "Frenzy Plant",
+          "Seed Bomb",
+          "Low Kick",
+          "Thunder Punch",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Drain Punch",
+          "Worry Seed",
+          "Endeavor",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -32405,6 +35638,16 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Fire Pledge",
+          "Bounce",
+          "Low Kick",
+          "Last Resort",
+          "Snore",
+          "Heat Wave",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -32545,6 +35788,19 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Fire Pledge",
+          "Dual Chop",
+          "Bounce",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Last Resort",
+          "Snore",
+          "Heat Wave",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -32705,6 +35961,23 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Fire Pledge",
+          "Blast Burn",
+          "Dual Chop",
+          "Bounce",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Last Resort",
+          "Superpower",
+          "Snore",
+          "Knock Off",
+          "Heat Wave",
+          "Role Play",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -32811,6 +36084,18 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Water Pledge",
+          "Low Kick",
+          "Earth Power",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -32946,6 +36231,20 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Water Pledge",
+          "Low Kick",
+          "Ice Punch",
+          "Earth Power",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -33090,6 +36389,22 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Water Pledge",
+          "Hydro Cannon",
+          "Low Kick",
+          "Ice Punch",
+          "Earth Power",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Endeavor",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -33203,6 +36518,18 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Snarl"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Uproar",
+          "Foul Play",
+          "Dark Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Spite",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -33347,6 +36674,18 @@ overrides = {
           "Rock Smash",
           "Snarl",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Uproar",
+          "Foul Play",
+          "Dark Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Spite",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -33465,6 +36804,20 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Surf"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Super Fang",
+          "Seed Bomb",
+          "Gunk Shot",
+          "Last Resort",
+          "Icy Wind",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Nature Power",
+          "Trick",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -33612,6 +36965,20 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Super Fang",
+          "Seed Bomb",
+          "Gunk Shot",
+          "Last Resort",
+          "Icy Wind",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Nature Power",
+          "Trick",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -33658,7 +37025,12 @@ overrides = {
             "Bug Bite"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": [
+          "Bug Bite",
+          "Electroweb",
+          "Snore"
+        ]
       },
       "abs": [
         "Shield Dust",
@@ -33712,7 +37084,12 @@ overrides = {
             "Harden"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": [
+          "Bug Bite",
+          "Iron Defense",
+          "Electroweb"
+        ]
       },
       "abs": [
         "Shed Skin",
@@ -33831,6 +37208,16 @@ overrides = {
           "Swagger",
           "U-turn",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Electroweb",
+          "Snore",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -33869,7 +37256,12 @@ overrides = {
             "Harden"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": [
+          "Bug Bite",
+          "Iron Defense",
+          "Electroweb"
+        ]
       },
       "abs": [
         "Shed Skin",
@@ -33989,6 +37381,16 @@ overrides = {
           "Swagger",
           "U-turn",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Electroweb",
+          "Snore",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -34091,6 +37493,16 @@ overrides = {
           "Swagger",
           "Substitute",
           "Surf"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Uproar",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -34211,6 +37623,21 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Drain Punch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -34306,6 +37733,21 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Drain Punch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -34389,6 +37831,16 @@ overrides = {
           "Swagger",
           "Substitute",
           "Rock Smash"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Foul Play",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Spite",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -34515,6 +37967,18 @@ overrides = {
           "Snarl",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Low Kick",
+          "Foul Play",
+          "Dark Pulse",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Spite",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -34625,6 +38089,22 @@ overrides = {
           "Snarl",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Bounce",
+          "Low Kick",
+          "Foul Play",
+          "Icy Wind",
+          "Dark Pulse",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Tailwind",
+          "Giga Drain",
+          "Worry Seed",
+          "Spite",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -34718,6 +38198,14 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Roost",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -34837,6 +38325,15 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -34948,6 +38445,15 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Uproar",
+          "Icy Wind",
+          "Snore",
+          "Knock Off",
+          "Tailwind",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -35101,6 +38607,18 @@ overrides = {
           "Substitute",
           "Fly",
           "Surf"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Gunk Shot",
+          "Uproar",
+          "Icy Wind",
+          "Snore",
+          "Knock Off",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -35229,6 +38747,27 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Pain Split",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -35381,6 +38920,27 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Pain Split",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -35545,6 +39105,28 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Heal Bell",
+          "Pain Split",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -35636,6 +39218,14 @@ overrides = {
           "Psych Up",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Icy Wind",
+          "Snore",
+          "Giga Drain",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -35772,6 +39362,16 @@ overrides = {
           "Swagger",
           "U-turn",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Icy Wind",
+          "Snore",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -35873,6 +39473,17 @@ overrides = {
           "Grass Knot",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Drain Punch",
+          "Worry Seed",
+          "Nature Power",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -36018,6 +39629,20 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Thunder Punch",
+          "Superpower",
+          "Iron Tail",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Drain Punch",
+          "Worry Seed",
+          "Nature Power",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -36124,6 +39749,16 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Gunk Shot",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Icy Wind",
+          "Snore",
+          "After You",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -36260,6 +39895,17 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Low Kick",
+          "Gunk Shot",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Icy Wind",
+          "After You",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -36412,6 +40058,18 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Low Kick",
+          "Gunk Shot",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Icy Wind",
+          "Snore",
+          "After You",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -36506,6 +40164,13 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Snore",
+          "Giga Drain",
+          "Spite",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -36566,7 +40231,7 @@ overrides = {
           ],
           [
             1,
-            "Leech Life"
+            "Agility"
           ],
           [
             1,
@@ -36602,19 +40267,19 @@ overrides = {
           ],
           [
             25,
-            "Hone Claws"
+            "Bug Bite"
           ],
           [
             31,
-            "Slash"
+            "Wing Attack"
           ],
           [
             38,
-            "Agility"
+            "Slash"
           ],
           [
             45,
-            "Baton Pass"
+            "U-turn"
           ],
           [
             52,
@@ -36650,6 +40315,15 @@ overrides = {
           "U-turn",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Uproar",
+          "Snore",
+          "Giga Drain",
+          "Roost",
+          "Spite",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -36759,6 +40433,14 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Snore",
+          "Giga Drain",
+          "Spite",
+          "Trick",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -36864,6 +40546,18 @@ overrides = {
           "Work Up",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -37008,6 +40702,19 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Low Kick",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -37177,6 +40884,20 @@ overrides = {
           "Rock Smash",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Low Kick",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Endeavor",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -37307,6 +41028,19 @@ overrides = {
           "Rock Smash",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Superpower",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -37465,6 +41199,20 @@ overrides = {
           "Rock Smash",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Iron Head",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Superpower",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -37557,6 +41305,18 @@ overrides = {
           "Substitute",
           "Surf",
           "Waterfall"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Bounce",
+          "Uproar",
+          "Icy Wind",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -37682,6 +41442,21 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Block",
+          "Earth Power",
+          "Gravity",
+          "Magnet Rise",
+          "Iron Defense",
+          "Snore",
+          "Pain Split",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -37815,6 +41590,19 @@ overrides = {
           "Swagger",
           "Substitute",
           "Wild Charge"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Uproar",
+          "Last Resort",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -37916,6 +41704,19 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Uproar",
+          "Last Resort",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -38064,6 +41865,27 @@ overrides = {
           "Rock Smash",
           "Snarl",
           "Cut"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Foul Play",
+          "Gravity",
+          "Icy Wind",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Spite",
+          "Trick",
+          "Wonder Room",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -38193,6 +42015,24 @@ overrides = {
           "Flash Cannon",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Iron Head",
+          "Thunder Punch",
+          "Ice Punch",
+          "Foul Play",
+          "Magnet Rise",
+          "Iron Defense",
+          "Last Resort",
+          "Icy Wind",
+          "Dark Pulse",
+          "Snore",
+          "Knock Off",
+          "Pain Split",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -38316,6 +42156,20 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Uproar",
+          "Earth Power",
+          "Magnet Rise",
+          "Iron Defense",
+          "Superpower",
+          "Iron Tail",
+          "Snore",
+          "Spite",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -38460,6 +42314,20 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Uproar",
+          "Earth Power",
+          "Magnet Rise",
+          "Iron Defense",
+          "Superpower",
+          "Iron Tail",
+          "Snore",
+          "Spite",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -38625,6 +42493,30 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Low Kick",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Earth Power",
+          "Magnet Rise",
+          "Iron Defense",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Spite",
+          "Endeavor",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -38754,6 +42646,25 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Gravity",
+          "Zen Headbutt",
+          "Snore",
+          "Role Play",
+          "Pain Split",
+          "Drain Punch",
+          "Nature Power",
+          "Trick",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -38922,6 +42833,25 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Gravity",
+          "Zen Headbutt",
+          "Snore",
+          "Role Play",
+          "Pain Split",
+          "Drain Punch",
+          "Nature Power",
+          "Trick",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -39035,6 +42965,14 @@ overrides = {
           "Wild Charge",
           "Snarl",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Magnet Rise",
+          "Iron Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -39179,6 +43117,14 @@ overrides = {
           "Wild Charge",
           "Snarl",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Magnet Rise",
+          "Iron Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -39306,6 +43252,18 @@ overrides = {
           "Swagger",
           "Substitute",
           "Wild Charge"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Uproar",
+          "Thunder Punch",
+          "Magnet Rise",
+          "Last Resort",
+          "Iron Tail",
+          "Snore",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -39433,6 +43391,18 @@ overrides = {
           "Swagger",
           "Substitute",
           "Wild Charge"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Uproar",
+          "Thunder Punch",
+          "Magnet Rise",
+          "Last Resort",
+          "Iron Tail",
+          "Snore",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -39546,6 +43516,21 @@ overrides = {
           "Swagger",
           "U-turn",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Helping Hand",
+          "Signal Beam",
+          "Thunder Punch",
+          "Ice Punch",
+          "Zen Headbutt",
+          "Snore",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "Nature Power",
+          "Trick",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -39655,6 +43640,19 @@ overrides = {
           "Swagger",
           "U-turn",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Helping Hand",
+          "Thunder Punch",
+          "Ice Punch",
+          "Zen Headbutt",
+          "Snore",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -39776,6 +43774,14 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -39903,6 +43909,19 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Gunk Shot",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Snore",
+          "Pain Split",
+          "Giga Drain",
+          "Gastro Acid",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -40050,6 +44069,20 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Gunk Shot",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Snore",
+          "Pain Split",
+          "Giga Drain",
+          "Gastro Acid",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -40067,7 +44100,7 @@ overrides = {
       ],
       "items": [
         "None",
-        "DeepSeaTooth",
+        "Deep Sea Tooth",
         "None"
       ],
       "bs": {
@@ -40160,6 +44193,17 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Bounce",
+          "Uproar",
+          "Icy Wind",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Snore",
+          "Spite",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -40189,7 +44233,7 @@ overrides = {
       ],
       "items": [
         "None",
-        "DeepSeaTooth",
+        "Deep Sea Tooth",
         "None"
       ],
       "bs": {
@@ -40315,6 +44359,17 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Bounce",
+          "Uproar",
+          "Icy Wind",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Snore",
+          "Spite",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -40437,6 +44492,14 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Bounce",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -40585,6 +44648,16 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Bounce",
+          "Block",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -40705,6 +44778,15 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Earth Power",
+          "Snore",
+          "Heat Wave",
+          "After You",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -40857,6 +44939,15 @@ overrides = {
           "Flash Cannon",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Earth Power",
+          "Snore",
+          "Heat Wave",
+          "After You",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -40988,6 +45079,16 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Earth Power",
+          "Iron Defense",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "After You",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -41111,6 +45212,22 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Bounce",
+          "Magic Coat",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Role Play",
+          "Heal Bell",
+          "Trick",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -41265,6 +45382,26 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Bounce",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Role Play",
+          "Heal Bell",
+          "Drain Punch",
+          "Trick",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -41381,6 +45518,27 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Low Kick",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Last Resort",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Role Play",
+          "Drain Punch",
+          "Nature Power",
+          "Trick",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -41504,6 +45662,15 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Earth Power",
+          "Superpower",
+          "Snore",
+          "Giga Drain",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -41642,6 +45809,21 @@ overrides = {
           "Rock Smash",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Bug Bite",
+          "Signal Beam",
+          "Earth Power",
+          "Superpower",
+          "Dragon Pulse",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -41796,6 +45978,24 @@ overrides = {
           "Rock Smash",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Bug Bite",
+          "Signal Beam",
+          "Thunder Punch",
+          "Fire Punch",
+          "Earth Power",
+          "Superpower",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -41916,6 +46116,21 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Low Kick",
+          "Thunder Punch",
+          "Block",
+          "Dark Pulse",
+          "Snore",
+          "Synthesis",
+          "Role Play",
+          "Giga Drain",
+          "Drain Punch",
+          "Worry Seed",
+          "Spite",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -42067,6 +46282,23 @@ overrides = {
           "Substitute",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Low Kick",
+          "Thunder Punch",
+          "Block",
+          "Foul Play",
+          "Superpower",
+          "Dark Pulse",
+          "Snore",
+          "Synthesis",
+          "Role Play",
+          "Giga Drain",
+          "Drain Punch",
+          "Worry Seed",
+          "Spite",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -42183,6 +46415,18 @@ overrides = {
           "Pluck",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Uproar",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Snore",
+          "Heat Wave",
+          "Heal Bell",
+          "Tailwind",
+          "Roost",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -42341,6 +46585,22 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Fly"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Uproar",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Heal Bell",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Wonder Room",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -42476,6 +46736,20 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Last Resort",
+          "Icy Wind",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Giga Drain",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -42601,6 +46875,18 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Aqua Tail",
+          "Dark Pulse",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Giga Drain",
+          "Gastro Acid",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -42739,6 +47025,24 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Iron Head",
+          "Magic Coat",
+          "Earth Power",
+          "Gravity",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Snore",
+          "Pain Split",
+          "Nature Power",
+          "Magic Room",
+          "Recycle",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -42881,6 +47185,25 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Iron Head",
+          "Magic Coat",
+          "Earth Power",
+          "Gravity",
+          "Iron Defense",
+          "Zen Headbutt",
+          "Snore",
+          "Heat Wave",
+          "Pain Split",
+          "Nature Power",
+          "Wonder Room",
+          "Recycle",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -42993,6 +47316,14 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Bounce",
+          "Earth Power",
+          "Icy Wind",
+          "Aqua Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -43139,6 +47470,15 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Bounce",
+          "Earth Power",
+          "Icy Wind",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -43257,6 +47597,16 @@ overrides = {
           "Surf",
           "Strength",
           "Waterfall"
+        ],
+        "tutors": [
+          "Iron Defense",
+          "Superpower",
+          "Icy Wind",
+          "Snore",
+          "Knock Off",
+          "Spite",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -43409,6 +47759,17 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Iron Defense",
+          "Superpower",
+          "Icy Wind",
+          "Dark Pulse",
+          "Snore",
+          "Knock Off",
+          "Spite",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -43549,6 +47910,21 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Drill Run",
+          "Magic Coat",
+          "Earth Power",
+          "Gravity",
+          "Zen Headbutt",
+          "Snore",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -43718,6 +48094,21 @@ overrides = {
           "Trick Room",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Drill Run",
+          "Magic Coat",
+          "Earth Power",
+          "Gravity",
+          "Zen Headbutt",
+          "Snore",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -43826,6 +48217,19 @@ overrides = {
           "Grass Knot",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Earth Power",
+          "Bind",
+          "Snore",
+          "Synthesis",
+          "Pain Split",
+          "Giga Drain",
+          "Gastro Acid",
+          "Worry Seed",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -43962,6 +48366,20 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Block",
+          "Earth Power",
+          "Bind",
+          "Snore",
+          "Synthesis",
+          "Pain Split",
+          "Giga Drain",
+          "Gastro Acid",
+          "Worry Seed",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -44069,6 +48487,15 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Earth Power",
+          "Iron Defense",
+          "Snore",
+          "Knock Off",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -44203,6 +48630,20 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Low Kick",
+          "Block",
+          "Earth Power",
+          "Iron Defense",
+          "Superpower",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -44267,6 +48708,13 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Icy Wind",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -44397,6 +48845,17 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Magic Coat",
+          "Icy Wind",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -44509,6 +48968,13 @@ overrides = {
           "Work Up",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Last Resort",
+          "Icy Wind",
+          "Snore",
+          "Tailwind",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -44604,7 +49070,7 @@ overrides = {
           ],
           [
             37,
-            "Substitute"
+            "Work Up"
           ],
           [
             43,
@@ -44666,6 +49132,31 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Foul Play",
+          "Last Resort",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Drain Punch",
+          "After You",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -44789,6 +49280,21 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Magic Coat",
+          "Foul Play",
+          "Icy Wind",
+          "Dark Pulse",
+          "Knock Off",
+          "Role Play",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Magic Room",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -44940,6 +49446,21 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Magic Coat",
+          "Foul Play",
+          "Icy Wind",
+          "Dark Pulse",
+          "Knock Off",
+          "Role Play",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Magic Room",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -45059,6 +49580,19 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Gravity",
+          "Icy Wind",
+          "Dark Pulse",
+          "Snore",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Wonder Room",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -45227,6 +49761,23 @@ overrides = {
           "Trick Room",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Gravity",
+          "Icy Wind",
+          "Dark Pulse",
+          "Bind",
+          "Snore",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Wonder Room",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -45364,6 +49915,18 @@ overrides = {
           "Cut",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Dragon Pulse",
+          "Snore",
+          "Synthesis",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "Worry Seed",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -45488,6 +50051,27 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Gravity",
+          "Last Resort",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Heal Bell",
+          "Nature Power",
+          "Trick",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -45642,6 +50226,22 @@ overrides = {
           "Snarl",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Bounce",
+          "Magic Coat",
+          "Foul Play",
+          "Superpower",
+          "Icy Wind",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Spite",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -45700,7 +50300,8 @@ overrides = {
             "Destiny Bond"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Shadow Tag",
@@ -45812,6 +50413,13 @@ overrides = {
           "Frost Breath",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Block",
+          "Icy Wind",
+          "Snore",
+          "Spite",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -45949,6 +50557,17 @@ overrides = {
           "Frost Breath",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Signal Beam",
+          "Iron Head",
+          "Block",
+          "Icy Wind",
+          "Dark Pulse",
+          "Snore",
+          "Spite",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -46060,6 +50679,15 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Signal Beam",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -46188,6 +50816,15 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Signal Beam",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -46326,6 +50963,17 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Signal Beam",
+          "Iron Head",
+          "Block",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -46393,6 +51041,12 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Iron Defense",
+          "Icy Wind",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -46425,7 +51079,7 @@ overrides = {
       ],
       "items": [
         "None",
-        "DeepSeaTooth",
+        "Deep Sea Tooth",
         "None"
       ],
       "bs": {
@@ -46507,6 +51161,16 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Bounce",
+          "Icy Wind",
+          "Aqua Tail",
+          "Bind",
+          "Snore",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -46523,7 +51187,7 @@ overrides = {
       ],
       "items": [
         "None",
-        "DeepSeaScale",
+        "Deep Sea Scale",
         "None"
       ],
       "bs": {
@@ -46608,6 +51272,15 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Bounce",
+          "Icy Wind",
+          "Aqua Tail",
+          "Bind",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -46625,7 +51298,7 @@ overrides = {
       ],
       "items": [
         "None",
-        "DeepSeaScale",
+        "Deep Sea Scale",
         "None"
       ],
       "bs": {
@@ -46726,6 +51399,16 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Bounce",
+          "Earth Power",
+          "Icy Wind",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -46835,6 +51518,12 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Bounce",
+          "Icy Wind",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -46941,6 +51630,15 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Snore",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -47075,6 +51773,16 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Iron Defense",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Snore",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -47233,6 +51941,20 @@ overrides = {
           "Cut",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Roost",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -47268,7 +51990,12 @@ overrides = {
             "Take Down"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": [
+          "Iron Head",
+          "Iron Defense",
+          "Zen Headbutt"
+        ]
       },
       "abs": [
         "Clear Body",
@@ -47414,6 +52141,21 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Iron Head",
+          "Thunder Punch",
+          "Ice Punch",
+          "Gravity",
+          "Magnet Rise",
+          "Iron Defense",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Snore",
+          "Trick",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -47565,6 +52307,22 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Iron Head",
+          "Thunder Punch",
+          "Ice Punch",
+          "Block",
+          "Gravity",
+          "Magnet Rise",
+          "Iron Defense",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Snore",
+          "Trick",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -47683,6 +52441,21 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Earth Power",
+          "Gravity",
+          "Iron Defense",
+          "Superpower",
+          "Snore",
+          "Drain Punch",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -47802,6 +52575,18 @@ overrides = {
           "Flash Cannon",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Iron Head",
+          "Thunder Punch",
+          "Ice Punch",
+          "Block",
+          "Gravity",
+          "Superpower",
+          "Icy Wind",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -47929,6 +52714,19 @@ overrides = {
           "Flash Cannon",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Thunder Punch",
+          "Ice Punch",
+          "Block",
+          "Gravity",
+          "Magnet Rise",
+          "Iron Defense",
+          "Superpower",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -48081,6 +52879,24 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Helping Hand",
+          "Magic Coat",
+          "Last Resort",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Snore",
+          "Role Play",
+          "Tailwind",
+          "Roost",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -48233,6 +53049,22 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Magic Coat",
+          "Last Resort",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Snore",
+          "Tailwind",
+          "Roost",
+          "Nature Power",
+          "Trick",
+          "Wonder Room",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -48351,6 +53183,16 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Iron Head",
+          "Uproar",
+          "Block",
+          "Icy Wind",
+          "Aqua Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -48480,6 +53322,19 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Block",
+          "Earth Power",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -48616,6 +53471,22 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Iron Head",
+          "Uproar",
+          "Earth Power",
+          "Icy Wind",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Tailwind",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -48750,6 +53621,29 @@ overrides = {
           "Substitute",
           "Flash Cannon",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Iron Head",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Gravity",
+          "Iron Defense",
+          "Last Resort",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Snore",
+          "Drain Punch",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Recycle",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -48887,6 +53781,29 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Gravity",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Drain Punch",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -49002,6 +53919,19 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Grass Pledge",
+          "Seed Bomb",
+          "Earth Power",
+          "Superpower",
+          "Iron Tail",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -49121,6 +54051,19 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Grass Pledge",
+          "Seed Bomb",
+          "Earth Power",
+          "Superpower",
+          "Iron Tail",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -49267,6 +54210,23 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Grass Pledge",
+          "Frenzy Plant",
+          "Iron Head",
+          "Seed Bomb",
+          "Block",
+          "Earth Power",
+          "Superpower",
+          "Iron Tail",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -49385,6 +54345,23 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Fire Pledge",
+          "Helping Hand",
+          "Low Kick",
+          "Gunk Shot",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Role Play",
+          "Nature Power",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -49530,6 +54507,23 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Fire Pledge",
+          "Helping Hand",
+          "Dual Chop",
+          "Low Kick",
+          "Gunk Shot",
+          "Thunder Punch",
+          "Fire Punch",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Role Play",
+          "Nature Power",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -49687,6 +54681,24 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Fire Pledge",
+          "Blast Burn",
+          "Helping Hand",
+          "Dual Chop",
+          "Low Kick",
+          "Gunk Shot",
+          "Thunder Punch",
+          "Fire Punch",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Role Play",
+          "Nature Power",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -49800,6 +54812,14 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Water Pledge",
+          "Signal Beam",
+          "Icy Wind",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -49936,6 +54956,14 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Water Pledge",
+          "Signal Beam",
+          "Icy Wind",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -50089,6 +55117,17 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Water Pledge",
+          "Hydro Cannon",
+          "Signal Beam",
+          "Iron Defense",
+          "Icy Wind",
+          "Snore",
+          "Knock Off",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -50190,6 +55229,14 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Roost",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -50308,6 +55355,14 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Roost",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -50436,6 +55491,15 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -50546,6 +55610,17 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Last Resort",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -50687,6 +55762,17 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Last Resort",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -50733,7 +55819,13 @@ overrides = {
             "Bug Bite"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": [
+          "Bug Bite",
+          "Uproar",
+          "Snore",
+          "Endeavor"
+        ]
       },
       "abs": [
         "Shed Skin",
@@ -50856,6 +55948,16 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Uproar",
+          "Hyper Voice",
+          "Snore",
+          "Knock Off",
+          "Heal Bell",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -50960,6 +56062,13 @@ overrides = {
           "Wild Charge",
           "Snarl",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magnet Rise",
+          "Iron Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -51080,6 +56189,13 @@ overrides = {
           "Wild Charge",
           "Snarl",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magnet Rise",
+          "Iron Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -51206,6 +56322,14 @@ overrides = {
           "Wild Charge",
           "Snarl",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magnet Rise",
+          "Superpower",
+          "Iron Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -51286,6 +56410,15 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Uproar",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -51365,6 +56498,14 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -51482,6 +56623,22 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Earth Power",
+          "Superpower",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Spite",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -51622,6 +56779,24 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Earth Power",
+          "Superpower",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Pain Split",
+          "Spite",
+          "Endeavor",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -51738,6 +56913,16 @@ overrides = {
           "Flash Cannon",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Earth Power",
+          "Magnet Rise",
+          "Iron Defense",
+          "Iron Tail",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -51880,6 +57065,19 @@ overrides = {
           "Flash Cannon",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Magic Coat",
+          "Block",
+          "Earth Power",
+          "Magnet Rise",
+          "Iron Defense",
+          "Iron Tail",
+          "Snore",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -51926,7 +57124,12 @@ overrides = {
             "Hidden Power"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": [
+          "Bug Bite",
+          "Electroweb",
+          "Snore"
+        ]
       },
       "abs": [
         "Shed Skin",
@@ -52062,6 +57265,20 @@ overrides = {
           "Grass Knot",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Seed Bomb",
+          "Uproar",
+          "Electroweb",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Endeavor",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -52190,6 +57407,17 @@ overrides = {
           "Swagger",
           "U-turn",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Electroweb",
+          "Snore",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -52237,7 +57465,13 @@ overrides = {
             "Bug Buzz"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": [
+          "Bug Bite",
+          "Snore",
+          "Tailwind",
+          "Endeavor"
+        ]
       },
       "abs": [
         "Honey Gather",
@@ -52377,6 +57611,15 @@ overrides = {
           "U-turn",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Snore",
+          "Tailwind",
+          "Roost",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -52490,6 +57733,20 @@ overrides = {
           "U-turn",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Super Fang",
+          "Seed Bomb",
+          "Gunk Shot",
+          "Uproar",
+          "Thunder Punch",
+          "Magnet Rise",
+          "Last Resort",
+          "Iron Tail",
+          "Snore",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -52605,6 +57862,14 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Ice Punch",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -52759,6 +58024,15 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Low Kick",
+          "Ice Punch",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -52853,6 +58127,16 @@ overrides = {
           "Grass Knot",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -52969,6 +58253,16 @@ overrides = {
           "Grass Knot",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -53059,6 +58353,13 @@ overrides = {
           "Substitute",
           "Surf",
           "Dive"
+        ],
+        "tutors": [
+          "Earth Power",
+          "Icy Wind",
+          "Snore",
+          "Pain Split",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -53189,6 +58490,14 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Block",
+          "Earth Power",
+          "Icy Wind",
+          "Snore",
+          "Pain Split",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -53323,6 +58632,26 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Bounce",
+          "Low Kick",
+          "Gunk Shot",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Foul Play",
+          "Last Resort",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Spite",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -53448,6 +58777,20 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Magic Coat",
+          "Icy Wind",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Tailwind",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Recycle",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -53496,7 +58839,7 @@ overrides = {
           ],
           [
             1,
-            "Minimize"
+            "Acrobatics"
           ],
           [
             1,
@@ -53596,6 +58939,20 @@ overrides = {
           "Substitute",
           "Cut",
           "Fly"
+        ],
+        "tutors": [
+          "Magic Coat",
+          "Icy Wind",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Tailwind",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Recycle",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -53718,6 +59075,26 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Bounce",
+          "Low Kick",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Last Resort",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "Drain Punch",
+          "After You",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -53855,6 +59232,26 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Bounce",
+          "Low Kick",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Last Resort",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "Drain Punch",
+          "After You",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -53947,6 +59344,24 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Uproar",
+          "Magic Coat",
+          "Foul Play",
+          "Icy Wind",
+          "Dark Pulse",
+          "Hyper Voice",
+          "Snore",
+          "Heal Bell",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -54053,6 +59468,20 @@ overrides = {
           "Substitute",
           "Snarl",
           "Fly"
+        ],
+        "tutors": [
+          "Uproar",
+          "Foul Play",
+          "Superpower",
+          "Icy Wind",
+          "Dark Pulse",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Spite",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -54168,6 +59597,17 @@ overrides = {
           "U-turn",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Foul Play",
+          "Last Resort",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -54311,6 +59751,17 @@ overrides = {
           "U-turn",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Foul Play",
+          "Last Resort",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -54402,6 +59853,26 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Gravity",
+          "Last Resort",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Heal Bell",
+          "Nature Power",
+          "Trick",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -54529,6 +60000,14 @@ overrides = {
           "Rock Smash",
           "Snarl",
           "Cut"
+        ],
+        "tutors": [
+          "Foul Play",
+          "Dark Pulse",
+          "Iron Tail",
+          "Snore",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -54668,6 +60147,14 @@ overrides = {
           "Snarl",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Foul Play",
+          "Dark Pulse",
+          "Iron Tail",
+          "Snore",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -54801,6 +60288,18 @@ overrides = {
           "Substitute",
           "Flash Cannon",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Gravity",
+          "Iron Defense",
+          "Snore",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -54971,6 +60470,21 @@ overrides = {
           "Trick Room",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Iron Head",
+          "Block",
+          "Gravity",
+          "Iron Defense",
+          "Zen Headbutt",
+          "Snore",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -55078,6 +60592,20 @@ overrides = {
           "Rock Slide",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Low Kick",
+          "Uproar",
+          "Block",
+          "Earth Power",
+          "Foul Play",
+          "Snore",
+          "Role Play",
+          "After You",
+          "Nature Power",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -55230,6 +60758,24 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Icy Wind",
+          "Snore",
+          "Role Play",
+          "Drain Punch",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -55324,6 +60870,22 @@ overrides = {
           "Grass Knot",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Uproar",
+          "Gravity",
+          "Last Resort",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Heal Bell",
+          "Drain Punch",
+          "Nature Power",
+          "Endeavor",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -55451,6 +61013,17 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Uproar",
+          "Hyper Voice",
+          "Snore",
+          "Heat Wave",
+          "Role Play",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -55567,6 +61140,19 @@ overrides = {
           "Swagger",
           "Substitute",
           "Snarl"
+        ],
+        "tutors": [
+          "Uproar",
+          "Foul Play",
+          "Icy Wind",
+          "Dark Pulse",
+          "Snore",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Wonder Room",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -55670,6 +61256,17 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Iron Head",
+          "Earth Power",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -55793,6 +61390,18 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Dual Chop",
+          "Iron Head",
+          "Earth Power",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -55941,6 +61550,19 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Dual Chop",
+          "Iron Head",
+          "Earth Power",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -56076,6 +61698,24 @@ overrides = {
           "Rock Smash",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Gunk Shot",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Last Resort",
+          "Superpower",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "After You",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -56184,6 +61824,21 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Dual Chop",
+          "Low Kick",
+          "Thunder Punch",
+          "Ice Punch",
+          "Magnet Rise",
+          "Iron Defense",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Role Play",
+          "Drain Punch",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -56332,6 +61987,23 @@ overrides = {
           "Flash Cannon",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Dual Chop",
+          "Low Kick",
+          "Thunder Punch",
+          "Ice Punch",
+          "Magnet Rise",
+          "Iron Defense",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Role Play",
+          "Drain Punch",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -56429,6 +62101,14 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Earth Power",
+          "Superpower",
+          "Iron Tail",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -56561,6 +62241,15 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Earth Power",
+          "Superpower",
+          "Iron Tail",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -56692,6 +62381,15 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -56859,6 +62557,15 @@ overrides = {
           "Snarl",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -56990,6 +62697,27 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Super Fang",
+          "Dual Chop",
+          "Bounce",
+          "Low Kick",
+          "Gunk Shot",
+          "Thunder Punch",
+          "Ice Punch",
+          "Foul Play",
+          "Icy Wind",
+          "Dark Pulse",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Drain Punch",
+          "Spite",
+          "Nature Power",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -57147,6 +62875,26 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Dual Chop",
+          "Bounce",
+          "Low Kick",
+          "Gunk Shot",
+          "Thunder Punch",
+          "Ice Punch",
+          "Foul Play",
+          "Icy Wind",
+          "Dark Pulse",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Drain Punch",
+          "Spite",
+          "Nature Power",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -57263,6 +63011,18 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Seed Bomb",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Giga Drain",
+          "Gastro Acid",
+          "Worry Seed",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -57375,6 +63135,15 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Bounce",
+          "Icy Wind",
+          "Aqua Tail",
+          "Snore",
+          "Tailwind",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -57509,6 +63278,15 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Bounce",
+          "Icy Wind",
+          "Aqua Tail",
+          "Snore",
+          "Tailwind",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -57626,6 +63404,15 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Bounce",
+          "Icy Wind",
+          "Snore",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -57743,6 +63530,18 @@ overrides = {
           "Grass Knot",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Ice Punch",
+          "Icy Wind",
+          "Iron Tail",
+          "Snore",
+          "Synthesis",
+          "Role Play",
+          "Giga Drain",
+          "Worry Seed",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -57884,6 +63683,20 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Ice Punch",
+          "Block",
+          "Icy Wind",
+          "Iron Tail",
+          "Snore",
+          "Synthesis",
+          "Role Play",
+          "Giga Drain",
+          "Worry Seed",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -58042,6 +63855,19 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Low Kick",
+          "Ice Punch",
+          "Foul Play",
+          "Icy Wind",
+          "Dark Pulse",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Spite",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -58190,6 +64016,18 @@ overrides = {
           "Substitute",
           "Flash Cannon",
           "Wild Charge"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Iron Head",
+          "Magic Coat",
+          "Gravity",
+          "Magnet Rise",
+          "Iron Defense",
+          "Electroweb",
+          "Snore",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -58333,6 +64171,20 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Icy Wind",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -58485,6 +64337,27 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Drill Run",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Earth Power",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Spite",
+          "Endeavor",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -58629,6 +64502,19 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Block",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Pain Split",
+          "Giga Drain",
+          "Worry Seed",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -58771,6 +64657,21 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Dual Chop",
+          "Signal Beam",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magnet Rise",
+          "Electroweb",
+          "Iron Tail",
+          "Snore",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -58911,6 +64812,18 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Dual Chop",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -59000,6 +64913,24 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Fly"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Magic Coat",
+          "Last Resort",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Heat Wave",
+          "Heal Bell",
+          "Tailwind",
+          "Sky Attack",
+          "Drain Punch",
+          "Roost",
+          "Trick",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -59137,6 +65068,16 @@ overrides = {
           "Swagger",
           "U-turn",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Uproar",
+          "Snore",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -59255,6 +65196,21 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Last Resort",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Heal Bell",
+          "Giga Drain",
+          "Worry Seed",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -59370,6 +65326,19 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Last Resort",
+          "Icy Wind",
+          "Aqua Tail",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heal Bell",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -59529,6 +65498,20 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Earth Power",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -59667,6 +65650,18 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Block",
+          "Earth Power",
+          "Superpower",
+          "Icy Wind",
+          "Snore",
+          "Knock Off",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -59798,6 +65793,26 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Foul Play",
+          "Gravity",
+          "Magnet Rise",
+          "Last Resort",
+          "Electroweb",
+          "Icy Wind",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Pain Split",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -59968,6 +65983,29 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Dual Chop",
+          "Signal Beam",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Knock Off",
+          "Pain Split",
+          "Drain Punch",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -60117,6 +66155,22 @@ overrides = {
           "Flash Cannon",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Block",
+          "Earth Power",
+          "Gravity",
+          "Magnet Rise",
+          "Iron Defense",
+          "Snore",
+          "Pain Split",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -60274,6 +66328,22 @@ overrides = {
           "Trick Room",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Gravity",
+          "Icy Wind",
+          "Dark Pulse",
+          "Bind",
+          "Snore",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -60401,6 +66471,18 @@ overrides = {
           "Dream Eater",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Ice Punch",
+          "Block",
+          "Icy Wind",
+          "Snore",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -60516,6 +66598,18 @@ overrides = {
           "Dream Eater",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Electroweb",
+          "Dark Pulse",
+          "Snore",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -60649,6 +66743,29 @@ overrides = {
           "U-turn",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Foul Play",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Heal Bell",
+          "Giga Drain",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Recycle",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -60767,6 +66884,26 @@ overrides = {
           "U-turn",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Recycle",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -60890,6 +67027,28 @@ overrides = {
           "U-turn",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Last Resort",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Recycle",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -61021,6 +67180,21 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Iron Head",
+          "Earth Power",
+          "Gravity",
+          "Magnet Rise",
+          "Iron Defense",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -61154,6 +67328,17 @@ overrides = {
           "Surf",
           "Strength",
           "Dive"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Earth Power",
+          "Gravity",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Snore",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -61274,6 +67459,19 @@ overrides = {
           "Flash Cannon",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Iron Head",
+          "Uproar",
+          "Earth Power",
+          "Iron Defense",
+          "Dark Pulse",
+          "Dragon Pulse",
+          "Snore",
+          "Heat Wave",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -61394,6 +67592,22 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Earth Power",
+          "Gravity",
+          "Superpower",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Snore",
+          "Knock Off",
+          "Drain Punch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -61521,6 +67735,23 @@ overrides = {
           "Cut",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Iron Head",
+          "Earth Power",
+          "Gravity",
+          "Icy Wind",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Pain Split",
+          "Spite",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -61642,6 +67873,20 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magic Coat",
+          "Gravity",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Snore",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Recycle",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -61741,6 +67986,19 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Bounce",
+          "Uproar",
+          "Last Resort",
+          "Icy Wind",
+          "Snore",
+          "Knock Off",
+          "Heal Bell",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -61857,6 +68115,20 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Bounce",
+          "Uproar",
+          "Last Resort",
+          "Icy Wind",
+          "Snore",
+          "Knock Off",
+          "Heal Bell",
+          "Nature Power",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -61986,6 +68258,20 @@ overrides = {
           "Snarl",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Foul Play",
+          "Last Resort",
+          "Icy Wind",
+          "Dark Pulse",
+          "Snore",
+          "Knock Off",
+          "Drain Punch",
+          "Spite",
+          "Trick",
+          "Wonder Room",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -62087,6 +68373,19 @@ overrides = {
           "Grass Knot",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Earth Power",
+          "Last Resort",
+          "Zen Headbutt",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -62254,6 +68553,32 @@ overrides = {
           "Surf",
           "Strength",
           "Waterfall"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Signal Beam",
+          "Iron Head",
+          "Magic Coat",
+          "Earth Power",
+          "Gravity",
+          "Iron Defense",
+          "Last Resort",
+          "Icy Wind",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Giga Drain",
+          "Trick",
+          "Outrage",
+          "Recycle",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -62399,6 +68724,23 @@ overrides = {
           "Trick Room",
           "Wild Charge",
           "Rock Smash"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Bounce",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Magic Coat",
+          "Last Resort",
+          "Zen Headbutt",
+          "Snore",
+          "Heat Wave",
+          "Role Play",
+          "Nature Power",
+          "Trick",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -62516,6 +68858,21 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Grass Pledge",
+          "Seed Bomb",
+          "Aqua Tail",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Giga Drain",
+          "Gastro Acid",
+          "Worry Seed",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -62657,6 +69014,21 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Grass Pledge",
+          "Seed Bomb",
+          "Aqua Tail",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Giga Drain",
+          "Gastro Acid",
+          "Worry Seed",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -62803,6 +69175,24 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Grass Pledge",
+          "Frenzy Plant",
+          "Seed Bomb",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Giga Drain",
+          "Gastro Acid",
+          "Worry Seed",
+          "Outrage",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -62923,6 +69313,17 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Fire Pledge",
+          "Helping Hand",
+          "Superpower",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -63081,6 +69482,20 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Fire Pledge",
+          "Helping Hand",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Superpower",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -63249,6 +69664,23 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Fire Pledge",
+          "Blast Burn",
+          "Helping Hand",
+          "Iron Head",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Block",
+          "Superpower",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -63371,6 +69803,16 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Water Pledge",
+          "Helping Hand",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -63517,6 +69959,16 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Water Pledge",
+          "Helping Hand",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -63675,6 +70127,20 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Water Pledge",
+          "Hydro Cannon",
+          "Helping Hand",
+          "Block",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -63790,6 +70256,22 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Super Fang",
+          "Seed Bomb",
+          "Low Kick",
+          "Gunk Shot",
+          "Last Resort",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "After You",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -63949,6 +70431,27 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Super Fang",
+          "Signal Beam",
+          "Seed Bomb",
+          "Low Kick",
+          "Gunk Shot",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Last Resort",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "After You",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -64059,6 +70562,15 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Snarl"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Uproar",
+          "Last Resort",
+          "Hyper Voice",
+          "Snore",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -64192,6 +70704,15 @@ overrides = {
           "Snarl",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Uproar",
+          "Last Resort",
+          "Hyper Voice",
+          "Snore",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -64339,6 +70860,17 @@ overrides = {
           "Snarl",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Iron Head",
+          "Uproar",
+          "Last Resort",
+          "Superpower",
+          "Hyper Voice",
+          "Snore",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -64464,6 +70996,21 @@ overrides = {
           "Substitute",
           "Snarl",
           "Cut"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Gunk Shot",
+          "Foul Play",
+          "Dark Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Spite",
+          "Trick",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -64616,6 +71163,21 @@ overrides = {
           "Rock Smash",
           "Snarl",
           "Cut"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Gunk Shot",
+          "Foul Play",
+          "Dark Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Spite",
+          "Trick",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -64737,6 +71299,24 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Low Kick",
+          "Gunk Shot",
+          "Uproar",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Role Play",
+          "Giga Drain",
+          "Worry Seed",
+          "Nature Power",
+          "Endeavor",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -64832,6 +71412,25 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Low Kick",
+          "Gunk Shot",
+          "Uproar",
+          "Superpower",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Role Play",
+          "Giga Drain",
+          "Worry Seed",
+          "Nature Power",
+          "Endeavor",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -64957,6 +71556,22 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Low Kick",
+          "Gunk Shot",
+          "Uproar",
+          "Fire Punch",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Heat Wave",
+          "Role Play",
+          "Nature Power",
+          "Endeavor",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -65056,6 +71671,23 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Low Kick",
+          "Gunk Shot",
+          "Uproar",
+          "Fire Punch",
+          "Superpower",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Heat Wave",
+          "Role Play",
+          "Nature Power",
+          "Endeavor",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -65181,6 +71813,23 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Low Kick",
+          "Gunk Shot",
+          "Uproar",
+          "Ice Punch",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Nature Power",
+          "Endeavor",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -65280,6 +71929,24 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Low Kick",
+          "Gunk Shot",
+          "Uproar",
+          "Ice Punch",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Nature Power",
+          "Endeavor",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -65411,6 +72078,23 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Magic Coat",
+          "Gravity",
+          "Zen Headbutt",
+          "Snore",
+          "Heal Bell",
+          "Pain Split",
+          "Worry Seed",
+          "After You",
+          "Nature Power",
+          "Trick",
+          "Wonder Room",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -65504,6 +72188,23 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Magic Coat",
+          "Gravity",
+          "Zen Headbutt",
+          "Snore",
+          "Heal Bell",
+          "Pain Split",
+          "Worry Seed",
+          "After You",
+          "Nature Power",
+          "Trick",
+          "Wonder Room",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -65617,6 +72318,15 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Uproar",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -65754,6 +72464,15 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Uproar",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -65894,6 +72613,15 @@ overrides = {
           "U-turn",
           "Substitute",
           "Fly"
+        ],
+        "tutors": [
+          "Uproar",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -66000,6 +72728,13 @@ overrides = {
           "Swagger",
           "Substitute",
           "Wild Charge"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Bounce",
+          "Magnet Rise",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -66134,6 +72869,13 @@ overrides = {
           "Substitute",
           "Wild Charge",
           "Rock Smash"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Bounce",
+          "Magnet Rise",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -66242,6 +72984,15 @@ overrides = {
           "Flash Cannon",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Block",
+          "Earth Power",
+          "Gravity",
+          "Iron Defense",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -66378,6 +73129,15 @@ overrides = {
           "Flash Cannon",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Block",
+          "Earth Power",
+          "Gravity",
+          "Iron Defense",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -66504,6 +73264,17 @@ overrides = {
           "Flash Cannon",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Block",
+          "Earth Power",
+          "Gravity",
+          "Iron Defense",
+          "Superpower",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -66630,6 +73401,26 @@ overrides = {
           "Substitute",
           "Trick Room",
           "Fly"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Super Fang",
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Zen Headbutt",
+          "Snore",
+          "Knock Off",
+          "Heat Wave",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "After You",
+          "Nature Power",
+          "Trick",
+          "Endeavor",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -66770,6 +73561,27 @@ overrides = {
           "Substitute",
           "Trick Room",
           "Fly"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Super Fang",
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Zen Headbutt",
+          "Snore",
+          "Knock Off",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Giga Drain",
+          "Roost",
+          "After You",
+          "Nature Power",
+          "Trick",
+          "Endeavor",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -66891,6 +73703,14 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Drill Run",
+          "Earth Power",
+          "Iron Defense",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -67040,6 +73860,16 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Drill Run",
+          "Earth Power",
+          "Magnet Rise",
+          "Iron Defense",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -67172,6 +74002,33 @@ overrides = {
           "Trick Room",
           "Wild Charge",
           "Surf"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Low Kick",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Gravity",
+          "Last Resort",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Heal Bell",
+          "Pain Split",
+          "Drain Punch",
+          "After You",
+          "Nature Power",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -67300,6 +74157,20 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Superpower",
+          "Snore",
+          "Knock Off",
+          "Drain Punch",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -67448,6 +74319,20 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Superpower",
+          "Snore",
+          "Knock Off",
+          "Drain Punch",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -67587,6 +74472,20 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Superpower",
+          "Snore",
+          "Knock Off",
+          "Drain Punch",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -67693,6 +74592,16 @@ overrides = {
           "Swagger",
           "Substitute",
           "Surf"
+        ],
+        "tutors": [
+          "Bounce",
+          "Uproar",
+          "Earth Power",
+          "Icy Wind",
+          "Hyper Voice",
+          "Snore",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -67822,6 +74731,18 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Surf"
+        ],
+        "tutors": [
+          "Bounce",
+          "Uproar",
+          "Earth Power",
+          "Icy Wind",
+          "Hyper Voice",
+          "Snore",
+          "Gastro Acid",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -67973,6 +74894,22 @@ overrides = {
           "Rock Smash",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Bounce",
+          "Low Kick",
+          "Uproar",
+          "Ice Punch",
+          "Earth Power",
+          "Icy Wind",
+          "Hyper Voice",
+          "Snore",
+          "Knock Off",
+          "Drain Punch",
+          "Gastro Acid",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -68099,6 +75036,21 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Superpower",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Pain Split",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -68225,6 +75177,21 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Dual Chop",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Block",
+          "Superpower",
+          "Snore",
+          "Knock Off",
+          "Pain Split",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -68313,6 +75280,19 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Seed Bomb",
+          "Magic Coat",
+          "Iron Defense",
+          "Electroweb",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -68405,6 +75385,19 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Seed Bomb",
+          "Magic Coat",
+          "Iron Defense",
+          "Electroweb",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -68532,6 +75525,23 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Helping Hand",
+          "Signal Beam",
+          "Seed Bomb",
+          "Magic Coat",
+          "Iron Defense",
+          "Electroweb",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Heal Bell",
+          "Giga Drain",
+          "Worry Seed",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -68641,6 +75651,13 @@ overrides = {
           "Swagger",
           "Substitute",
           "Rock Smash"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Iron Defense",
+          "Snore",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -68774,6 +75791,13 @@ overrides = {
           "Swagger",
           "Substitute",
           "Rock Smash"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Iron Defense",
+          "Snore",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -68922,6 +75946,17 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Iron Defense",
+          "Superpower",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Endeavor",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -69037,6 +76072,18 @@ overrides = {
           "Grass Knot",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Snore",
+          "Knock Off",
+          "Tailwind",
+          "Giga Drain",
+          "Worry Seed",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -69137,6 +76184,18 @@ overrides = {
           "U-turn",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Snore",
+          "Knock Off",
+          "Tailwind",
+          "Giga Drain",
+          "Worry Seed",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -69252,6 +76311,18 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Snore",
+          "Synthesis",
+          "Heal Bell",
+          "Giga Drain",
+          "Worry Seed",
+          "After You",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -69347,6 +76418,19 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Snore",
+          "Synthesis",
+          "Role Play",
+          "Heal Bell",
+          "Giga Drain",
+          "Worry Seed",
+          "After You",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -69363,7 +76447,7 @@ overrides = {
       ],
       "items": [
         "None",
-        "DeepSeaTooth",
+        "Deep Sea Tooth",
         "None"
       ],
       "bs": {
@@ -69463,6 +76547,17 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Bounce",
+          "Uproar",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Snore",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -69602,6 +76697,19 @@ overrides = {
           "Substitute",
           "Snarl",
           "Cut"
+        ],
+        "tutors": [
+          "Uproar",
+          "Earth Power",
+          "Foul Play",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Iron Tail",
+          "Snore",
+          "Spite",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -69760,6 +76868,21 @@ overrides = {
           "Snarl",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Low Kick",
+          "Uproar",
+          "Earth Power",
+          "Foul Play",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Spite",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -69926,6 +77049,25 @@ overrides = {
           "Snarl",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Low Kick",
+          "Uproar",
+          "Block",
+          "Earth Power",
+          "Foul Play",
+          "Superpower",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Spite",
+          "Outrage",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -70055,6 +77197,16 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Uproar",
+          "Fire Punch",
+          "Superpower",
+          "Zen Headbutt",
+          "Snore",
+          "Heat Wave",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -70223,6 +77375,16 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Uproar",
+          "Fire Punch",
+          "Superpower",
+          "Zen Headbutt",
+          "Snore",
+          "Heat Wave",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -70353,6 +77515,23 @@ overrides = {
           "Grass Knot",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Bounce",
+          "Uproar",
+          "Hyper Voice",
+          "Snore",
+          "Knock Off",
+          "Synthesis",
+          "Giga Drain",
+          "Drain Punch",
+          "Worry Seed",
+          "After You",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -70477,6 +77656,15 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Block",
+          "Iron Defense",
+          "Snore",
+          "Knock Off",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -70627,6 +77815,15 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Block",
+          "Iron Defense",
+          "Snore",
+          "Knock Off",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -70762,6 +77959,27 @@ overrides = {
           "Rock Smash",
           "Snarl",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Dual Chop",
+          "Iron Head",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Foul Play",
+          "Iron Defense",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Drain Punch",
+          "Spite",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -70920,6 +78138,28 @@ overrides = {
           "Rock Smash",
           "Snarl",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Dual Chop",
+          "Iron Head",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Foul Play",
+          "Iron Defense",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Drain Punch",
+          "Spite",
+          "Outrage",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -71057,6 +78297,23 @@ overrides = {
           "Flash Cannon",
           "Trick Room",
           "Fly"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magic Coat",
+          "Gravity",
+          "Icy Wind",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Trick",
+          "Magic Room",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -71175,6 +78432,23 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Magic Coat",
+          "Block",
+          "Iron Defense",
+          "Dark Pulse",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Pain Split",
+          "Spite",
+          "After You",
+          "Trick",
+          "Wonder Room",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -71320,6 +78594,23 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Magic Coat",
+          "Block",
+          "Iron Defense",
+          "Dark Pulse",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Pain Split",
+          "Spite",
+          "After You",
+          "Trick",
+          "Wonder Room",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -71455,6 +78746,17 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Block",
+          "Earth Power",
+          "Iron Defense",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -71609,6 +78911,20 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Low Kick",
+          "Block",
+          "Earth Power",
+          "Iron Defense",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Iron Tail",
+          "Snore",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -71746,6 +79062,22 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Bounce",
+          "Uproar",
+          "Earth Power",
+          "Iron Defense",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Roost",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -71904,6 +79236,24 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Fly"
+        ],
+        "tutors": [
+          "Bounce",
+          "Uproar",
+          "Earth Power",
+          "Iron Defense",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Endeavor",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -72019,6 +79369,18 @@ overrides = {
           "Payback",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Gunk Shot",
+          "Dark Pulse",
+          "Snore",
+          "Pain Split",
+          "Giga Drain",
+          "Drain Punch",
+          "Spite",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -72163,6 +79525,18 @@ overrides = {
           "Rock Polish",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Gunk Shot",
+          "Dark Pulse",
+          "Snore",
+          "Pain Split",
+          "Giga Drain",
+          "Drain Punch",
+          "Spite",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -72292,6 +79666,20 @@ overrides = {
           "Substitute",
           "Snarl",
           "Cut"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Bounce",
+          "Uproar",
+          "Foul Play",
+          "Dark Pulse",
+          "Hyper Voice",
+          "Snore",
+          "Knock Off",
+          "Spite",
+          "Trick",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -72456,6 +79844,21 @@ overrides = {
           "Rock Smash",
           "Snarl",
           "Cut"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Bounce",
+          "Low Kick",
+          "Uproar",
+          "Foul Play",
+          "Dark Pulse",
+          "Hyper Voice",
+          "Snore",
+          "Knock Off",
+          "Spite",
+          "Trick",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -72581,6 +79984,21 @@ overrides = {
           "Swagger",
           "U-turn",
           "Substitute"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Gunk Shot",
+          "Uproar",
+          "Last Resort",
+          "Aqua Tail",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "After You",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -72679,6 +80097,21 @@ overrides = {
           "Swagger",
           "U-turn",
           "Substitute"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Gunk Shot",
+          "Uproar",
+          "Last Resort",
+          "Aqua Tail",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "After You",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -72812,6 +80245,25 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Foul Play",
+          "Gravity",
+          "Zen Headbutt",
+          "Snore",
+          "Role Play",
+          "Heal Bell",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -72969,6 +80421,25 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Foul Play",
+          "Gravity",
+          "Zen Headbutt",
+          "Snore",
+          "Role Play",
+          "Heal Bell",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -73130,6 +80601,25 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Foul Play",
+          "Gravity",
+          "Zen Headbutt",
+          "Snore",
+          "Role Play",
+          "Heal Bell",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -73259,6 +80749,22 @@ overrides = {
           "Substitute",
           "Flash Cannon",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magic Coat",
+          "Gravity",
+          "Zen Headbutt",
+          "Snore",
+          "Role Play",
+          "Pain Split",
+          "After You",
+          "Trick",
+          "Wonder Room",
+          "Endeavor",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -73412,6 +80918,22 @@ overrides = {
           "Substitute",
           "Flash Cannon",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magic Coat",
+          "Gravity",
+          "Zen Headbutt",
+          "Snore",
+          "Role Play",
+          "Pain Split",
+          "After You",
+          "Trick",
+          "Wonder Room",
+          "Endeavor",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -73576,6 +81098,30 @@ overrides = {
           "Trick Room",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Gravity",
+          "Superpower",
+          "Zen Headbutt",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Pain Split",
+          "Drain Punch",
+          "After You",
+          "Nature Power",
+          "Trick",
+          "Wonder Room",
+          "Endeavor",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -73689,6 +81235,15 @@ overrides = {
           "Fly",
           "Surf",
           "Dive"
+        ],
+        "tutors": [
+          "Uproar",
+          "Icy Wind",
+          "Snore",
+          "Tailwind",
+          "Roost",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -73828,6 +81383,16 @@ overrides = {
           "Fly",
           "Surf",
           "Dive"
+        ],
+        "tutors": [
+          "Uproar",
+          "Icy Wind",
+          "Snore",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -73940,6 +81505,16 @@ overrides = {
           "Swagger",
           "Substitute",
           "Flash Cannon"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Magnet Rise",
+          "Iron Defense",
+          "Icy Wind",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -74076,6 +81651,16 @@ overrides = {
           "Swagger",
           "Substitute",
           "Flash Cannon"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Magnet Rise",
+          "Iron Defense",
+          "Icy Wind",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -74218,6 +81803,16 @@ overrides = {
           "Swagger",
           "Substitute",
           "Flash Cannon"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Magnet Rise",
+          "Iron Defense",
+          "Icy Wind",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -74251,6 +81846,10 @@ overrides = {
           [
             1,
             "Tackle"
+          ],
+          [
+            1,
+            "Mega Drain"
           ],
           [
             1,
@@ -74336,6 +81935,16 @@ overrides = {
           "Swagger",
           "Substitute",
           "Wild Charge"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Bounce",
+          "Last Resort",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -74488,6 +82097,16 @@ overrides = {
           "Wild Charge",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Bounce",
+          "Last Resort",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -74608,6 +82227,18 @@ overrides = {
           "Substitute",
           "Wild Charge",
           "Cut"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Signal Beam",
+          "Last Resort",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Tailwind",
+          "Roost",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -74663,15 +82294,15 @@ overrides = {
           ],
           [
             25,
-            "False Swipe"
+            "X-Scissor"
           ],
           [
             28,
-            "Bug Buzz"
+            "Slash"
           ],
           [
             32,
-            "Slash"
+            "Megahorn"
           ],
           [
             37,
@@ -74683,7 +82314,7 @@ overrides = {
           ],
           [
             44,
-            "X-Scissor"
+            "Swords Dance"
           ],
           [
             49,
@@ -74691,7 +82322,7 @@ overrides = {
           ],
           [
             52,
-            "Swords Dance"
+            "Iron Defense"
           ],
           [
             56,
@@ -74721,6 +82352,14 @@ overrides = {
           "Swagger",
           "Substitute",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Iron Defense",
+          "Snore",
+          "Knock Off",
+          "Giga Drain",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -74850,6 +82489,15 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Iron Head",
+          "Iron Defense",
+          "Snore",
+          "Knock Off",
+          "Giga Drain",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -74963,6 +82611,17 @@ overrides = {
           "Grass Knot",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Foul Play",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Gastro Acid",
+          "Worry Seed",
+          "After You",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -75102,6 +82761,17 @@ overrides = {
           "Grass Knot",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Foul Play",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Gastro Acid",
+          "Worry Seed",
+          "After You",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -75222,6 +82892,18 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Magic Coat",
+          "Icy Wind",
+          "Dark Pulse",
+          "Bind",
+          "Snore",
+          "Pain Split",
+          "Giga Drain",
+          "Spite",
+          "Trick",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -75364,6 +83046,18 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Magic Coat",
+          "Icy Wind",
+          "Dark Pulse",
+          "Bind",
+          "Snore",
+          "Pain Split",
+          "Giga Drain",
+          "Spite",
+          "Trick",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -75489,6 +83183,17 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Bounce",
+          "Magic Coat",
+          "Icy Wind",
+          "Snore",
+          "Knock Off",
+          "Pain Split",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -75611,6 +83316,17 @@ overrides = {
           "Substitute",
           "Wild Charge",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Bounce",
+          "Magnet Rise",
+          "Electroweb",
+          "Snore",
+          "Giga Drain",
+          "Gastro Acid",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -75752,6 +83468,17 @@ overrides = {
           "Substitute",
           "Wild Charge",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Bounce",
+          "Magnet Rise",
+          "Electroweb",
+          "Snore",
+          "Giga Drain",
+          "Gastro Acid",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -75869,6 +83596,19 @@ overrides = {
           "Substitute",
           "Flash Cannon",
           "Rock Smash"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Seed Bomb",
+          "Gravity",
+          "Magnet Rise",
+          "Iron Defense",
+          "Snore",
+          "Giga Drain",
+          "Worry Seed",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -76025,6 +83765,20 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Seed Bomb",
+          "Gravity",
+          "Magnet Rise",
+          "Iron Defense",
+          "Snore",
+          "Knock Off",
+          "Giga Drain",
+          "Worry Seed",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -76137,6 +83891,18 @@ overrides = {
           "Flash Cannon",
           "Wild Charge",
           "Rock Smash"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Gravity",
+          "Magnet Rise",
+          "Iron Defense",
+          "Bind",
+          "Snore",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -76273,6 +84039,18 @@ overrides = {
           "Flash Cannon",
           "Wild Charge",
           "Rock Smash"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Gravity",
+          "Magnet Rise",
+          "Iron Defense",
+          "Bind",
+          "Snore",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -76412,6 +84190,18 @@ overrides = {
           "Trick Room",
           "Wild Charge",
           "Rock Smash"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Gravity",
+          "Magnet Rise",
+          "Iron Defense",
+          "Bind",
+          "Snore",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -76458,7 +84248,10 @@ overrides = {
             "Charge Beam"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": [
+          "Magnet Rise"
+        ]
       },
       "abs": [
         "Levitate",
@@ -76585,6 +84378,20 @@ overrides = {
           "Substitute",
           "Flash Cannon",
           "Wild Charge"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Signal Beam",
+          "Bounce",
+          "Magnet Rise",
+          "Aqua Tail",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Giga Drain",
+          "Gastro Acid",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -76686,6 +84493,24 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Super Fang",
+          "Signal Beam",
+          "Bounce",
+          "Thunder Punch",
+          "Fire Punch",
+          "Magnet Rise",
+          "Superpower",
+          "Aqua Tail",
+          "Iron Tail",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Giga Drain",
+          "Drain Punch",
+          "Gastro Acid",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -76824,6 +84649,24 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Gravity",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Snore",
+          "Role Play",
+          "Pain Split",
+          "After You",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -76988,6 +84831,24 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Magic Coat",
+          "Gravity",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Snore",
+          "Role Play",
+          "Pain Split",
+          "After You",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -77122,6 +84983,15 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Dark Pulse",
+          "Snore",
+          "Heat Wave",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -77276,6 +85146,15 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Dark Pulse",
+          "Snore",
+          "Heat Wave",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -77372,6 +85251,15 @@ overrides = {
           "Swagger",
           "Substitute",
           "Trick Room"
+        ],
+        "tutors": [
+          "Dark Pulse",
+          "Snore",
+          "Heat Wave",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -77499,6 +85387,18 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Dual Chop",
+          "Superpower",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Endeavor",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -77652,6 +85552,19 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Dual Chop",
+          "Low Kick",
+          "Superpower",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Endeavor",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -77813,6 +85726,19 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Dual Chop",
+          "Low Kick",
+          "Superpower",
+          "Aqua Tail",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Endeavor",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -77932,6 +85858,14 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Low Kick",
+          "Ice Punch",
+          "Superpower",
+          "Icy Wind",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -78100,6 +86034,14 @@ overrides = {
           "Surf",
           "Strength",
           "Dive"
+        ],
+        "tutors": [
+          "Low Kick",
+          "Ice Punch",
+          "Superpower",
+          "Icy Wind",
+          "Snore",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -78228,6 +86170,16 @@ overrides = {
           "Swagger",
           "Substitute",
           "Flash Cannon"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Magic Coat",
+          "Iron Defense",
+          "Icy Wind",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -78337,6 +86289,14 @@ overrides = {
           "Struggle Bug",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Snore",
+          "Giga Drain",
+          "Gastro Acid",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -78462,6 +86422,15 @@ overrides = {
           "Swagger",
           "U-turn",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Snore",
+          "Knock Off",
+          "Giga Drain",
+          "Gastro Acid",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -78583,6 +86552,21 @@ overrides = {
           "Swagger",
           "Substitute",
           "Surf"
+        ],
+        "tutors": [
+          "Bounce",
+          "Uproar",
+          "Earth Power",
+          "Foul Play",
+          "Magnet Rise",
+          "Electroweb",
+          "Aqua Tail",
+          "Snore",
+          "Pain Split",
+          "Spite",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -78716,6 +86700,17 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Dual Chop",
+          "Bounce",
+          "Low Kick",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Drain Punch",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -78875,6 +86870,17 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Dual Chop",
+          "Bounce",
+          "Low Kick",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Drain Punch",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -79014,6 +87020,24 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Iron Head",
+          "Gunk Shot",
+          "Thunder Punch",
+          "Fire Punch",
+          "Superpower",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Dragon Pulse",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Outrage",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -79138,6 +87162,24 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Block",
+          "Earth Power",
+          "Gravity",
+          "Iron Defense",
+          "Superpower",
+          "Icy Wind",
+          "Snore",
+          "Drain Punch",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -79290,6 +87332,25 @@ overrides = {
           "Rock Smash",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Block",
+          "Earth Power",
+          "Gravity",
+          "Iron Defense",
+          "Superpower",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Snore",
+          "Drain Punch",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -79424,6 +87485,22 @@ overrides = {
           "Rock Smash",
           "Snarl",
           "Cut"
+        ],
+        "tutors": [
+          "Dual Chop",
+          "Iron Head",
+          "Low Kick",
+          "Foul Play",
+          "Magnet Rise",
+          "Iron Defense",
+          "Dark Pulse",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Spite",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -79590,6 +87667,22 @@ overrides = {
           "Rock Smash",
           "Snarl",
           "Cut"
+        ],
+        "tutors": [
+          "Dual Chop",
+          "Iron Head",
+          "Low Kick",
+          "Foul Play",
+          "Magnet Rise",
+          "Iron Defense",
+          "Dark Pulse",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Spite",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -79711,6 +87804,16 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Uproar",
+          "Superpower",
+          "Zen Headbutt",
+          "Snore",
+          "Endeavor",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -79836,6 +87939,14 @@ overrides = {
           "Cut",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Superpower",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -79986,6 +88097,15 @@ overrides = {
           "Cut",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Superpower",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -80113,6 +88233,19 @@ overrides = {
           "Snarl",
           "Cut",
           "Fly"
+        ],
+        "tutors": [
+          "Block",
+          "Foul Play",
+          "Iron Defense",
+          "Dark Pulse",
+          "Snore",
+          "Knock Off",
+          "Heat Wave",
+          "Tailwind",
+          "Roost",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -80266,6 +88399,20 @@ overrides = {
           "Snarl",
           "Cut",
           "Fly"
+        ],
+        "tutors": [
+          "Block",
+          "Foul Play",
+          "Iron Defense",
+          "Dark Pulse",
+          "Snore",
+          "Knock Off",
+          "Heat Wave",
+          "Tailwind",
+          "Sky Attack",
+          "Roost",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -80392,6 +88539,22 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Cut"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Superpower",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Heat Wave",
+          "Giga Drain",
+          "Gastro Acid",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -80514,6 +88677,15 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Iron Head",
+          "Iron Defense",
+          "Superpower",
+          "Snore",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -80635,6 +88807,21 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Uproar",
+          "Earth Power",
+          "Superpower",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Snore",
+          "Spite",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -80776,6 +88963,21 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Uproar",
+          "Earth Power",
+          "Superpower",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Snore",
+          "Spite",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -80936,6 +89138,26 @@ overrides = {
           "Fly",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Signal Beam",
+          "Uproar",
+          "Earth Power",
+          "Superpower",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Roost",
+          "Spite",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -81043,6 +89265,16 @@ overrides = {
           "U-turn",
           "Substitute",
           "Wild Charge"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Magnet Rise",
+          "Zen Headbutt",
+          "Snore",
+          "Heat Wave",
+          "Giga Drain",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -81179,6 +89411,18 @@ overrides = {
           "Substitute",
           "Wild Charge",
           "Fly"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Magnet Rise",
+          "Zen Headbutt",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Giga Drain",
+          "Roost",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -81304,6 +89548,19 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Bounce",
+          "Block",
+          "Magnet Rise",
+          "Iron Defense",
+          "Superpower",
+          "Zen Headbutt",
+          "Snore",
+          "Nature Power",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -81430,6 +89687,17 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Iron Head",
+          "Block",
+          "Earth Power",
+          "Superpower",
+          "Zen Headbutt",
+          "Snore",
+          "Nature Power",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -81554,6 +89822,19 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Seed Bomb",
+          "Bounce",
+          "Block",
+          "Superpower",
+          "Zen Headbutt",
+          "Snore",
+          "Synthesis",
+          "Giga Drain",
+          "Worry Seed",
+          "Nature Power",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -81690,6 +89971,20 @@ overrides = {
           "Rock Smash",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Uproar",
+          "Foul Play",
+          "Superpower",
+          "Icy Wind",
+          "Dark Pulse",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Heat Wave",
+          "Role Play",
+          "Tailwind",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -81840,6 +90135,18 @@ overrides = {
           "Rock Smash",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Uproar",
+          "Thunder Punch",
+          "Foul Play",
+          "Superpower",
+          "Dark Pulse",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -81985,6 +90292,19 @@ overrides = {
           "Cut",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Earth Power",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Snore",
+          "Heat Wave",
+          "Tailwind",
+          "Roost",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -82123,6 +90443,21 @@ overrides = {
           "Cut",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Signal Beam",
+          "Thunder Punch",
+          "Earth Power",
+          "Magnet Rise",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Snore",
+          "Tailwind",
+          "Roost",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -82262,6 +90597,19 @@ overrides = {
           "Rock Smash",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Block",
+          "Earth Power",
+          "Gravity",
+          "Superpower",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -82401,6 +90749,21 @@ overrides = {
           "Cut",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Signal Beam",
+          "Iron Head",
+          "Earth Power",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Snore",
+          "Roost",
+          "Endeavor",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -82534,6 +90897,18 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Bounce",
+          "Last Resort",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Snore",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -82682,6 +91057,34 @@ overrides = {
           "Trick Room",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Dual Chop",
+          "Signal Beam",
+          "Low Kick",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Gravity",
+          "Last Resort",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Heal Bell",
+          "Drain Punch",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -82835,6 +91238,24 @@ overrides = {
           "Substitute",
           "Flash Cannon",
           "Fly"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Iron Head",
+          "Gunk Shot",
+          "Magic Coat",
+          "Gravity",
+          "Magnet Rise",
+          "Iron Defense",
+          "Last Resort",
+          "Electroweb",
+          "Dark Pulse",
+          "Zen Headbutt",
+          "Snore",
+          "Giga Drain",
+          "Recycle",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -82906,7 +91327,8 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
-        ]
+        ],
+        "tutors": []
       },
       "abs": [
         " -",
@@ -82977,7 +91399,8 @@ overrides = {
           "Strength",
           "Waterfall",
           "Dive"
-        ]
+        ],
+        "tutors": []
       },
       "abs": [
         "Drizzle",
@@ -83012,7 +91435,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Levitate",
@@ -83047,7 +91471,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Levitate",
@@ -83081,7 +91506,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Analytic",
@@ -83116,7 +91542,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Flash Fire",
@@ -83150,7 +91577,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Motor Drive",
@@ -83184,7 +91612,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Huge Power",
@@ -83218,7 +91647,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Insomnia",
@@ -83252,7 +91682,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Pressure",
@@ -83287,7 +91718,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Volt Absorb",
@@ -83322,7 +91754,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Wonder Guard",
@@ -83356,7 +91789,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Blaze",
@@ -83390,7 +91824,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Early Bird",
@@ -83425,7 +91860,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Levitate",
@@ -83460,7 +91896,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Levitate",
@@ -83494,7 +91931,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Analytic",
@@ -83529,7 +91967,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Flash Fire",
@@ -83563,7 +92002,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Motor Drive",
@@ -83597,7 +92037,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Huge Power",
@@ -83631,7 +92072,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Huge Power",
@@ -83665,7 +92107,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Insomnia",
@@ -83699,7 +92142,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Pressure",
@@ -83734,7 +92178,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Wonder Guard",
@@ -83768,7 +92213,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Blaze",
@@ -83802,7 +92248,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Early Bird",
@@ -83837,7 +92284,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Volt Absorb",
@@ -83872,7 +92320,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Reckless",
@@ -83906,7 +92355,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Huge Power",
@@ -83941,7 +92391,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Levitate",
@@ -83975,7 +92426,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Huge Power",
@@ -84010,7 +92462,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Reckless",
@@ -84044,7 +92497,8 @@ overrides = {
             "Pound"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Huge Power",
@@ -84114,7 +92568,8 @@ overrides = {
             "Sketch"
           ]
         ],
-        "tms": []
+        "tms": [],
+        "tutors": []
       },
       "abs": [
         "Own Tempo",
@@ -84251,6 +92706,25 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Low Kick",
+          "Magic Coat",
+          "Gravity",
+          "Superpower",
+          "Zen Headbutt",
+          "Bind",
+          "Snore",
+          "Role Play",
+          "Drain Punch",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -84398,6 +92872,26 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Low Kick",
+          "Magic Coat",
+          "Gravity",
+          "Iron Defense",
+          "Zen Headbutt",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Drain Punch",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -84537,6 +93031,28 @@ overrides = {
           "Rock Smash",
           "Cut",
           "Strength"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Low Kick",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Gravity",
+          "Zen Headbutt",
+          "Bind",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Drain Punch",
+          "Trick",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -84653,6 +93169,20 @@ overrides = {
           "Dream Eater",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Uproar",
+          "Earth Power",
+          "Electroweb",
+          "Hyper Voice",
+          "Snore",
+          "Synthesis",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -84766,6 +93296,21 @@ overrides = {
           "Swagger",
           "Substitute",
           "Flash Cannon"
+        ],
+        "tutors": [
+          "Bug Bite",
+          "Signal Beam",
+          "Iron Head",
+          "Gunk Shot",
+          "Uproar",
+          "Magnet Rise",
+          "Iron Defense",
+          "Electroweb",
+          "Snore",
+          "Endeavor",
+          "Stealth Rock",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -84870,6 +93415,18 @@ overrides = {
           "Grass Knot",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Seed Bomb",
+          "Last Resort",
+          "Zen Headbutt",
+          "Snore",
+          "Synthesis",
+          "Tailwind",
+          "Giga Drain",
+          "Worry Seed",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -84999,6 +93556,24 @@ overrides = {
           "Cut",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Iron Head",
+          "Magic Coat",
+          "Earth Power",
+          "Gravity",
+          "Icy Wind",
+          "Aqua Tail",
+          "Dark Pulse",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Iron Tail",
+          "Snore",
+          "Tailwind",
+          "Spite",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -85116,6 +93691,18 @@ overrides = {
           "Dream Eater",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Electroweb",
+          "Dark Pulse",
+          "Snore",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -85233,6 +93820,18 @@ overrides = {
           "Dream Eater",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Electroweb",
+          "Dark Pulse",
+          "Snore",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -85350,6 +93949,18 @@ overrides = {
           "Dream Eater",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Electroweb",
+          "Dark Pulse",
+          "Snore",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -85467,6 +94078,18 @@ overrides = {
           "Dream Eater",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Electroweb",
+          "Dark Pulse",
+          "Snore",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -85584,6 +94207,18 @@ overrides = {
           "Dream Eater",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Signal Beam",
+          "Uproar",
+          "Electroweb",
+          "Dark Pulse",
+          "Snore",
+          "Pain Split",
+          "Spite",
+          "Trick",
+          "Snatch",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -85698,6 +94333,13 @@ overrides = {
           "Work Up",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Last Resort",
+          "Icy Wind",
+          "Snore",
+          "Tailwind",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -85812,6 +94454,13 @@ overrides = {
           "Work Up",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Last Resort",
+          "Icy Wind",
+          "Snore",
+          "Tailwind",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -85926,6 +94575,13 @@ overrides = {
           "Work Up",
           "Swagger",
           "Substitute"
+        ],
+        "tutors": [
+          "Last Resort",
+          "Icy Wind",
+          "Snore",
+          "Tailwind",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -85944,7 +94600,7 @@ overrides = {
       ],
       "items": [
         "None",
-        "DeepSeaScale",
+        "Deep Sea Scale",
         "None"
       ],
       "bs": {
@@ -86044,6 +94700,17 @@ overrides = {
           "Surf",
           "Waterfall",
           "Dive"
+        ],
+        "tutors": [
+          "Bounce",
+          "Uproar",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Zen Headbutt",
+          "Snore",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -86203,6 +94870,16 @@ overrides = {
           "Substitute",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Uproar",
+          "Fire Punch",
+          "Superpower",
+          "Zen Headbutt",
+          "Snore",
+          "Heat Wave",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -86345,6 +95022,34 @@ overrides = {
           "Trick Room",
           "Rock Smash",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Dual Chop",
+          "Signal Beam",
+          "Low Kick",
+          "Uproar",
+          "Thunder Punch",
+          "Fire Punch",
+          "Ice Punch",
+          "Magic Coat",
+          "Gravity",
+          "Last Resort",
+          "Zen Headbutt",
+          "Hyper Voice",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Heal Bell",
+          "Drain Punch",
+          "Nature Power",
+          "Trick",
+          "Magic Room",
+          "Wonder Room",
+          "Recycle",
+          "Snatch",
+          "Sleep Talk",
+          "Skill Swap"
         ]
       },
       "abs": [
@@ -86478,6 +95183,21 @@ overrides = {
           "Cut",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Signal Beam",
+          "Iron Head",
+          "Earth Power",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Snore",
+          "Roost",
+          "Endeavor",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -86611,6 +95331,21 @@ overrides = {
           "Cut",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Draco Meteor",
+          "Signal Beam",
+          "Iron Head",
+          "Earth Power",
+          "Icy Wind",
+          "Zen Headbutt",
+          "Dragon Pulse",
+          "Hyper Voice",
+          "Snore",
+          "Roost",
+          "Endeavor",
+          "Outrage",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -86736,6 +95471,18 @@ overrides = {
           "Cut",
           "Surf",
           "Strength"
+        ],
+        "tutors": [
+          "Helping Hand",
+          "Bounce",
+          "Last Resort",
+          "Superpower",
+          "Icy Wind",
+          "Aqua Tail",
+          "Snore",
+          "Nature Power",
+          "Endeavor",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -86874,6 +95621,20 @@ overrides = {
           "Rock Smash",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Uproar",
+          "Foul Play",
+          "Superpower",
+          "Icy Wind",
+          "Dark Pulse",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Heat Wave",
+          "Role Play",
+          "Tailwind",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -87018,6 +95779,18 @@ overrides = {
           "Rock Smash",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Uproar",
+          "Thunder Punch",
+          "Foul Play",
+          "Superpower",
+          "Dark Pulse",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -87159,6 +95932,19 @@ overrides = {
           "Rock Smash",
           "Fly",
           "Strength"
+        ],
+        "tutors": [
+          "Block",
+          "Earth Power",
+          "Gravity",
+          "Superpower",
+          "Iron Tail",
+          "Snore",
+          "Knock Off",
+          "Role Play",
+          "Outrage",
+          "Stealth Rock",
+          "Sleep Talk"
         ]
       },
       "abs": [
@@ -87193,7 +95979,8 @@ overrides = {
       "name": "Karate Chop",
       "num": 1,
       "desc": "The target is attacked with a sharp chop. Critical hits land more easily.",
-      "e_id": 43
+      "e_id": 43,
+      "critRatio": 2
     },
     "Double Slap": {
       "t": "Normal",
@@ -87352,7 +96139,8 @@ overrides = {
       "num": 12,
       "desc": "A two-turn attack. Blades of wind hit opposing Pokémon on the second turn. Critical hits land more easily.",
       "e_id": 39,
-      "tar": "allAdjacentFoes"
+      "tar": "allAdjacentFoes",
+      "critRatio": 2
     },
     "Swords Dance": {
       "t": "Normal",
@@ -87643,8 +96431,8 @@ overrides = {
       "desc": "A reckless, full-body charge attack for slamming into the target. It also damages the user a little.",
       "e_id": 48,
       "recoil": [
-        25,
-        100
+        1,
+        4
       ]
     },
     "Thrash": {
@@ -88053,8 +96841,8 @@ overrides = {
       "desc": "The user grabs the target and recklessly dives for the ground. It also hurts the user slightly.",
       "e_id": 48,
       "recoil": [
-        25,
-        100
+        1,
+        4
       ]
     },
     "Low Kick": {
@@ -88115,7 +96903,11 @@ overrides = {
       "name": "Absorb",
       "num": 70,
       "desc": "A nutrient-draining attack. The user's HP is restored by half the damage taken by the target.",
-      "e_id": 3
+      "e_id": 3,
+      "drain": [
+        1,
+        2
+      ]
     },
     "Mega Drain": {
       "t": "Grass",
@@ -88127,7 +96919,11 @@ overrides = {
       "name": "Mega Drain",
       "num": 71,
       "desc": "A nutrient-draining attack. The user's HP is restored by half the damage taken by the target.",
-      "e_id": 3
+      "e_id": 3,
+      "drain": [
+        1,
+        2
+      ]
     },
     "Leech Seed": {
       "t": "Grass",
@@ -88166,7 +96962,8 @@ overrides = {
       "num": 74,
       "desc": "Sharp-edged leaves are launched to slash at the opposing team. Critical hits land more easily.",
       "e_id": 43,
-      "tar": "allAdjacentFoes"
+      "tar": "allAdjacentFoes",
+      "critRatio": 2
     },
     "Solar Beam": {
       "t": "Grass",
@@ -88548,7 +97345,11 @@ overrides = {
       "name": "Recover",
       "num": 104,
       "desc": "Restoring its own cells, the user restores its own HP by half of its max HP.",
-      "e_id": 32
+      "e_id": 32,
+      "heal": [
+        1,
+        2
+      ]
     },
     "Harden": {
       "t": "Normal",
@@ -88929,7 +97730,11 @@ overrides = {
       "name": "Soft-Boiled",
       "num": 134,
       "desc": "The user restores its own HP by up to half of its maximum HP. May also be used in the field to heal HP.",
-      "e_id": 32
+      "e_id": 32,
+      "heal": [
+        1,
+        2
+      ]
     },
     "High Jump Kick": {
       "t": "Fighting",
@@ -88966,7 +97771,11 @@ overrides = {
       "name": "Dream Eater",
       "num": 137,
       "desc": "The user eats the dreams of a sleeping target. It absorbs half the damage caused to heal the user's HP.",
-      "e_id": 8
+      "e_id": 8,
+      "drain": [
+        1,
+        2
+      ]
     },
     "Poison Gas": {
       "t": "Poison",
@@ -89008,7 +97817,11 @@ overrides = {
       "name": "Leech Life",
       "num": 140,
       "desc": "The user drains the target's blood. The user's HP is restored by half the damage taken by the target.",
-      "e_id": 3
+      "e_id": 3,
+      "drain": [
+        1,
+        2
+      ]
     },
     "Lovely Kiss": {
       "t": "Normal",
@@ -89033,7 +97846,8 @@ overrides = {
       "name": "Sky Attack",
       "num": 142,
       "desc": "A second-turn attack move where critical hits land more easily. It may also make the target flinch.",
-      "e_id": 75
+      "e_id": 75,
+      "critRatio": 2
     },
     "Transform": {
       "t": "Normal",
@@ -89150,7 +97964,8 @@ overrides = {
       "name": "Crabhammer",
       "num": 151,
       "desc": "The target is hammered with a large pincer. Critical hits land more easily.",
-      "e_id": 43
+      "e_id": 43,
+      "critRatio": 2
     },
     "Explosion": {
       "t": "Normal",
@@ -89294,7 +98109,8 @@ overrides = {
       "name": "Slash",
       "num": 162,
       "desc": "The target is attacked with a slash of claws or blades. Critical hits land more easily.",
-      "e_id": 43
+      "e_id": 43,
+      "critRatio": 2
     },
     "Substitute": {
       "t": "Normal",
@@ -89471,7 +98287,8 @@ overrides = {
       "name": "Aeroblast",
       "num": 176,
       "desc": "A vortex of air is shot at the target to inflict damage. Critical hits land more easily.",
-      "e_id": 43
+      "e_id": 43,
+      "critRatio": 2
     },
     "Cotton Spore": {
       "t": "Grass",
@@ -89793,7 +98610,11 @@ overrides = {
       "name": "Giga Drain",
       "num": 201,
       "desc": "A nutrient-draining attack. The user's HP is restored by half the damage taken by the target.",
-      "e_id": 3
+      "e_id": 3,
+      "drain": [
+        1,
+        2
+      ]
     },
     "Endure": {
       "t": "Normal",
@@ -89867,7 +98688,11 @@ overrides = {
       "name": "Milk Drink",
       "num": 207,
       "desc": "The user restores its own HP by up to half of its maximum HP. May also be used in the field to heal HP.",
-      "e_id": 32
+      "e_id": 32,
+      "heal": [
+        1,
+        2
+      ]
     },
     "Spark": {
       "t": "Electric",
@@ -90196,7 +99021,11 @@ overrides = {
       "name": "Morning Sun",
       "num": 233,
       "desc": "The user restores its own HP. The amount of HP regained varies with the weather.",
-      "e_id": 132
+      "e_id": 132,
+      "heal": [
+        1,
+        2
+      ]
     },
     "Synthesis": {
       "t": "Grass",
@@ -90208,7 +99037,11 @@ overrides = {
       "name": "Synthesis",
       "num": 234,
       "desc": "The user restores its own HP. The amount of HP regained varies with the weather.",
-      "e_id": 132
+      "e_id": 132,
+      "heal": [
+        1,
+        2
+      ]
     },
     "Moonlight": {
       "t": "Normal",
@@ -90220,7 +99053,11 @@ overrides = {
       "name": "Moonlight",
       "num": 235,
       "desc": "The user restores its own HP. The amount of HP regained varies with the weather.",
-      "e_id": 132
+      "e_id": 132,
+      "heal": [
+        1,
+        2
+      ]
     },
     "Hidden Power": {
       "t": "Normal",
@@ -90244,7 +99081,8 @@ overrides = {
       "name": "Cross Chop",
       "num": 237,
       "desc": "The user delivers a double chop with its forearms crossed. Critical hits land more easily.",
-      "e_id": 43
+      "e_id": 43,
+      "critRatio": 2
     },
     "Twister": {
       "t": "Dragon",
@@ -90473,7 +99311,11 @@ overrides = {
       "name": "Swallow",
       "num": 255,
       "desc": "The power stored using the move Stockpile is absorbed by the user to heal its HP. Storing more power heals more HP.",
-      "e_id": 162
+      "e_id": 162,
+      "heal": [
+        1,
+        4
+      ]
     },
     "Heat Wave": {
       "t": "Fire",
@@ -91011,7 +99853,8 @@ overrides = {
       "num": 298,
       "desc": "The user launches a kick that lands a critical hit more easily. It may also leave the target with a burn.",
       "e_id": 200,
-      "secondaries": true
+      "secondaries": true,
+      "critRatio": 2
     },
     "Mud Sport": {
       "t": "Ground",
@@ -91059,7 +99902,11 @@ overrides = {
       "name": "Slack Off",
       "num": 302,
       "desc": "The user slacks off, restoring its own HP by up to half of its maximum HP.",
-      "e_id": 32
+      "e_id": 32,
+      "heal": [
+        1,
+        2
+      ]
     },
     "Hyper Voice": {
       "t": "Normal",
@@ -91203,7 +100050,8 @@ overrides = {
       "num": 313,
       "desc": "The user launches razor-like wind to slash the opposing team. Critical hits land more easily.",
       "e_id": 43,
-      "tar": "allAdjacentFoes"
+      "tar": "allAdjacentFoes",
+      "critRatio": 2
     },
     "Overheat": {
       "t": "Fire",
@@ -91577,7 +100425,8 @@ overrides = {
       "num": 341,
       "desc": "The user hits the target with its tail. It may also poison the target. Critical hits land more easily.",
       "e_id": 209,
-      "secondaries": true
+      "secondaries": true,
+      "critRatio": 2
     },
     "Covet": {
       "t": "Normal",
@@ -91655,7 +100504,8 @@ overrides = {
       "name": "Leaf Blade",
       "num": 347,
       "desc": "The user handles a sharp leaf like a sword and attacks by cutting its target. Critical hits land more easily.",
-      "e_id": 43
+      "e_id": 43,
+      "critRatio": 2
     },
     "Dragon Dance": {
       "t": "Dragon",
@@ -91745,7 +100595,11 @@ overrides = {
       "name": "Roost",
       "num": 354,
       "desc": "The user lands and rests its body. It restores the user's HP by up to half of its max HP.",
-      "e_id": 214
+      "e_id": 214,
+      "heal": [
+        1,
+        2
+      ]
     },
     "Gravity": {
       "t": "Psychic",
@@ -92300,7 +101154,8 @@ overrides = {
       "name": "Night Slash",
       "num": 399,
       "desc": "The user slashes the target the instant an opportunity arises. Critical hits land more easily.",
-      "e_id": 43
+      "e_id": 43,
+      "critRatio": 2
     },
     "Aqua Tail": {
       "t": "Water",
@@ -92415,7 +101270,11 @@ overrides = {
       "e_id": 3,
       "flags": {
         "punch": true
-      }
+      },
+      "drain": [
+        1,
+        2
+      ]
     },
     "Vacuum Wave": {
       "t": "Fighting",
@@ -92570,7 +101429,8 @@ overrides = {
       "name": "Shadow Claw",
       "num": 420,
       "desc": "The user slashes with a sharp claw made from shadows. Critical hits land more easily.",
-      "e_id": 43
+      "e_id": 43,
+      "critRatio": 2
     },
     "Thunder Fang": {
       "t": "Electric",
@@ -92646,7 +101506,8 @@ overrides = {
       "name": "Psycho Cut",
       "num": 426,
       "desc": "The user tears at the target with blades formed by psychic power. Critical hits land more easily.",
-      "e_id": 43
+      "e_id": 43,
+      "critRatio": 2
     },
     "Zen Headbutt": {
       "t": "Psychic",
@@ -92810,7 +101671,8 @@ overrides = {
       "num": 439,
       "desc": "A slashing attack with a poisonous blade that may also leave the target poisoned. Critical hits land more easily.",
       "e_id": 209,
-      "secondaries": true
+      "secondaries": true,
+      "critRatio": 2
     },
     "Gunk Shot": {
       "t": "Poison",
@@ -92859,7 +101721,8 @@ overrides = {
       "name": "Stone Edge",
       "num": 443,
       "desc": "The user stabs the foe with sharpened stones from below. It has a high critical-hit ratio.",
-      "e_id": 43
+      "e_id": 43,
+      "critRatio": 2
     },
     "Captivate": {
       "t": "Normal",
@@ -92990,7 +101853,8 @@ overrides = {
       "name": "Attack Order",
       "num": 453,
       "desc": "The user calls out its underlings to pummel the target. Critical hits land more easily.",
-      "e_id": 43
+      "e_id": 43,
+      "critRatio": 2
     },
     "Defend Order": {
       "t": "Bug",
@@ -93015,7 +101879,11 @@ overrides = {
       "name": "Heal Order",
       "num": 455,
       "desc": "The user calls out its underlings to heal it. The user regains up to half of its max HP.",
-      "e_id": 32
+      "e_id": 32,
+      "heal": [
+        1,
+        2
+      ]
     },
     "Head Smash": {
       "t": "Rock",
@@ -93029,8 +101897,8 @@ overrides = {
       "desc": "The user attacks the target with a hazardous, full-power headbutt. The user also takes terrible damage.",
       "e_id": 269,
       "recoil": [
-        50,
-        100
+        1,
+        2
       ]
     },
     "Double Hit": {
@@ -93071,7 +101939,8 @@ overrides = {
       "name": "Spacial Rend",
       "num": 459,
       "desc": "The user tears the target along with the space around it. Critical hits land more easily.",
-      "e_id": 43
+      "e_id": 43,
+      "critRatio": 2
     },
     "Lunar Dance": {
       "t": "Psychic",
@@ -93321,7 +102190,8 @@ overrides = {
       "num": 479,
       "desc": "The user strikes the target with a fierce blow. This attack always results in a critical hit.",
       "e_id": 288,
-      "willCrit": true
+      "willCrit": true,
+      "critRatio": 7
     },
     "Flame Burst": {
       "t": "Fire",
@@ -93636,7 +102506,11 @@ overrides = {
       "name": "Heal Pulse",
       "num": 504,
       "desc": "The user emits a healing pulse which restores the target's HP by up to half of its max HP.",
-      "e_id": 309
+      "e_id": 309,
+      "heal": [
+        1,
+        2
+      ]
     },
     "Hex": {
       "t": "Ghost",
@@ -93872,7 +102746,8 @@ overrides = {
       "num": 523,
       "desc": "The user blows a cold breath on the target. This attack always results in a critical hit.",
       "e_id": 288,
-      "willCrit": true
+      "willCrit": true,
+      "critRatio": 7
     },
     "Dragon Tail": {
       "t": "Dragon",
@@ -93925,8 +102800,8 @@ overrides = {
       "desc": "The user shrouds itself in electricity and smashes into its target. It also damages the user a little.",
       "e_id": 48,
       "recoil": [
-        25,
-        100
+        1,
+        4
       ]
     },
     "Drill Run": {
@@ -93939,7 +102814,8 @@ overrides = {
       "name": "Drill Run",
       "num": 528,
       "desc": "The user crashes into its target while rotating its body like a drill. Critical hits land more easily.",
-      "e_id": 43
+      "e_id": 43,
+      "critRatio": 2
     },
     "Dual Chop": {
       "t": "Dragon",
@@ -93979,7 +102855,11 @@ overrides = {
       "name": "Horn Leech",
       "num": 531,
       "desc": "The user drains the target's energy with its horns. The user's HP is restored by half the damage taken by the target.",
-      "e_id": 3
+      "e_id": 3,
+      "drain": [
+        1,
+        2
+      ]
     },
     "Sacred Sword": {
       "t": "Fighting",
@@ -94122,8 +103002,8 @@ overrides = {
       "desc": "The user charges its head into its target, using its powerful guard hair. It also damages the user a little.",
       "e_id": 48,
       "recoil": [
-        25,
-        100
+        1,
+        4
       ]
     },
     "Gear Grind": {
