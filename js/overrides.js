@@ -2303,7 +2303,8 @@ async function loadOptionalCustomDescriptionOverrides(gameName, baseOverrides) {
   if (!gameName || !baseOverrides) return baseOverrides;
   window.customOverrides = null;
 
-  const loaded = await checkAndLoadScript(`/data/overrides/${gameName}_customdesc.js`, {
+  const versionQuery = gameName === "platinumkaizo" ? "?v=pk-pumpkin2" : "";
+  const loaded = await checkAndLoadScript(`/data/overrides/${gameName}_customdesc.js${versionQuery}`, {
     onNotFound: (src) => console.log(`Not found: ${src}`),
   });
   if (!loaded || !window.customOverrides) {
@@ -2339,6 +2340,7 @@ async function loadRequestedGameOverrides(gameName) {
   const versionQuery = {
     badem: "?v=1.0.8.3-full",
     frd: "?v=20261106",
+    platinumkaizo: "?v=pk-pumpkin2",
     wishywashywhite2redux: "?v=20261114",
   }[sourceGameName] || "";
   clearRomCache();

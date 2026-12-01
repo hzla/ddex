@@ -6073,6 +6073,16 @@ function deriveTrainerSetGenderCode({ speciesGenderRatio, trainerGenderCode }) {
   return "M";
 }
 
+export function getLheaOldTrainerTraits({ pid, speciesGenderRatio, firstAbility, secondAbility }) {
+  // The patch writes the species or gender selector into the PID, not just the
+  // ability bit. Later slots can inherit that value even with no override.
+  const ratio = speciesGenderRatio;
+  return {
+    gender: ratio === 255 ? undefined : ratio === 254 || (pid & 0xFF) < ratio ? "F" : "M",
+    ability: (pid & 1) && secondAbility ? secondAbility : firstAbility,
+  };
+}
+
 function sanitizeFormattedSetTitleText(value) {
   return String(value || "")
     .replace(/\[PK\]\[MN\]/g, "Pkmn")
@@ -7674,18 +7684,23 @@ async function collectDspreData(editor, { log }) {
         difficulty: mon.difficulty,
         pidMod,
       });
-      const setGender = deriveTrainerSetGenderCode({
-        speciesGenderRatio: baseGenderRatio,
-        trainerGenderCode,
-      });
       const nature = mon.natureId != null
         ? (NATURES[mon.natureId] || NATURES[0])
         : (NATURES[dvNatureFromPid(pid)] || NATURES[0]);
       const firstAbility = personalEntries[mon.pokeId]?.firstAbility ?? 0;
       const secondAbility = personalEntries[mon.pokeId]?.secondAbility ?? firstAbility;
+      const lheaTraits = trainerPidMode === "LHEA_OLD" ? getLheaOldTrainerTraits({
+        pid, speciesGenderRatio: baseGenderRatio, firstAbility, secondAbility,
+      }) : null;
+      const setGender = lheaTraits ? lheaTraits.gender : deriveTrainerSetGenderCode({
+        speciesGenderRatio: baseGenderRatio,
+        trainerGenderCode,
+      });
       let abilityIndex = firstAbility;
       if (mon.customAbility != null && mon.customAbility !== 0) {
         abilityIndex = mon.customAbility;
+      } else if (lheaTraits) {
+        abilityIndex = lheaTraits.ability;
       } else if (abilityOverride === 2) {
         abilityIndex = secondAbility;
       }

@@ -111,7 +111,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Synthesis",
                     "Seed Bomb",
@@ -120,7 +120,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Synthesis",
                         "Seed Bomb",
@@ -266,7 +266,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Synthesis",
                     "Seed Bomb",
@@ -275,7 +275,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Synthesis",
                         "Seed Bomb",
@@ -436,7 +436,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Outrage",
                     "Synthesis",
@@ -446,7 +446,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Outrage",
                         "Synthesis",
@@ -529,6 +529,7 @@ var overrides = {
                 "tms": [
                     "Focus Punch",
                     "Dragon Claw",
+                    "Roar",
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
@@ -550,6 +551,7 @@ var overrides = {
                     "Overheat",
                     "Fling",
                     "Endure",
+                    "Dragon Pulse",
                     "Will-O-Wisp",
                     "Shadow Claw",
                     "Swords Dance",
@@ -565,7 +567,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Fire Punch",
                     "Tickle",
@@ -575,7 +577,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Fire Punch",
                         "Tickle",
@@ -672,6 +674,7 @@ var overrides = {
                 "tms": [
                     "Focus Punch",
                     "Dragon Claw",
+                    "Roar",
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
@@ -708,7 +711,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Fire Punch",
                     "Tickle",
@@ -718,7 +721,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Fire Punch",
                         "Tickle",
@@ -892,7 +895,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Fire Punch",
                     "Ominous Wind",
@@ -906,7 +909,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Fire Punch",
                         "Ominous Wind",
@@ -1887,6 +1890,7 @@ var overrides = {
                     ]
                 ],
                 "tms": [
+                    "Roar",
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
@@ -1905,6 +1909,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Thief",
+                    "Drill Run",
                     "Roost",
                     "False Swipe",
                     "Endure",
@@ -1925,7 +1930,7 @@ var overrides = {
                     "Rock Smash"
                 ],
                 "tutors": [
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Ominous Wind",
                     "Tickle",
                     "Sky Attack",
@@ -1935,7 +1940,7 @@ var overrides = {
                 ],
                 "tutorsBySource": {
                     "ShardTutor": [
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Ominous Wind",
                         "Tickle",
                         "Sky Attack",
@@ -2182,6 +2187,7 @@ var overrides = {
                     ]
                 ],
                 "tms": [
+                    "Roar",
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
@@ -2788,6 +2794,7 @@ var overrides = {
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
+                    "Faint Attack",
                     "Tackle",
                     "Rain Dance",
                     "Frustration",
@@ -3483,10 +3490,6 @@ var overrides = {
                 "learnset": [
                     [
                         1,
-                        "Surf"
-                    ],
-                    [
-                        1,
                         "Quick Attack"
                     ],
                     [
@@ -3541,6 +3544,7 @@ var overrides = {
                     "Grass Knot",
                     "Swagger",
                     "Substitute",
+                    "Surf",
                     "Strength",
                     "Rock Smash"
                 ],
@@ -3673,6 +3677,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Thief",
+                    "Drill Run",
                     "Fling",
                     "Endure",
                     "Shadow Claw",
@@ -3694,7 +3699,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Accelerock",
                     "Tickle",
                     "Earth Power",
@@ -3704,7 +3709,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Accelerock",
                         "Tickle",
                         "Earth Power",
@@ -3852,6 +3857,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Thief",
+                    "Drill Run",
                     "Focus Blast",
                     "Fling",
                     "Endure",
@@ -3876,7 +3882,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Accelerock",
                     "Tickle",
                     "Earth Power",
@@ -3886,7 +3892,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Accelerock",
                         "Tickle",
                         "Earth Power",
@@ -3993,6 +3999,7 @@ var overrides = {
                     "Thunder",
                     "Return",
                     "Dig",
+                    "Shadow Ball",
                     "Double Team",
                     "Shock Wave",
                     "Sludge Bomb",
@@ -4002,6 +4009,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Thief",
+                    "Drill Run",
                     "Endure",
                     "Shadow Claw",
                     "Captivate",
@@ -4144,6 +4152,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Thief",
+                    "Drill Run",
                     "Endure",
                     "Shadow Claw",
                     "Captivate",
@@ -4285,6 +4294,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Thief",
+                    "Drill Run",
                     "Focus Blast",
                     "Fling",
                     "Endure",
@@ -4309,7 +4319,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "ThunderPunch",
                     "Fire Punch",
@@ -4325,7 +4335,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "ThunderPunch",
                         "Fire Punch",
@@ -4446,6 +4456,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Thief",
+                    "Drill Run",
                     "Endure",
                     "Shadow Claw",
                     "Captivate",
@@ -4589,6 +4600,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Thief",
+                    "Drill Run",
                     "Endure",
                     "Shadow Claw",
                     "Captivate",
@@ -4727,6 +4739,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Thief",
+                    "Drill Run",
                     "Focus Blast",
                     "Fling",
                     "Endure",
@@ -4751,7 +4764,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "ThunderPunch",
                     "Fire Punch",
@@ -4768,7 +4781,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "ThunderPunch",
                         "Fire Punch",
@@ -4871,12 +4884,12 @@ var overrides = {
                         "Shadow Ball"
                     ],
                     [
-                        43,
-                        "Gravity"
-                    ],
-                    [
                         46,
                         "Double-Edge"
+                    ],
+                    [
+                        66,
+                        "Gravity"
                     ]
                 ],
                 "tms": [
@@ -5239,6 +5252,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Overheat",
+                    "Energy Ball",
                     "Endure",
                     "Will-O-Wisp",
                     "Payback",
@@ -5520,10 +5534,12 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Drill Run",
+                    "Focus Blast",
                     "Fling",
                     "Charge Beam",
                     "Endure",
                     "Drain Punch",
+                    "Explosion",
                     "Recycle",
                     "Flash",
                     "Thunder Wave",
@@ -5671,6 +5687,7 @@ var overrides = {
                     "Charge Beam",
                     "Endure",
                     "Drain Punch",
+                    "Explosion",
                     "Recycle",
                     "Giga Impact",
                     "Flash",
@@ -5827,6 +5844,7 @@ var overrides = {
                     "Captivate",
                     "Sleep Talk",
                     "Natural Gift",
+                    "Poison Jab",
                     "Swagger",
                     "Pluck",
                     "U-turn",
@@ -6522,7 +6540,7 @@ var overrides = {
                     "Rock Smash"
                 ],
                 "tutors": [
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Synthesis",
                     "Seed Bomb",
@@ -6530,7 +6548,7 @@ var overrides = {
                 ],
                 "tutorsBySource": {
                     "ShardTutor": [
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Synthesis",
                         "Seed Bomb",
@@ -6674,7 +6692,7 @@ var overrides = {
                     "Rock Smash"
                 ],
                 "tutors": [
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Synthesis",
                     "Seed Bomb",
@@ -6682,7 +6700,7 @@ var overrides = {
                 ],
                 "tutorsBySource": {
                     "ShardTutor": [
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Synthesis",
                         "Seed Bomb",
@@ -7070,6 +7088,7 @@ var overrides = {
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
+                    "Faint Attack",
                     "Tackle",
                     "Frustration",
                     "Earthquake",
@@ -7087,6 +7106,7 @@ var overrides = {
                     "Thief",
                     "Endure",
                     "Shadow Claw",
+                    "Stone Edge",
                     "Stealth Rock",
                     "Captivate",
                     "Rock Slide",
@@ -7325,8 +7345,12 @@ var overrides = {
                         "Metal Claw"
                     ],
                     [
-                        17,
+                        16,
                         "Faint Attack"
+                    ],
+                    [
+                        17,
+                        "Hypnosis"
                     ],
                     [
                         20,
@@ -7679,8 +7703,16 @@ var overrides = {
                         "Water Pulse"
                     ],
                     [
-                        17,
+                        16,
                         "Disable"
+                    ],
+                    [
+                        17,
+                        "Hypnosis"
+                    ],
+                    [
+                        20,
+                        "Aurora Beam"
                     ],
                     [
                         22,
@@ -7860,6 +7892,10 @@ var overrides = {
                         "Ice Punch"
                     ],
                     [
+                        31,
+                        "Shadow Claw"
+                    ],
+                    [
                         33,
                         "Dive"
                     ],
@@ -7926,7 +7962,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Ice Punch",
                     "Aqua Tail",
@@ -7939,7 +7975,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Ice Punch",
                         "Aqua Tail",
@@ -10139,6 +10175,7 @@ var overrides = {
                     "Captivate",
                     "Sleep Talk",
                     "Natural Gift",
+                    "Poison Jab",
                     "Grass Knot",
                     "Swagger",
                     "Substitute",
@@ -11046,7 +11083,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Accelerock",
                     "ThunderPunch",
                     "Fire Punch",
@@ -11060,7 +11097,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Accelerock",
                         "ThunderPunch",
                         "Fire Punch",
@@ -11167,6 +11204,7 @@ var overrides = {
                     "Secret Power",
                     "Rest",
                     "Attract",
+                    "Drill Run",
                     "Overheat",
                     "Endure",
                     "Will-O-Wisp",
@@ -11318,6 +11356,7 @@ var overrides = {
                     "Secret Power",
                     "Rest",
                     "Attract",
+                    "Drill Run",
                     "Overheat",
                     "Endure",
                     "Will-O-Wisp",
@@ -11423,10 +11462,6 @@ var overrides = {
                     [
                         53,
                         "Hydro Pump"
-                    ],
-                    [
-                        57,
-                        "Slack Off"
                     ],
                     [
                         60,
@@ -11610,10 +11645,6 @@ var overrides = {
                     [
                         61,
                         "Hydro Pump"
-                    ],
-                    [
-                        97,
-                        "Slack Off"
                     ]
                 ],
                 "tms": [
@@ -11670,7 +11701,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Ice Punch",
                     "Aqua Tail",
@@ -11683,7 +11714,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Ice Punch",
                         "Aqua Tail",
@@ -12038,10 +12069,6 @@ var overrides = {
                 "learnset": [
                     [
                         1,
-                        "Night Slash"
-                    ],
-                    [
-                        1,
                         "Peck"
                     ],
                     [
@@ -12089,6 +12116,10 @@ var overrides = {
                         "Yawn"
                     ],
                     [
+                        34,
+                        "Knock Off"
+                    ],
+                    [
                         37,
                         "Brave Bird"
                     ],
@@ -12099,6 +12130,14 @@ var overrides = {
                     [
                         45,
                         "False Swipe"
+                    ],
+                    [
+                        65,
+                        "Close Combat"
+                    ],
+                    [
+                        70,
+                        "Slam"
                     ]
                 ],
                 "tms": [
@@ -12109,6 +12148,7 @@ var overrides = {
                     "Frustration",
                     "Iron Tail",
                     "Return",
+                    "Brick Break",
                     "Double Team",
                     "Aerial Ace",
                     "Facade",
@@ -12136,7 +12176,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Ominous Wind",
                     "Tickle",
                     "Sky Attack",
@@ -12150,7 +12190,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Ominous Wind",
                         "Tickle",
                         "Sky Attack",
@@ -12245,6 +12285,7 @@ var overrides = {
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
+                    "Faint Attack",
                     "Tackle",
                     "Frustration",
                     "Return",
@@ -12415,6 +12456,7 @@ var overrides = {
                     "Attract",
                     "Thief",
                     "Steel Wing",
+                    "Drill Run",
                     "Roost",
                     "Endure",
                     "Payback",
@@ -12503,6 +12545,10 @@ var overrides = {
                         "Take Down"
                     ],
                     [
+                        20,
+                        "Lick"
+                    ],
+                    [
                         21,
                         "Aurora Beam"
                     ],
@@ -12511,12 +12557,16 @@ var overrides = {
                         "Water Pulse"
                     ],
                     [
+                        25,
+                        "Drill Run"
+                    ],
+                    [
                         27,
                         "Body Slam"
                     ],
                     [
-                        31,
-                        "Drill Run"
+                        28,
+                        "Mimic"
                     ],
                     [
                         37,
@@ -12561,6 +12611,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Thief",
+                    "Drill Run",
                     "Brine",
                     "Fling",
                     "Endure",
@@ -12692,7 +12743,7 @@ var overrides = {
                     ],
                     [
                         48,
-                        "Roar"
+                        "Fling"
                     ],
                     [
                         53,
@@ -12713,6 +12764,7 @@ var overrides = {
                 ],
                 "tms": [
                     "Water Pulse",
+                    "Roar",
                     "Toxic",
                     "Aurora Beam",
                     "Hidden Power",
@@ -12730,6 +12782,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Thief",
+                    "Drill Run",
                     "Brine",
                     "Fling",
                     "Endure",
@@ -12869,6 +12922,7 @@ var overrides = {
                     "Return",
                     "Dig",
                     "Shadow Ball",
+                    "Brick Break",
                     "Double Team",
                     "Shock Wave",
                     "Flamethrower",
@@ -13419,12 +13473,12 @@ var overrides = {
                         "Poison Gas"
                     ],
                     [
-                        53,
-                        "Teleport"
-                    ],
-                    [
                         56,
                         "Sludge Bomb"
+                    ],
+                    [
+                        57,
+                        "Teleport"
                     ],
                     [
                         60,
@@ -13573,12 +13627,12 @@ var overrides = {
                         "Shadow Punch"
                     ],
                     [
-                        43,
-                        "Teleport"
+                        44,
+                        "Poison Jab"
                     ],
                     [
                         44,
-                        "Poison Jab"
+                        "Teleport"
                     ],
                     [
                         45,
@@ -13593,12 +13647,12 @@ var overrides = {
                         "Toxic"
                     ],
                     [
-                        53,
-                        "Teleport"
+                        54,
+                        "Sludge Bomb"
                     ],
                     [
                         54,
-                        "Sludge Bomb"
+                        "Teleport"
                     ],
                     [
                         60,
@@ -14111,12 +14165,12 @@ var overrides = {
                         "Flatter"
                     ],
                     [
-                        54,
-                        "Teleport"
-                    ],
-                    [
                         59,
                         "Submission"
+                    ],
+                    [
+                        61,
+                        "Teleport"
                     ],
                     [
                         63,
@@ -14456,7 +14510,7 @@ var overrides = {
                         "X-Scissor"
                     ],
                     [
-                        45,
+                        90,
                         "Crabhammer"
                     ]
                 ],
@@ -14500,7 +14554,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Superpower",
                     "Tickle",
@@ -14512,7 +14566,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Superpower",
                         "Tickle",
@@ -14527,7 +14581,7 @@ var overrides = {
                 "Hyper Cutter",
                 "-"
             ],
-            "catchRate": 255,
+            "catchRate": 50,
             "evos": [
                 "KINGLER"
             ],
@@ -14617,14 +14671,6 @@ var overrides = {
                     [
                         51,
                         "Superpower"
-                    ],
-                    [
-                        56,
-                        "Crush Claw"
-                    ],
-                    [
-                        63,
-                        "Crabhammer"
                     ]
                 ],
                 "tms": [
@@ -14669,7 +14715,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Superpower",
                     "Tickle",
@@ -14681,7 +14727,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Superpower",
                         "Tickle",
@@ -14696,7 +14742,7 @@ var overrides = {
                 "Hyper Cutter",
                 "-"
             ],
-            "catchRate": 78,
+            "catchRate": 15,
             "evoType": "level",
             "evoLevel": 28
         },
@@ -14805,7 +14851,8 @@ var overrides = {
                     "Sleep Talk",
                     "Natural Gift",
                     "Swagger",
-                    "Substitute"
+                    "Substitute",
+                    "Flash Cannon"
                 ],
                 "tutors": [
                     "Accelerock",
@@ -14964,7 +15011,8 @@ var overrides = {
                     "Sleep Talk",
                     "Natural Gift",
                     "Swagger",
-                    "Substitute"
+                    "Substitute",
+                    "Flash Cannon"
                 ],
                 "tutors": [
                     "Accelerock",
@@ -15379,6 +15427,7 @@ var overrides = {
                     "False Swipe",
                     "Fling",
                     "Endure",
+                    "Stone Edge",
                     "Swords Dance",
                     "Stealth Rock",
                     "Captivate",
@@ -15393,7 +15442,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "ThunderPunch",
                     "Fire Punch",
@@ -15407,7 +15456,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "ThunderPunch",
                         "Fire Punch",
@@ -15575,7 +15624,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "ThunderPunch",
                     "Fire Punch",
@@ -15590,7 +15639,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "ThunderPunch",
                         "Fire Punch",
@@ -16483,6 +16532,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Thief",
+                    "Drill Run",
                     "Endure",
                     "Dragon Pulse",
                     "Payback",
@@ -16662,6 +16712,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Thief",
+                    "Drill Run",
                     "Focus Blast",
                     "Fling",
                     "Endure",
@@ -16689,7 +16740,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Accelerock",
                     "ThunderPunch",
@@ -16708,7 +16759,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Accelerock",
                         "ThunderPunch",
@@ -17023,6 +17074,7 @@ var overrides = {
                     ]
                 ],
                 "tms": [
+                    "Roar",
                     "Toxic",
                     "Bullet Seed",
                     "Hidden Power",
@@ -17227,7 +17279,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "ThunderPunch",
                     "Fire Punch",
@@ -17244,7 +17296,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "ThunderPunch",
                         "Fire Punch",
@@ -17666,7 +17718,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Aqua Tail",
                     "Tickle",
@@ -17678,7 +17730,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Aqua Tail",
                         "Tickle",
@@ -17802,6 +17854,7 @@ var overrides = {
                     "Frustration",
                     "Return",
                     "Double Team",
+                    "Aerial Ace",
                     "Facade",
                     "Secret Power",
                     "Rest",
@@ -17820,7 +17873,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Aqua Tail",
                     "Tickle",
@@ -17832,7 +17885,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Aqua Tail",
                         "Tickle",
@@ -18210,12 +18263,12 @@ var overrides = {
                         "Safeguard"
                     ],
                     [
-                        39,
-                        "Teleport"
-                    ],
-                    [
                         43,
                         "Role Play"
+                    ],
+                    [
+                        44,
+                        "Teleport"
                     ],
                     [
                         46,
@@ -18446,7 +18499,7 @@ var overrides = {
                     "Rock Smash"
                 ],
                 "tutors": [
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Ominous Wind",
                     "Tickle",
                     "Knock Off",
@@ -18454,7 +18507,7 @@ var overrides = {
                 ],
                 "tutorsBySource": {
                     "ShardTutor": [
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Ominous Wind",
                         "Tickle",
                         "Knock Off",
@@ -19086,7 +19139,7 @@ var overrides = {
                     "Rock Climb"
                 ],
                 "tutors": [
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Superpower",
                     "Tickle",
                     "Iron Defense",
@@ -19094,7 +19147,7 @@ var overrides = {
                 ],
                 "tutorsBySource": {
                     "ShardTutor": [
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Superpower",
                         "Tickle",
                         "Iron Defense",
@@ -19185,6 +19238,7 @@ var overrides = {
                 ],
                 "tms": [
                     "Water Pulse",
+                    "Roar",
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
@@ -19420,6 +19474,7 @@ var overrides = {
                     "Flamethrower",
                     "Sandstorm",
                     "Fire Blast",
+                    "Aerial Ace",
                     "Torment",
                     "Facade",
                     "Secret Power",
@@ -19595,6 +19650,7 @@ var overrides = {
                     "Secret Power",
                     "Rest",
                     "Attract",
+                    "Drill Run",
                     "Brine",
                     "Endure",
                     "Dragon Pulse",
@@ -19664,7 +19720,43 @@ var overrides = {
                 "learnset": [
                     [
                         1,
-                        "Transform"
+                        "Magnet Rise"
+                    ],
+                    [
+                        1,
+                        "Rock Smash"
+                    ],
+                    [
+                        1,
+                        "Cut"
+                    ],
+                    [
+                        1,
+                        "Surf"
+                    ],
+                    [
+                        1,
+                        "Waterfall"
+                    ],
+                    [
+                        1,
+                        "Strength"
+                    ],
+                    [
+                        1,
+                        "Accelerock"
+                    ],
+                    [
+                        1,
+                        "Bounce"
+                    ],
+                    [
+                        1,
+                        "Camouflage"
+                    ],
+                    [
+                        1,
+                        "Dive"
                     ]
                 ],
                 "tms": [],
@@ -19873,8 +19965,16 @@ var overrides = {
                         "Water Pulse"
                     ],
                     [
+                        25,
+                        "Haze"
+                    ],
+                    [
                         29,
                         "Bite"
+                    ],
+                    [
+                        30,
+                        "Camouflage"
                     ],
                     [
                         36,
@@ -19885,16 +19985,20 @@ var overrides = {
                         "Ice Fang"
                     ],
                     [
+                        46,
+                        "Whirlpool"
+                    ],
+                    [
+                        50,
+                        "Charm"
+                    ],
+                    [
                         50,
                         "Aqua Tail"
                     ],
                     [
                         57,
                         "Roar"
-                    ],
-                    [
-                        64,
-                        "Camouflage"
                     ],
                     [
                         71,
@@ -20032,8 +20136,16 @@ var overrides = {
                         "Swift"
                     ],
                     [
+                        47,
+                        "Shadow Ball"
+                    ],
+                    [
                         50,
                         "Wild Charge"
+                    ],
+                    [
+                        54,
+                        "Hyper Voice"
                     ],
                     [
                         57,
@@ -20048,7 +20160,7 @@ var overrides = {
                         "Thunder Wave"
                     ],
                     [
-                        95,
+                        74,
                         "Discharge"
                     ]
                 ],
@@ -20144,7 +20256,7 @@ var overrides = {
                     ],
                     [
                         1,
-                        "Quick Attack"
+                        "Copycat"
                     ],
                     [
                         1,
@@ -20175,12 +20287,20 @@ var overrides = {
                         "Iron Tail"
                     ],
                     [
+                        45,
+                        "Will-O-Wisp"
+                    ],
+                    [
                         50,
                         "Last Resort"
                     ],
                     [
                         57,
                         "Flare Blitz"
+                    ],
+                    [
+                        60,
+                        "Scary Face"
                     ],
                     [
                         64,
@@ -20800,6 +20920,7 @@ var overrides = {
                     "Double Team",
                     "Sandstorm",
                     "Rock Tomb",
+                    "Aerial Ace",
                     "Facade",
                     "Secret Power",
                     "Rest",
@@ -20808,9 +20929,11 @@ var overrides = {
                     "Brine",
                     "Endure",
                     "Rock Polish",
+                    "Stone Edge",
                     "Stealth Rock",
                     "Captivate",
                     "Rock Slide",
+                    "X-Scissor",
                     "Sleep Talk",
                     "Natural Gift",
                     "Swagger",
@@ -20996,7 +21119,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Accelerock",
                     "Superpower",
@@ -21009,7 +21132,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Accelerock",
                         "Superpower",
@@ -21193,7 +21316,7 @@ var overrides = {
                 "Rock Head",
                 "-"
             ],
-            "catchRate": 20
+            "catchRate": 22
         },
         "SNORLAX": {
             "name": "SNORLAX",
@@ -22270,7 +22393,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "ThunderPunch",
                     "Fire Punch",
@@ -22290,7 +22413,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "ThunderPunch",
                         "Fire Punch",
@@ -22694,7 +22817,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Accelerock",
                     "ThunderPunch",
@@ -22735,7 +22858,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Accelerock",
                         "ThunderPunch",
@@ -22892,7 +23015,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "AncientPower",
                     "Synthesis",
@@ -22901,7 +23024,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "AncientPower",
                         "Synthesis",
@@ -23045,7 +23168,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "AncientPower",
                     "Synthesis",
@@ -23054,7 +23177,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "AncientPower",
                         "Synthesis",
@@ -23216,7 +23339,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Outrage",
                     "AncientPower",
@@ -23226,7 +23349,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Outrage",
                         "AncientPower",
@@ -23319,6 +23442,7 @@ var overrides = {
                     ]
                 ],
                 "tms": [
+                    "Roar",
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
@@ -23491,7 +23615,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Accelerock",
                     "Tickle",
                     "Heat Wave",
@@ -23500,7 +23624,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Accelerock",
                         "Tickle",
                         "Heat Wave",
@@ -23643,6 +23767,7 @@ var overrides = {
                     "Fling",
                     "Endure",
                     "Will-O-Wisp",
+                    "Explosion",
                     "Shadow Claw",
                     "Giga Impact",
                     "Gyro Ball",
@@ -23659,7 +23784,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Accelerock",
                     "ThunderPunch",
                     "Fire Punch",
@@ -23670,7 +23795,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Accelerock",
                         "ThunderPunch",
                         "Fire Punch",
@@ -23981,7 +24106,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Superpower",
                     "Ice Punch",
@@ -23994,7 +24119,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Superpower",
                         "Ice Punch",
@@ -24169,7 +24294,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Superpower",
                     "Ice Punch",
@@ -24183,7 +24308,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Superpower",
                         "Ice Punch",
@@ -24324,7 +24449,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Accelerock",
                     "ThunderPunch",
                     "Fire Punch",
@@ -24341,7 +24466,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Accelerock",
                         "ThunderPunch",
                         "Fire Punch",
@@ -24510,7 +24635,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Accelerock",
                     "ThunderPunch",
                     "Fire Punch",
@@ -24527,7 +24652,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Accelerock",
                         "ThunderPunch",
                         "Fire Punch",
@@ -25092,6 +25217,10 @@ var overrides = {
                         "Safeguard"
                     ],
                     [
+                        28,
+                        "Dizzy Punch"
+                    ],
+                    [
                         29,
                         "Silver Wind"
                     ],
@@ -25110,6 +25239,10 @@ var overrides = {
                     [
                         53,
                         "Bug Buzz"
+                    ],
+                    [
+                        55,
+                        "Baton Pass"
                     ]
                 ],
                 "tms": [
@@ -25287,6 +25420,7 @@ var overrides = {
                     "Endure",
                     "Flash",
                     "Captivate",
+                    "X-Scissor",
                     "Sleep Talk",
                     "Natural Gift",
                     "Poison Jab",
@@ -25439,6 +25573,7 @@ var overrides = {
                     "Giga Impact",
                     "Flash",
                     "Captivate",
+                    "X-Scissor",
                     "Sleep Talk",
                     "Natural Gift",
                     "Poison Jab",
@@ -25590,6 +25725,7 @@ var overrides = {
                     "X-Scissor",
                     "Sleep Talk",
                     "Natural Gift",
+                    "Poison Jab",
                     "Swagger",
                     "Pluck",
                     "U-turn",
@@ -25974,10 +26110,6 @@ var overrides = {
                         "Thunder Wave"
                     ],
                     [
-                        55,
-                        "Surf"
-                    ],
-                    [
                         65,
                         "Volt Tackle"
                     ],
@@ -26013,7 +26145,8 @@ var overrides = {
                     "Natural Gift",
                     "Grass Knot",
                     "Swagger",
-                    "Substitute"
+                    "Substitute",
+                    "Surf"
                 ],
                 "tutors": [
                     "Earthquake",
@@ -26377,12 +26510,12 @@ var overrides = {
                         "Shadow Ball"
                     ],
                     [
-                        37,
-                        "Teleport"
-                    ],
-                    [
                         42,
                         "AncientPower"
+                    ],
+                    [
+                        44,
+                        "Teleport"
                     ],
                     [
                         46,
@@ -26537,12 +26670,12 @@ var overrides = {
                         "Shadow Ball"
                     ],
                     [
-                        24,
-                        "Teleport"
-                    ],
-                    [
                         28,
                         "Seismic Toss"
+                    ],
+                    [
+                        30,
+                        "Teleport"
                     ],
                     [
                         33,
@@ -27382,6 +27515,7 @@ var overrides = {
                     "Fling",
                     "Charge Beam",
                     "Endure",
+                    "Dragon Pulse",
                     "Giga Impact",
                     "Flash",
                     "Thunder Wave",
@@ -27470,8 +27604,16 @@ var overrides = {
                         "Magical Leaf"
                     ],
                     [
+                        47,
+                        "Triple Axel"
+                    ],
+                    [
                         53,
                         "Petal Dance"
+                    ],
+                    [
+                        70,
+                        "Morning Sun"
                     ]
                 ],
                 "tms": [
@@ -28163,10 +28305,6 @@ var overrides = {
                         "Whirlwind"
                     ],
                     [
-                        18,
-                        "PoisonPowder"
-                    ],
-                    [
                         22,
                         "Bullet Seed"
                     ],
@@ -28175,12 +28313,20 @@ var overrides = {
                         "Aerial Ace"
                     ],
                     [
+                        26,
+                        "Toxic"
+                    ],
+                    [
                         28,
                         "Secret Power"
                     ],
                     [
                         31,
                         "Seed Bomb"
+                    ],
+                    [
+                        33,
+                        "Nature Power"
                     ],
                     [
                         34,
@@ -28292,7 +28438,7 @@ var overrides = {
                     ],
                     [
                         1,
-                        "Pay Day"
+                        "Nature Power"
                     ],
                     [
                         1,
@@ -28323,28 +28469,28 @@ var overrides = {
                         "Confusion"
                     ],
                     [
-                        16,
-                        "PoisonPowder"
-                    ],
-                    [
-                        20,
-                        "Take Down"
-                    ],
-                    [
                         24,
                         "Whirlwind"
+                    ],
+                    [
+                        27,
+                        "Stun Spore"
                     ],
                     [
                         28,
                         "Seed Bomb"
                     ],
                     [
+                        30,
+                        "Giga Drain"
+                    ],
+                    [
                         32,
                         "Aerial Ace"
                     ],
                     [
-                        36,
-                        "Stun Spore"
+                        34,
+                        "Toxic"
                     ],
                     [
                         40,
@@ -28357,6 +28503,10 @@ var overrides = {
                     [
                         48,
                         "Bounce"
+                    ],
+                    [
+                        52,
+                        "Nature Power"
                     ],
                     [
                         64,
@@ -28454,6 +28604,10 @@ var overrides = {
                 "learnset": [
                     [
                         1,
+                        "Nature Power"
+                    ],
+                    [
+                        1,
                         "Helping Hand"
                     ],
                     [
@@ -28463,10 +28617,6 @@ var overrides = {
                     [
                         1,
                         "Confusion"
-                    ],
-                    [
-                        1,
-                        "Pay Day"
                     ],
                     [
                         4,
@@ -28493,14 +28643,6 @@ var overrides = {
                         "Headbutt"
                     ],
                     [
-                        20,
-                        "PoisonPowder"
-                    ],
-                    [
-                        24,
-                        "Silver Wind"
-                    ],
-                    [
                         28,
                         "Seed Bomb"
                     ],
@@ -28513,8 +28655,16 @@ var overrides = {
                         "Stun Spore"
                     ],
                     [
+                        45,
+                        "Silver Wind"
+                    ],
+                    [
                         48,
                         "Memento"
+                    ],
+                    [
+                        50,
+                        "Toxic"
                     ],
                     [
                         54,
@@ -28714,7 +28864,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Fire Punch",
                     "Ice Punch",
@@ -28731,7 +28881,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Fire Punch",
                         "Ice Punch",
@@ -29291,6 +29441,7 @@ var overrides = {
                     "Endure",
                     "Flash",
                     "Captivate",
+                    "Rock Slide",
                     "Sleep Talk",
                     "Natural Gift",
                     "Swagger",
@@ -29402,6 +29553,10 @@ var overrides = {
                         "Muddy Water"
                     ],
                     [
+                        32,
+                        "Toxic"
+                    ],
+                    [
                         40,
                         "Poison Jab"
                     ],
@@ -29414,8 +29569,16 @@ var overrides = {
                         "Earthquake"
                     ],
                     [
+                        57,
+                        "Swallow"
+                    ],
+                    [
                         60,
                         "Aqua Tail"
+                    ],
+                    [
+                        65,
+                        "Mist"
                     ],
                     [
                         69,
@@ -29457,6 +29620,7 @@ var overrides = {
                     "Rock Slide",
                     "Sleep Talk",
                     "Natural Gift",
+                    "Poison Jab",
                     "Swagger",
                     "Substitute",
                     "Surf",
@@ -29552,10 +29716,6 @@ var overrides = {
                         "Psybeam"
                     ],
                     [
-                        43,
-                        "Future Sight"
-                    ],
-                    [
                         50,
                         "Signal Beam"
                     ],
@@ -29564,8 +29724,12 @@ var overrides = {
                         "Teleport"
                     ],
                     [
-                        64,
+                        67,
                         "Psychic"
+                    ],
+                    [
+                        69,
+                        "Future Sight"
                     ],
                     [
                         71,
@@ -29963,10 +30127,6 @@ var overrides = {
                 "learnset": [
                     [
                         1,
-                        "Trump Card"
-                    ],
-                    [
-                        1,
                         "Psych Up"
                     ],
                     [
@@ -30024,10 +30184,6 @@ var overrides = {
                     [
                         53,
                         "Hydro Pump"
-                    ],
-                    [
-                        57,
-                        "Slack Off"
                     ]
                 ],
                 "tms": [
@@ -30085,7 +30241,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Ice Punch",
                     "Aqua Tail",
@@ -30100,7 +30256,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Ice Punch",
                         "Aqua Tail",
@@ -30620,6 +30776,7 @@ var overrides = {
                     "Secret Power",
                     "Rest",
                     "Attract",
+                    "Drill Run",
                     "Endure",
                     "Explosion",
                     "Payback",
@@ -30763,10 +30920,6 @@ var overrides = {
                     [
                         62,
                         "Gyro Ball"
-                    ],
-                    [
-                        97,
-                        "Spikes"
                     ]
                 ],
                 "tms": [
@@ -30790,6 +30943,7 @@ var overrides = {
                     "Secret Power",
                     "Rest",
                     "Attract",
+                    "Drill Run",
                     "Endure",
                     "Explosion",
                     "Payback",
@@ -30940,6 +31094,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Thief",
+                    "Drill Run",
                     "Roost",
                     "Charge Beam",
                     "Endure",
@@ -31114,7 +31269,7 @@ var overrides = {
                     "Rock Smash"
                 ],
                 "tutors": [
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Aqua Tail",
                     "Tickle",
                     "Earth Power",
@@ -31123,7 +31278,7 @@ var overrides = {
                 ],
                 "tutorsBySource": {
                     "ShardTutor": [
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Aqua Tail",
                         "Tickle",
                         "Earth Power",
@@ -31956,7 +32111,7 @@ var overrides = {
                     "Rock Smash"
                 ],
                 "tutors": [
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Superpower",
                     "Iron Head",
                     "Ominous Wind",
@@ -31967,7 +32122,7 @@ var overrides = {
                 ],
                 "tutorsBySource": {
                     "ShardTutor": [
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Superpower",
                         "Iron Head",
                         "Ominous Wind",
@@ -32221,6 +32376,7 @@ var overrides = {
                     "Swords Dance",
                     "Captivate",
                     "Rock Slide",
+                    "X-Scissor",
                     "Sleep Talk",
                     "Natural Gift",
                     "Swagger",
@@ -32230,7 +32386,7 @@ var overrides = {
                     "Rock Smash"
                 ],
                 "tutors": [
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Helping Hand",
                     "Vacuum Wave",
@@ -32239,7 +32395,7 @@ var overrides = {
                 ],
                 "tutorsBySource": {
                     "ShardTutor": [
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Helping Hand",
                         "Vacuum Wave",
@@ -32381,7 +32537,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Ice Punch",
                     "Tickle",
@@ -32392,7 +32548,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Ice Punch",
                         "Tickle",
@@ -32540,7 +32696,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Accelerock",
                     "ThunderPunch",
                     "Fire Punch",
@@ -32555,7 +32711,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Accelerock",
                         "ThunderPunch",
                         "Fire Punch",
@@ -32662,12 +32818,12 @@ var overrides = {
                         "Earthquake"
                     ],
                     [
-                        67,
-                        "Roar"
-                    ],
-                    [
                         80,
                         "Shadow Claw"
+                    ],
+                    [
+                        90,
+                        "Roar"
                     ],
                     [
                         100,
@@ -32721,7 +32877,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Accelerock",
                     "ThunderPunch",
                     "Fire Punch",
@@ -32737,7 +32893,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Accelerock",
                         "ThunderPunch",
                         "Fire Punch",
@@ -32853,6 +33009,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Overheat",
+                    "Energy Ball",
                     "Endure",
                     "Will-O-Wisp",
                     "Captivate",
@@ -33008,6 +33165,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Overheat",
+                    "Energy Ball",
                     "Endure",
                     "Will-O-Wisp",
                     "Explosion",
@@ -33094,6 +33252,10 @@ var overrides = {
                         "Headbutt"
                     ],
                     [
+                        11,
+                        "Dig"
+                    ],
+                    [
                         13,
                         "Rock Throw"
                     ],
@@ -33102,8 +33264,8 @@ var overrides = {
                         "Aurora Beam"
                     ],
                     [
-                        20,
-                        "Dig"
+                        22,
+                        "Sand Tomb"
                     ],
                     [
                         25,
@@ -33157,6 +33319,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Endure",
+                    "Stone Edge",
                     "Stealth Rock",
                     "Captivate",
                     "Rock Slide",
@@ -33408,10 +33571,6 @@ var overrides = {
                         "Accelerock"
                     ],
                     [
-                        4,
-                        "AncientPower"
-                    ],
-                    [
                         8,
                         "BubbleBeam"
                     ],
@@ -33440,6 +33599,10 @@ var overrides = {
                         "Ice Beam"
                     ],
                     [
+                        35,
+                        "AncientPower"
+                    ],
+                    [
                         37,
                         "Rock Blast"
                     ],
@@ -33454,6 +33617,10 @@ var overrides = {
                     [
                         48,
                         "Icicle Spear"
+                    ],
+                    [
+                        50,
+                        "Ingrain"
                     ],
                     [
                         53,
@@ -33610,6 +33777,7 @@ var overrides = {
                 "tms": [
                     "Water Pulse",
                     "Toxic",
+                    "Aurora Beam",
                     "Bullet Seed",
                     "Hidden Power",
                     "Sunny Day",
@@ -33778,6 +33946,7 @@ var overrides = {
                 "tms": [
                     "Water Pulse",
                     "Toxic",
+                    "Aurora Beam",
                     "Bullet Seed",
                     "Hidden Power",
                     "Sunny Day",
@@ -33935,6 +34104,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Thief",
+                    "Drill Run",
                     "Fling",
                     "Endure",
                     "Recycle",
@@ -34268,7 +34438,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Ominous Wind",
                     "Tickle",
@@ -34280,7 +34450,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Ominous Wind",
                         "Tickle",
@@ -34858,6 +35028,7 @@ var overrides = {
                     "Iron Tail",
                     "Earthquake",
                     "Return",
+                    "Dig",
                     "Double Team",
                     "Sandstorm",
                     "Rock Tomb",
@@ -35428,43 +35599,7 @@ var overrides = {
             "learnset_info": {
                 "learnset": [
                     [
-                        1,
-                        "Sketch"
-                    ],
-                    [
-                        11,
-                        "Sketch"
-                    ],
-                    [
-                        21,
-                        "Sketch"
-                    ],
-                    [
-                        31,
-                        "Sketch"
-                    ],
-                    [
-                        41,
-                        "Sketch"
-                    ],
-                    [
-                        51,
-                        "Sketch"
-                    ],
-                    [
-                        61,
-                        "Sketch"
-                    ],
-                    [
-                        71,
-                        "Sketch"
-                    ],
-                    [
-                        81,
-                        "Sketch"
-                    ],
-                    [
-                        91,
+                        70,
                         "Sketch"
                     ]
                 ],
@@ -35687,6 +35822,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Thief",
+                    "Drill Run",
                     "Endure",
                     "Stone Edge",
                     "Gyro Ball",
@@ -35835,6 +35971,7 @@ var overrides = {
                     "Attract",
                     "Thief",
                     "Skill Swap",
+                    "Focus Blast",
                     "Fling",
                     "Endure",
                     "Payback",
@@ -36118,6 +36255,7 @@ var overrides = {
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
+                    "Faint Attack",
                     "Tackle",
                     "Frustration",
                     "Iron Tail",
@@ -36206,7 +36344,7 @@ var overrides = {
                 "learnset": [
                     [
                         1,
-                        "Stomp"
+                        "Accelerock"
                     ],
                     [
                         3,
@@ -36239,6 +36377,10 @@ var overrides = {
                     [
                         29,
                         "Zen Headbutt"
+                    ],
+                    [
+                        32,
+                        "Helping Hand"
                     ],
                     [
                         35,
@@ -37020,6 +37162,7 @@ var overrides = {
                     ]
                 ],
                 "tms": [
+                    "Roar",
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
@@ -37090,7 +37233,7 @@ var overrides = {
                 "level"
             ],
             "evoParams": [
-                64
+                74
             ],
             "evoMethodIds": [
                 4
@@ -37180,6 +37323,7 @@ var overrides = {
                     ]
                 ],
                 "tms": [
+                    "Roar",
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
@@ -37258,7 +37402,7 @@ var overrides = {
                 24
             ],
             "evoType": "level",
-            "evoLevel": 64
+            "evoLevel": 74
         },
         "TYRANITAR": {
             "name": "TYRANITAR",
@@ -37416,7 +37560,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Fire Punch",
                     "Superpower",
@@ -37433,7 +37577,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Fire Punch",
                         "Superpower",
@@ -38093,7 +38237,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Tickle",
                     "Endeavor",
@@ -38104,7 +38248,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Tickle",
                         "Endeavor",
@@ -38258,7 +38402,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Tickle",
                     "Endeavor",
@@ -38269,7 +38413,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Tickle",
                         "Endeavor",
@@ -38437,7 +38581,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Tickle",
                     "Endeavor",
@@ -38449,7 +38593,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Tickle",
                         "Endeavor",
@@ -38734,7 +38878,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Fire Punch",
                     "Tickle",
@@ -38748,7 +38892,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Fire Punch",
                         "Tickle",
@@ -38920,7 +39064,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Fire Punch",
                     "Superpower",
@@ -38936,7 +39080,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Fire Punch",
                         "Superpower",
@@ -39043,6 +39187,7 @@ var overrides = {
                     "Iron Tail",
                     "Return",
                     "Dig",
+                    "Brick Break",
                     "Double Team",
                     "Rock Tomb",
                     "Facade",
@@ -39868,7 +40013,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Accelerock",
                     "Tickle",
@@ -39882,7 +40027,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Accelerock",
                         "Tickle",
@@ -40045,7 +40190,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Accelerock",
                     "Tickle",
@@ -40059,7 +40204,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Accelerock",
                         "Tickle",
@@ -40119,7 +40264,9 @@ var overrides = {
                         "Tackle"
                     ]
                 ],
-                "tms": [],
+                "tms": [
+                    "Tackle"
+                ],
                 "tutors": [
                     "Tickle"
                 ],
@@ -40272,12 +40419,28 @@ var overrides = {
                         "Giga Drain"
                     ],
                     [
+                        25,
+                        "Natural Gift"
+                    ],
+                    [
+                        27,
+                        "Rage"
+                    ],
+                    [
                         28,
                         "Bug Buzz"
                     ],
                     [
                         29,
                         "Air Slash"
+                    ],
+                    [
+                        35,
+                        "Twister"
+                    ],
+                    [
+                        47,
+                        "U-turn"
                     ]
                 ],
                 "tms": [
@@ -41146,6 +41309,7 @@ var overrides = {
                     "Bullet Seed",
                     "Hidden Power",
                     "Sunny Day",
+                    "Faint Attack",
                     "Snore",
                     "Tackle",
                     "Giga Drain",
@@ -41166,6 +41330,7 @@ var overrides = {
                     "Energy Ball",
                     "Fling",
                     "Endure",
+                    "Silver Wind",
                     "Embargo",
                     "Explosion",
                     "Payback",
@@ -41186,7 +41351,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Accelerock",
                     "Tickle",
                     "Spite",
@@ -41197,7 +41362,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Accelerock",
                         "Tickle",
                         "Spite",
@@ -41320,7 +41485,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Accelerock",
                     "Ominous Wind",
@@ -41338,7 +41503,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Accelerock",
                         "Ominous Wind",
@@ -41428,6 +41593,7 @@ var overrides = {
                     ]
                 ],
                 "tms": [
+                    "Roar",
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
@@ -41572,6 +41738,7 @@ var overrides = {
                     ]
                 ],
                 "tms": [
+                    "Roar",
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
@@ -42610,7 +42777,7 @@ var overrides = {
                     ],
                     [
                         1,
-                        "Quick Attack"
+                        "Aqua Jet"
                     ],
                     [
                         1,
@@ -42659,6 +42826,10 @@ var overrides = {
                     [
                         61,
                         "Hydro Pump"
+                    ],
+                    [
+                        64,
+                        "Twister"
                     ]
                 ],
                 "tms": [
@@ -42913,10 +43084,6 @@ var overrides = {
                         "Mega Drain"
                     ],
                     [
-                        17,
-                        "Take Down"
-                    ],
-                    [
                         21,
                         "Sludge Bomb"
                     ],
@@ -42925,12 +43092,12 @@ var overrides = {
                         "Force Palm"
                     ],
                     [
-                        29,
-                        "Take Down"
-                    ],
-                    [
                         30,
                         "Giga Drain"
+                    ],
+                    [
+                        32,
+                        "Take Down"
                     ],
                     [
                         60,
@@ -42995,7 +43162,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Superpower",
                     "Tickle",
@@ -43007,7 +43174,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Superpower",
                         "Tickle",
@@ -43092,6 +43259,7 @@ var overrides = {
                     "Vital Throw",
                     "Hidden Power",
                     "Sunny Day",
+                    "Faint Attack",
                     "Ice Beam",
                     "Blizzard",
                     "Tackle",
@@ -43128,7 +43296,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "ThunderPunch",
                     "Fire Punch",
@@ -43140,7 +43308,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "ThunderPunch",
                         "Fire Punch",
@@ -43288,7 +43456,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "ThunderPunch",
                     "Fire Punch",
@@ -43300,7 +43468,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "ThunderPunch",
                         "Fire Punch",
@@ -43464,7 +43632,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "ThunderPunch",
                     "Fire Punch",
@@ -43476,7 +43644,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "ThunderPunch",
                         "Fire Punch",
@@ -43588,14 +43756,14 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Spite"
                 ],
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Spite"
                     ]
@@ -43753,7 +43921,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Ominous Wind",
                     "Tickle",
                     "Spite",
@@ -43764,7 +43932,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Ominous Wind",
                         "Tickle",
                         "Spite",
@@ -43889,7 +44057,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Spite",
                     "Role Play",
@@ -43898,7 +44066,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Spite",
                         "Role Play",
@@ -45451,7 +45619,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "ThunderPunch",
                     "Fire Punch",
@@ -45468,7 +45636,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "ThunderPunch",
                         "Fire Punch",
@@ -45525,6 +45693,10 @@ var overrides = {
                         "Metal Claw"
                     ],
                     [
+                        12,
+                        "Sweet Kiss"
+                    ],
+                    [
                         16,
                         "Sweet Scent"
                     ],
@@ -45537,6 +45709,10 @@ var overrides = {
                         "Poison Fang"
                     ],
                     [
+                        28,
+                        "Rock Slide"
+                    ],
+                    [
                         31,
                         "Iron Head"
                     ],
@@ -45545,8 +45721,12 @@ var overrides = {
                         "Super Fang"
                     ],
                     [
-                        41,
+                        37,
                         "Crunch"
+                    ],
+                    [
+                        43,
+                        "Payback"
                     ],
                     [
                         46,
@@ -45567,6 +45747,10 @@ var overrides = {
                     [
                         56,
                         "ViceGrip"
+                    ],
+                    [
+                        70,
+                        "DynamicPunch"
                     ]
                 ],
                 "tms": [
@@ -45596,6 +45780,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Focus Blast",
+                    "False Swipe",
                     "Fling",
                     "Charge Beam",
                     "Endure",
@@ -45762,13 +45947,14 @@ var overrides = {
                     "Natural Gift",
                     "Swagger",
                     "Substitute",
+                    "Flash Cannon",
                     "Cut",
                     "Strength",
                     "Rock Smash"
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Accelerock",
                     "Superpower",
                     "Iron Head",
@@ -45784,7 +45970,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Accelerock",
                         "Superpower",
                         "Iron Head",
@@ -45942,13 +46128,14 @@ var overrides = {
                     "Natural Gift",
                     "Swagger",
                     "Substitute",
+                    "Flash Cannon",
                     "Cut",
                     "Strength",
                     "Rock Smash"
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Accelerock",
                     "Superpower",
                     "Iron Head",
@@ -45964,7 +46151,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Accelerock",
                         "Superpower",
                         "Iron Head",
@@ -46153,7 +46340,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Accelerock",
                     "ThunderPunch",
@@ -46175,7 +46362,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Accelerock",
                         "ThunderPunch",
@@ -46583,10 +46770,6 @@ var overrides = {
                         "ThunderShock"
                     ],
                     [
-                        9,
-                        "Roar"
-                    ],
-                    [
                         12,
                         "Thunder Wave"
                     ],
@@ -46725,10 +46908,6 @@ var overrides = {
                     ],
                     [
                         1,
-                        "Roar"
-                    ],
-                    [
-                        1,
                         "Signal Beam"
                     ],
                     [
@@ -46745,7 +46924,7 @@ var overrides = {
                     ],
                     [
                         17,
-                        "Teleport"
+                        "Light Screen"
                     ],
                     [
                         20,
@@ -46762,10 +46941,6 @@ var overrides = {
                     [
                         37,
                         "Thunder Fang"
-                    ],
-                    [
-                        42,
-                        "Roar"
                     ],
                     [
                         49,
@@ -46796,6 +46971,7 @@ var overrides = {
                     "Double Team",
                     "Shock Wave",
                     "Flamethrower",
+                    "Fire Blast",
                     "Facade",
                     "Secret Power",
                     "Rest",
@@ -46874,10 +47050,6 @@ var overrides = {
                         "Quick Attack"
                     ],
                     [
-                        10,
-                        "Helping Hand"
-                    ],
-                    [
                         15,
                         "ThunderPunch"
                     ],
@@ -46892,6 +47064,10 @@ var overrides = {
                     [
                         24,
                         "Copycat"
+                    ],
+                    [
+                        27,
+                        "Helping Hand"
                     ],
                     [
                         29,
@@ -46924,6 +47100,10 @@ var overrides = {
                     [
                         51,
                         "Fake Tears"
+                    ],
+                    [
+                        66,
+                        "Thunder"
                     ]
                 ],
                 "tms": [
@@ -47024,10 +47204,6 @@ var overrides = {
                         "Quick Attack"
                     ],
                     [
-                        10,
-                        "Helping Hand"
-                    ],
-                    [
                         15,
                         "ThunderPunch"
                     ],
@@ -47042,6 +47218,10 @@ var overrides = {
                     [
                         24,
                         "Copycat"
+                    ],
+                    [
+                        27,
+                        "Helping Hand"
                     ],
                     [
                         29,
@@ -47074,6 +47254,10 @@ var overrides = {
                     [
                         51,
                         "Charm"
+                    ],
+                    [
+                        66,
+                        "Thunder"
                     ]
                 ],
                 "tms": [
@@ -47212,6 +47396,14 @@ var overrides = {
                     [
                         45,
                         "U-turn"
+                    ],
+                    [
+                        47,
+                        "Natural Gift"
+                    ],
+                    [
+                        72,
+                        "Thunderbolt"
                     ]
                 ],
                 "tms": [
@@ -47319,10 +47511,6 @@ var overrides = {
                         "Sweet Scent"
                     ],
                     [
-                        9,
-                        "Flatter"
-                    ],
-                    [
                         13,
                         "Moonlight"
                     ],
@@ -47357,6 +47545,10 @@ var overrides = {
                     [
                         45,
                         "Charm"
+                    ],
+                    [
+                        54,
+                        "Flatter"
                     ]
                 ],
                 "tms": [
@@ -47553,7 +47745,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Synthesis",
                     "Seed Bomb",
@@ -47562,7 +47754,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Synthesis",
                         "Seed Bomb",
@@ -47653,6 +47845,10 @@ var overrides = {
                         "Sludge Bomb"
                     ],
                     [
+                        38,
+                        "Accelerock"
+                    ],
+                    [
                         39,
                         "Explosion"
                     ],
@@ -47693,6 +47889,8 @@ var overrides = {
                     "Drill Run",
                     "Endure",
                     "Explosion",
+                    "Shadow Claw",
+                    "Payback",
                     "Captivate",
                     "Sleep Talk",
                     "Natural Gift",
@@ -47836,7 +48034,7 @@ var overrides = {
                         "Earthquake"
                     ],
                     [
-                        66,
+                        64,
                         "Swallow"
                     ]
                 ],
@@ -47870,6 +48068,7 @@ var overrides = {
                     "Captivate",
                     "Sleep Talk",
                     "Natural Gift",
+                    "Poison Jab",
                     "Dream Eater",
                     "Swagger",
                     "Substitute",
@@ -48031,7 +48230,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Tickle",
                     "Spite",
@@ -48045,7 +48244,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Tickle",
                         "Spite",
@@ -48192,6 +48391,7 @@ var overrides = {
                     "Return",
                     "Double Team",
                     "Rock Tomb",
+                    "Aerial Ace",
                     "Torment",
                     "Facade",
                     "Secret Power",
@@ -48218,7 +48418,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Tickle",
                     "Spite",
@@ -48232,7 +48432,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Tickle",
                         "Spite",
@@ -48651,6 +48851,8 @@ var overrides = {
                     "Overheat",
                     "Endure",
                     "Will-O-Wisp",
+                    "Explosion",
+                    "Stone Edge",
                     "Stealth Rock",
                     "Captivate",
                     "Rock Slide",
@@ -48940,6 +49142,7 @@ var overrides = {
                     "Iron Tail",
                     "Earthquake",
                     "Return",
+                    "Dig",
                     "Double Team",
                     "Flamethrower",
                     "Sludge Bomb",
@@ -49074,6 +49277,7 @@ var overrides = {
                     "Hidden Power",
                     "Sunny Day",
                     "Faint Attack",
+                    "Snore",
                     "Light Screen",
                     "Tackle",
                     "Rain Dance",
@@ -49407,6 +49611,7 @@ var overrides = {
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
+                    "Faint Attack",
                     "Tackle",
                     "Rain Dance",
                     "Safeguard",
@@ -49580,14 +49785,14 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Earth Power"
                 ],
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Earth Power"
                     ]
@@ -49720,7 +49925,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Ominous Wind",
                     "Tickle",
                     "Sky Attack",
@@ -49733,7 +49938,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Ominous Wind",
                         "Tickle",
                         "Sky Attack",
@@ -49846,6 +50051,7 @@ var overrides = {
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
+                    "Faint Attack",
                     "Snore",
                     "Tackle",
                     "Giga Drain",
@@ -49885,7 +50091,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Fire Punch",
                     "Ominous Wind",
@@ -49900,7 +50106,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Fire Punch",
                         "Ominous Wind",
@@ -50024,6 +50230,7 @@ var overrides = {
                     "Frustration",
                     "SolarBeam",
                     "Return",
+                    "Dig",
                     "Brick Break",
                     "Double Team",
                     "Sandstorm",
@@ -50050,7 +50257,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Tickle",
                     "Spite",
@@ -50061,7 +50268,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Tickle",
                         "Spite",
@@ -50195,6 +50402,7 @@ var overrides = {
                     "Bullet Seed",
                     "Hidden Power",
                     "Sunny Day",
+                    "Faint Attack",
                     "Snore",
                     "Tackle",
                     "Giga Drain",
@@ -50231,7 +50439,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Superpower",
                     "Tickle",
@@ -50243,7 +50451,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Superpower",
                         "Tickle",
@@ -50717,7 +50925,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Accelerock",
                     "ThunderPunch",
@@ -50732,7 +50940,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Accelerock",
                         "ThunderPunch",
@@ -50868,7 +51076,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Aqua Tail",
                     "Tickle",
                     "Knock Off",
@@ -50878,7 +51086,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Aqua Tail",
                         "Tickle",
                         "Knock Off",
@@ -51303,6 +51511,7 @@ var overrides = {
                     "Attract",
                     "Endure",
                     "Captivate",
+                    "Rock Slide",
                     "Sleep Talk",
                     "Natural Gift",
                     "Swagger",
@@ -51462,6 +51671,7 @@ var overrides = {
                     "Frustration",
                     "Earthquake",
                     "Return",
+                    "Dig",
                     "Double Team",
                     "Sandstorm",
                     "Rock Tomb",
@@ -51635,7 +51845,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Superpower",
                     "Tickle",
@@ -51648,7 +51858,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Superpower",
                         "Tickle",
@@ -51821,7 +52031,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Superpower",
                     "Tickle",
@@ -51836,7 +52046,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Superpower",
                         "Tickle",
@@ -52286,6 +52496,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Energy Ball",
+                    "Brine",
                     "Endure",
                     "Rock Polish",
                     "Flash",
@@ -52443,6 +52654,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Energy Ball",
+                    "Brine",
                     "Endure",
                     "Giga Impact",
                     "Rock Polish",
@@ -52595,7 +52807,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "AncientPower",
                     "Earth Power",
@@ -52604,7 +52816,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "AncientPower",
                         "Earth Power",
@@ -52752,7 +52964,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Superpower",
                     "Aqua Tail",
                     "Tickle",
@@ -52763,7 +52975,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Superpower",
                         "Aqua Tail",
                         "Tickle",
@@ -53069,8 +53281,36 @@ var overrides = {
                         "Weather Ball"
                     ],
                     [
+                        45,
+                        "Aurora Beam"
+                    ],
+                    [
+                        45,
+                        "Shock Wave"
+                    ],
+                    [
+                        45,
+                        "Water Pulse"
+                    ],
+                    [
+                        55,
+                        "Future Sight"
+                    ],
+                    [
+                        65,
+                        "Nature Power"
+                    ],
+                    [
                         70,
                         "Hurricane"
+                    ],
+                    [
+                        84,
+                        "Thunderbolt"
+                    ],
+                    [
+                        99,
+                        "Scald"
                     ]
                 ],
                 "tms": [
@@ -53243,6 +53483,7 @@ var overrides = {
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
+                    "Faint Attack",
                     "Ice Beam",
                     "Blizzard",
                     "Tackle",
@@ -53293,7 +53534,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Accelerock",
                     "ThunderPunch",
@@ -53311,7 +53552,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Accelerock",
                         "ThunderPunch",
@@ -54094,6 +54335,7 @@ var overrides = {
                     "Roost",
                     "Energy Ball",
                     "Endure",
+                    "Dragon Pulse",
                     "Silver Wind",
                     "Giga Impact",
                     "Flash",
@@ -54111,7 +54353,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Ominous Wind",
                     "Tickle",
                     "Sky Attack",
@@ -54122,7 +54364,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Ominous Wind",
                         "Tickle",
                         "Sky Attack",
@@ -54259,6 +54501,7 @@ var overrides = {
                     "Grass Knot",
                     "Swagger",
                     "Substitute",
+                    "Flash Cannon",
                     "Miracle Eye"
                 ],
                 "tutors": [
@@ -54459,7 +54702,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Superpower",
                     "Tickle",
@@ -54473,7 +54716,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Superpower",
                         "Tickle",
@@ -54491,7 +54734,7 @@ var overrides = {
                 "Super Luck",
                 "-"
             ],
-            "catchRate": 39
+            "catchRate": 45
         },
         "WYNAUT": {
             "name": "WYNAUT",
@@ -54543,7 +54786,9 @@ var overrides = {
                         "Metal Burst"
                     ]
                 ],
-                "tms": [],
+                "tms": [
+                    "Safeguard"
+                ],
                 "tutors": []
             },
             "abs": [
@@ -54811,10 +55056,12 @@ var overrides = {
                     "Payback",
                     "Giga Impact",
                     "Flash",
+                    "Stone Edge",
                     "Avalanche",
                     "Gyro Ball",
                     "Captivate",
                     "Dark Pulse",
+                    "Rock Slide",
                     "Sleep Talk",
                     "Natural Gift",
                     "Swagger",
@@ -55275,7 +55522,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Accelerock",
                     "Iron Head",
@@ -55287,7 +55534,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Accelerock",
                         "Iron Head",
@@ -55458,8 +55705,20 @@ var overrides = {
                         "ViceGrip"
                     ],
                     [
+                        30,
+                        "Attract"
+                    ],
+                    [
+                        32,
+                        "Bounce"
+                    ],
+                    [
                         33,
                         "Body Slam"
+                    ],
+                    [
+                        35,
+                        "Supersonic"
                     ],
                     [
                         37,
@@ -55620,6 +55879,7 @@ var overrides = {
                     "Snore",
                     "Tackle",
                     "Rain Dance",
+                    "Giga Drain",
                     "Safeguard",
                     "Frustration",
                     "Return",
@@ -55776,6 +56036,7 @@ var overrides = {
                     "Giga Impact",
                     "Rock Polish",
                     "Stone Edge",
+                    "Avalanche",
                     "Stealth Rock",
                     "Psych Up",
                     "Captivate",
@@ -56049,7 +56310,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Outrage",
                     "Zen Headbutt",
@@ -56058,7 +56319,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Outrage",
                         "Zen Headbutt",
@@ -56079,7 +56340,7 @@ var overrides = {
                 "level"
             ],
             "evoParams": [
-                45
+                74
             ],
             "evoMethodIds": [
                 4
@@ -56206,7 +56467,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Accelerock",
                     "Tickle",
                     "Outrage",
@@ -56216,7 +56477,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Accelerock",
                         "Tickle",
                         "Outrage",
@@ -56244,7 +56505,7 @@ var overrides = {
                 4
             ],
             "evoType": "level",
-            "evoLevel": 45
+            "evoLevel": 74
         },
         "SALAMENCE": {
             "name": "SALAMENCE",
@@ -56389,7 +56650,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Accelerock",
                     "Aqua Tail",
                     "Ominous Wind",
@@ -56404,7 +56665,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Accelerock",
                         "Aqua Tail",
                         "Ominous Wind",
@@ -56612,7 +56873,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Accelerock",
                     "ThunderPunch",
@@ -56629,7 +56890,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Accelerock",
                         "ThunderPunch",
@@ -56795,7 +57056,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Accelerock",
                     "ThunderPunch",
@@ -56812,7 +57073,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Accelerock",
                         "ThunderPunch",
@@ -56883,11 +57144,11 @@ var overrides = {
                     ],
                     [
                         41,
-                        "Selfdestruct"
+                        "Drain Punch"
                     ],
                     [
                         49,
-                        "Drain Punch"
+                        "Selfdestruct"
                     ],
                     [
                         57,
@@ -57184,6 +57445,10 @@ var overrides = {
                         "Iron Head"
                     ],
                     [
+                        49,
+                        "Selfdestruct"
+                    ],
+                    [
                         57,
                         "Hammer Arm"
                     ],
@@ -57192,11 +57457,11 @@ var overrides = {
                         "Meteor Mash"
                     ],
                     [
-                        73,
+                        70,
                         "Explosion"
                     ],
                     [
-                        73,
+                        76,
                         "Stone Edge"
                     ],
                     [
@@ -57239,6 +57504,7 @@ var overrides = {
                     "Shadow Claw",
                     "Giga Impact",
                     "Rock Polish",
+                    "Stone Edge",
                     "Thunder Wave",
                     "Stealth Rock",
                     "Psych Up",
@@ -57426,7 +57692,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Tickle",
                     "Helping Hand",
@@ -57442,7 +57708,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Tickle",
                         "Helping Hand",
@@ -57603,7 +57869,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Tickle",
                     "Helping Hand",
@@ -57618,7 +57884,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Tickle",
                         "Helping Hand",
@@ -57907,7 +58173,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Accelerock",
                     "ThunderPunch",
                     "Fire Punch",
@@ -57921,7 +58187,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Accelerock",
                         "ThunderPunch",
                         "Fire Punch",
@@ -58071,7 +58337,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Iron Head",
                     "Aqua Tail",
@@ -58087,7 +58353,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Iron Head",
                         "Aqua Tail",
@@ -58549,6 +58815,7 @@ var overrides = {
                     "SolarBeam",
                     "Iron Tail",
                     "Return",
+                    "Dig",
                     "Double Team",
                     "Reflect",
                     "Facade",
@@ -58558,9 +58825,11 @@ var overrides = {
                     "Energy Ball",
                     "Endure",
                     "Flash",
+                    "Stone Edge",
                     "Swords Dance",
                     "Stealth Rock",
                     "Captivate",
+                    "Rock Slide",
                     "Sleep Talk",
                     "Natural Gift",
                     "Grass Knot",
@@ -58711,9 +58980,11 @@ var overrides = {
                     "Energy Ball",
                     "Endure",
                     "Flash",
+                    "Stone Edge",
                     "Swords Dance",
                     "Stealth Rock",
                     "Captivate",
+                    "Rock Slide",
                     "Sleep Talk",
                     "Natural Gift",
                     "Grass Knot",
@@ -59171,7 +59442,7 @@ var overrides = {
                         "Flare Blitz"
                     ],
                     [
-                        66,
+                        55,
                         "Ice Punch"
                     ],
                     [
@@ -59359,6 +59630,10 @@ var overrides = {
                     [
                         82,
                         "Flare Blitz"
+                    ],
+                    [
+                        99,
+                        "Mach Punch"
                     ]
                 ],
                 "tms": [
@@ -59535,6 +59810,7 @@ var overrides = {
                 ],
                 "tms": [
                     "Water Pulse",
+                    "Roar",
                     "Toxic",
                     "Aurora Beam",
                     "Hidden Power",
@@ -59722,6 +59998,7 @@ var overrides = {
                     "Fling",
                     "Endure",
                     "Shadow Claw",
+                    "Avalanche",
                     "Stealth Rock",
                     "Captivate",
                     "Sleep Talk",
@@ -59911,6 +60188,7 @@ var overrides = {
                     "Stealth Rock",
                     "Captivate",
                     "Rock Slide",
+                    "X-Scissor",
                     "Sleep Talk",
                     "Natural Gift",
                     "Grass Knot",
@@ -59928,7 +60206,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Tickle",
                     "Signal Beam",
@@ -59939,7 +60217,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Tickle",
                         "Signal Beam",
@@ -60315,6 +60593,7 @@ var overrides = {
                     ]
                 ],
                 "tms": [
+                    "Roar",
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
@@ -60484,7 +60763,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Accelerock",
                     "Superpower",
@@ -60496,7 +60775,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Accelerock",
                         "Superpower",
@@ -60654,7 +60933,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Accelerock",
                     "Superpower",
@@ -60667,7 +60946,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Accelerock",
                         "Superpower",
@@ -60864,7 +61143,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Endeavor",
                     "Knock Off",
@@ -60873,7 +61152,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Endeavor",
                         "Knock Off",
@@ -60993,7 +61272,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Signal Beam",
                     "Magnet Rise",
@@ -61002,7 +61281,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Signal Beam",
                         "Magnet Rise",
@@ -61136,7 +61415,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Signal Beam",
                     "Magnet Rise",
@@ -61145,7 +61424,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Signal Beam",
                         "Magnet Rise",
@@ -61265,6 +61544,7 @@ var overrides = {
                     "Toxic",
                     "Aurora Beam",
                     "Hidden Power",
+                    "Faint Attack",
                     "Snore",
                     "Light Screen",
                     "Tackle",
@@ -61295,7 +61575,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Superpower",
                     "Tickle",
                     "Signal Beam",
@@ -61305,7 +61585,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Superpower",
                         "Tickle",
                         "Signal Beam",
@@ -61518,7 +61798,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Synthesis",
                     "Seed Bomb",
@@ -61527,7 +61807,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Synthesis",
                         "Seed Bomb",
@@ -62296,7 +62576,7 @@ var overrides = {
                     ],
                     [
                         26,
-                        "Razor Leaf"
+                        "Petal Dance"
                     ],
                     [
                         28,
@@ -62717,6 +62997,7 @@ var overrides = {
                     ]
                 ],
                 "tms": [
+                    "Roar",
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
@@ -62743,6 +63024,7 @@ var overrides = {
                     "X-Scissor",
                     "Sleep Talk",
                     "Natural Gift",
+                    "Poison Jab",
                     "Swagger",
                     "U-turn",
                     "Substitute",
@@ -62750,7 +63032,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Ominous Wind",
                     "Tickle",
                     "Sky Attack",
@@ -62761,7 +63043,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Ominous Wind",
                         "Tickle",
                         "Sky Attack",
@@ -63435,6 +63717,7 @@ var overrides = {
                     "Flash",
                     "Swords Dance",
                     "Captivate",
+                    "Rock Slide",
                     "Sleep Talk",
                     "Natural Gift",
                     "Grass Knot",
@@ -63867,7 +64150,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Fire Punch",
                     "Ice Punch",
@@ -63884,7 +64167,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Fire Punch",
                         "Ice Punch",
@@ -64005,6 +64288,7 @@ var overrides = {
                     "Attract",
                     "Thief",
                     "Skill Swap",
+                    "Focus Blast",
                     "Charge Beam",
                     "Endure",
                     "Will-O-Wisp",
@@ -64174,6 +64458,7 @@ var overrides = {
                     "Attract",
                     "Thief",
                     "Skill Swap",
+                    "Focus Blast",
                     "Charge Beam",
                     "Endure",
                     "Will-O-Wisp",
@@ -64519,7 +64804,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Fire Punch",
                     "Ice Punch",
@@ -64534,7 +64819,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Fire Punch",
                         "Ice Punch",
@@ -64925,7 +65210,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Last Resort",
                     "Knock Off",
@@ -64935,7 +65220,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Last Resort",
                         "Knock Off",
@@ -65089,7 +65374,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Accelerock",
                     "Tickle",
                     "Last Resort",
@@ -65100,7 +65385,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Accelerock",
                         "Tickle",
                         "Last Resort",
@@ -65362,7 +65647,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Sucker Punch",
                     "Swift"
@@ -65370,7 +65655,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Sucker Punch",
                         "Swift"
@@ -65518,7 +65803,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Sucker Punch",
                     "Swift"
@@ -65526,7 +65811,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Sucker Punch",
                         "Swift"
@@ -65642,6 +65927,7 @@ var overrides = {
                     "Skill Swap",
                     "Charge Beam",
                     "Endure",
+                    "Explosion",
                     "Payback",
                     "Recycle",
                     "Rock Polish",
@@ -65944,6 +66230,7 @@ var overrides = {
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
+                    "Faint Attack",
                     "Tackle",
                     "Frustration",
                     "Return",
@@ -66375,6 +66662,7 @@ var overrides = {
                     ]
                 ],
                 "tms": [
+                    "Roar",
                     "Toxic",
                     "Hidden Power",
                     "Sunny Day",
@@ -66678,7 +66966,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Iron Head",
                     "Tickle",
                     "Outrage",
@@ -66689,7 +66977,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Iron Head",
                         "Tickle",
                         "Outrage",
@@ -66826,7 +67114,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Iron Head",
                     "Tickle",
                     "Outrage",
@@ -66837,7 +67125,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Iron Head",
                         "Tickle",
                         "Outrage",
@@ -67001,7 +67289,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Iron Head",
                     "Aqua Tail",
                     "Tickle",
@@ -67013,7 +67301,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Iron Head",
                         "Aqua Tail",
                         "Tickle",
@@ -67029,7 +67317,7 @@ var overrides = {
                 "Rough Skin",
                 "-"
             ],
-            "catchRate": 5,
+            "catchRate": 8,
             "evoType": "level",
             "evoLevel": 100
         },
@@ -67308,7 +67596,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Ice Punch",
                     "Tickle",
@@ -67322,7 +67610,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Ice Punch",
                         "Tickle",
@@ -67492,7 +67780,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Ice Punch",
                     "Tickle",
@@ -67506,7 +67794,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Ice Punch",
                         "Tickle",
@@ -67907,7 +68195,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Aqua Tail",
                     "Tickle",
                     "Knock Off"
@@ -67915,7 +68203,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Aqua Tail",
                         "Tickle",
                         "Knock Off"
@@ -68077,7 +68365,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Aqua Tail",
                     "Tickle",
                     "Knock Off"
@@ -68085,7 +68373,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Aqua Tail",
                         "Tickle",
                         "Knock Off"
@@ -68225,7 +68513,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "ThunderPunch",
                     "Ice Punch",
@@ -68241,7 +68529,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "ThunderPunch",
                         "Ice Punch",
@@ -68412,7 +68700,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "ThunderPunch",
                     "Ice Punch",
@@ -68428,7 +68716,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "ThunderPunch",
                         "Ice Punch",
@@ -68531,6 +68819,7 @@ var overrides = {
                     "Bullet Seed",
                     "Hidden Power",
                     "Sunny Day",
+                    "Faint Attack",
                     "Snore",
                     "Tackle",
                     "Giga Drain",
@@ -68561,7 +68850,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Gastro Acid",
                     "Tickle",
                     "Synthesis",
@@ -68571,7 +68860,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Gastro Acid",
                         "Tickle",
                         "Synthesis",
@@ -69012,6 +69301,7 @@ var overrides = {
                     "Secret Power",
                     "Rest",
                     "Attract",
+                    "Roost",
                     "Endure",
                     "Captivate",
                     "Sleep Talk",
@@ -69157,9 +69447,11 @@ var overrides = {
                     "Secret Power",
                     "Rest",
                     "Attract",
+                    "Focus Blast",
                     "Energy Ball",
                     "Endure",
                     "Flash",
+                    "Stone Edge",
                     "Avalanche",
                     "Swords Dance",
                     "Captivate",
@@ -69293,6 +69585,7 @@ var overrides = {
                 "tms": [
                     "Focus Punch",
                     "Water Pulse",
+                    "Roar",
                     "Toxic",
                     "Aurora Beam",
                     "Bullet Seed",
@@ -69512,7 +69805,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Ice Punch",
                     "Tickle",
@@ -69523,7 +69816,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Ice Punch",
                         "Tickle",
@@ -69821,6 +70114,7 @@ var overrides = {
                     "Double Team",
                     "Shock Wave",
                     "Flamethrower",
+                    "Sludge Bomb",
                     "Sandstorm",
                     "Fire Blast",
                     "Rock Tomb",
@@ -69999,6 +70293,7 @@ var overrides = {
                     "Rest",
                     "Attract",
                     "Thief",
+                    "Drill Run",
                     "Focus Blast",
                     "Fling",
                     "Endure",
@@ -70027,7 +70322,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Accelerock",
                     "ThunderPunch",
@@ -70047,7 +70342,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Accelerock",
                         "ThunderPunch",
@@ -70178,6 +70473,7 @@ var overrides = {
                     ]
                 ],
                 "tms": [
+                    "Roar",
                     "Toxic",
                     "Bullet Seed",
                     "Hidden Power",
@@ -70990,7 +71286,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Tickle",
                     "Helping Hand",
                     "Synthesis",
@@ -71002,7 +71298,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Tickle",
                         "Helping Hand",
                         "Synthesis",
@@ -71044,7 +71340,7 @@ var overrides = {
                 "learnset": [
                     [
                         1,
-                        "Trump Card"
+                        "Copycat"
                     ],
                     [
                         1,
@@ -71145,6 +71441,7 @@ var overrides = {
                     "Secret Power",
                     "Rest",
                     "Attract",
+                    "Focus Blast",
                     "Endure",
                     "Giga Impact",
                     "Avalanche",
@@ -71338,7 +71635,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Aqua Tail",
                     "Tickle",
                     "Earth Power",
@@ -71348,7 +71645,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Aqua Tail",
                         "Tickle",
                         "Earth Power",
@@ -71500,7 +71797,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Superpower",
                     "Iron Head",
@@ -71513,7 +71810,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Superpower",
                         "Iron Head",
@@ -71530,7 +71827,7 @@ var overrides = {
                 "Thick Fat",
                 "-"
             ],
-            "catchRate": 30,
+            "catchRate": 33,
             "evoType": "levelExtra"
         },
         "PORYGON-Z": {
@@ -71854,7 +72151,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "ThunderPunch",
                     "Fire Punch",
                     "Ice Punch",
@@ -71870,7 +72167,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "ThunderPunch",
                         "Fire Punch",
                         "Ice Punch",
@@ -72207,6 +72504,7 @@ var overrides = {
                     "Payback",
                     "Giga Impact",
                     "Flash",
+                    "Stone Edge",
                     "Captivate",
                     "Dark Pulse",
                     "Rock Slide",
@@ -72344,6 +72642,7 @@ var overrides = {
                 ],
                 "tms": [
                     "Water Pulse",
+                    "Roar",
                     "Toxic",
                     "Aurora Beam",
                     "Hidden Power",
@@ -72809,6 +73108,7 @@ var overrides = {
                     "Secret Power",
                     "Rest",
                     "Skill Swap",
+                    "Focus Blast",
                     "Energy Ball",
                     "Fling",
                     "Charge Beam",
@@ -73144,7 +73444,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Iron Head",
                     "Tickle",
                     "Outrage",
@@ -73158,7 +73458,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Iron Head",
                         "Tickle",
                         "Outrage",
@@ -73302,7 +73602,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Aqua Tail",
                     "Tickle",
                     "Outrage",
@@ -73315,7 +73615,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Aqua Tail",
                         "Tickle",
                         "Outrage",
@@ -73745,7 +74045,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Iron Head",
                     "Aqua Tail",
@@ -73762,7 +74062,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Iron Head",
                         "Aqua Tail",
@@ -73897,7 +74197,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Tickle",
                     "Helping Hand",
@@ -73909,7 +74209,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Tickle",
                         "Helping Hand",
@@ -74009,6 +74309,7 @@ var overrides = {
                     "Facade",
                     "Secret Power",
                     "Rest",
+                    "Energy Ball",
                     "Brine",
                     "Fling",
                     "Endure",
@@ -74673,7 +74974,7 @@ var overrides = {
                 "tutors": [
                     "Aqua Ring",
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Iron Head",
                     "Aqua Tail",
@@ -74695,7 +74996,7 @@ var overrides = {
                     "ShardTutor": [
                         "Aqua Ring",
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Iron Head",
                         "Aqua Tail",
@@ -75386,6 +75687,10 @@ var overrides = {
                     ],
                     [
                         26,
+                        "Earth Power"
+                    ],
+                    [
+                        28,
                         "Rock Blast"
                     ],
                     [
@@ -75457,7 +75762,7 @@ var overrides = {
                 ],
                 "tutors": [
                     "Earthquake",
-                    "Fury Cutter",
+                    "X-Scissor",
                     "Icy Wind",
                     "Iron Head",
                     "Aqua Tail",
@@ -75474,7 +75779,7 @@ var overrides = {
                 "tutorsBySource": {
                     "ShardTutor": [
                         "Earthquake",
-                        "Fury Cutter",
+                        "X-Scissor",
                         "Icy Wind",
                         "Iron Head",
                         "Aqua Tail",
@@ -76386,7 +76691,7 @@ var overrides = {
                     ],
                     [
                         55,
-                        "Hurricane"
+                        "Air Slash"
                     ],
                     [
                         60,
@@ -80173,20 +80478,20 @@ var overrides = {
                         "mn": 30
                     },
                     {
-                        "s": "DRATINI",
-                        "mn": 99
+                        "s": "RELICANTH",
+                        "mn": 30
                     },
                     {
                         "s": "WHISCASH",
-                        "mn": 20
+                        "mn": 30
                     },
                     {
-                        "s": "DRAGONAIR",
-                        "mn": 20
+                        "s": "PHIONE",
+                        "mn": 30
                     },
                     {
-                        "s": "DRAGONAIR",
-                        "mn": 35
+                        "s": "KRABBY",
+                        "mn": 99
                     }
                 ]
             },
@@ -80945,7 +81250,7 @@ var overrides = {
                         "mn": 65
                     },
                     {
-                        "s": "GABITE",
+                        "s": "CLEFFA",
                         "mn": 65
                     },
                     {
@@ -80954,11 +81259,11 @@ var overrides = {
                     },
                     {
                         "s": "SALAMENCE",
-                        "mn": 10
+                        "mn": 100
                     },
                     {
                         "s": "TYRANITAR",
-                        "mn": 10
+                        "mn": 100
                     }
                 ]
             },
@@ -82061,72 +82366,72 @@ var overrides = {
             "surf": {
                 "encs": [
                     {
-                        "s": "WOOPER",
-                        "mn": 20
+                        "s": "MASQUERAIN",
+                        "mn": 30
                     },
                     {
-                        "s": "WOOPER",
-                        "mn": 20
+                        "s": "PORYGON",
+                        "mn": 30
                     },
                     {
-                        "s": "QUAGSIRE",
-                        "mn": 20
+                        "s": "FERALIGATR",
+                        "mn": 32
                     },
                     {
-                        "s": "QUAGSIRE",
-                        "mn": 20
+                        "s": "KOFFING",
+                        "mn": 32
                     },
                     {
-                        "s": "QUAGSIRE",
-                        "mn": 20
+                        "s": "SURSKIT",
+                        "mn": 32
                     }
                 ]
             },
             "old_rod": {
                 "encs": [
                     {
-                        "s": "MAGIKARP",
-                        "mn": 3
+                        "s": "QUAGSIRE",
+                        "mn": 30
                     },
                     {
-                        "s": "MAGIKARP",
-                        "mn": 4
+                        "s": "CROCONAW",
+                        "mn": 30
                     },
                     {
-                        "s": "MAGIKARP",
-                        "mn": 5
+                        "s": "WARTORTLE",
+                        "mn": 30
                     },
                     {
-                        "s": "MAGIKARP",
-                        "mn": 5
+                        "s": "SQUIRTLE",
+                        "mn": 30
                     },
                     {
-                        "s": "MAGIKARP",
-                        "mn": 5
+                        "s": "TOTODILE",
+                        "mn": 30
                     }
                 ]
             },
             "good_rod": {
                 "encs": [
                     {
-                        "s": "MAGIKARP",
-                        "mn": 15
+                        "s": "CRAWDAUNT",
+                        "mn": 40
+                    },
+                    {
+                        "s": "MUK",
+                        "mn": 40
+                    },
+                    {
+                        "s": "BLASTOISE",
+                        "mn": 40
                     },
                     {
                         "s": "BARBOACH",
-                        "mn": 15
+                        "mn": 40
                     },
                     {
-                        "s": "MAGIKARP",
-                        "mn": 10
-                    },
-                    {
-                        "s": "BARBOACH",
-                        "mn": 10
-                    },
-                    {
-                        "s": "BARBOACH",
-                        "mn": 10
+                        "s": "CORPHISH",
+                        "mn": 40
                     }
                 ]
             },
@@ -82137,7 +82442,7 @@ var overrides = {
                         "mn": 30
                     },
                     {
-                        "s": "CARVANHA",
+                        "s": "TOXICROAK",
                         "mn": 30
                     },
                     {
@@ -82145,11 +82450,11 @@ var overrides = {
                         "mn": 20
                     },
                     {
-                        "s": "CARVANHA",
+                        "s": "SWAMPERT",
                         "mn": 40
                     },
                     {
-                        "s": "CARVANHA",
+                        "s": "SWAMPERT",
                         "mn": 40
                     }
                 ]
@@ -82605,11 +82910,11 @@ var overrides = {
                 "encs": [
                     {
                         "s": "MASQUERAIN",
-                        "mn": 32
+                        "mn": 30
                     },
                     {
                         "s": "PORYGON",
-                        "mn": 32
+                        "mn": 30
                     },
                     {
                         "s": "FERALIGATR",
@@ -82876,23 +83181,23 @@ var overrides = {
             "surf": {
                 "encs": [
                     {
-                        "s": "WOOPER",
+                        "s": "LUVDISC",
                         "mn": 20
                     },
                     {
-                        "s": "WOOPER",
+                        "s": "LUVDISC",
                         "mn": 20
                     },
                     {
-                        "s": "QUAGSIRE",
+                        "s": "LUVDISC",
                         "mn": 20
                     },
                     {
-                        "s": "QUAGSIRE",
+                        "s": "LUVDISC",
                         "mn": 20
                     },
                     {
-                        "s": "QUAGSIRE",
+                        "s": "LUVDISC",
                         "mn": 20
                     }
                 ]
@@ -82900,23 +83205,23 @@ var overrides = {
             "old_rod": {
                 "encs": [
                     {
-                        "s": "MAGIKARP",
+                        "s": "LUVDISC",
                         "mn": 3
                     },
                     {
-                        "s": "MAGIKARP",
+                        "s": "LUVDISC",
                         "mn": 4
                     },
                     {
-                        "s": "MAGIKARP",
+                        "s": "LUVDISC",
                         "mn": 5
                     },
                     {
-                        "s": "MAGIKARP",
+                        "s": "LUVDISC",
                         "mn": 5
                     },
                     {
-                        "s": "MAGIKARP",
+                        "s": "LUVDISC",
                         "mn": 5
                     }
                 ]
@@ -82924,23 +83229,23 @@ var overrides = {
             "good_rod": {
                 "encs": [
                     {
-                        "s": "MAGIKARP",
+                        "s": "LUVDISC",
                         "mn": 15
                     },
                     {
-                        "s": "BARBOACH",
+                        "s": "LUVDISC",
                         "mn": 15
                     },
                     {
-                        "s": "MAGIKARP",
+                        "s": "LUVDISC",
                         "mn": 10
                     },
                     {
-                        "s": "BARBOACH",
+                        "s": "LUVDISC",
                         "mn": 10
                     },
                     {
-                        "s": "BARBOACH",
+                        "s": "LUVDISC",
                         "mn": 10
                     }
                 ]
@@ -82948,23 +83253,23 @@ var overrides = {
             "super_rod": {
                 "encs": [
                     {
-                        "s": "GYARADOS",
+                        "s": "LUVDISC",
                         "mn": 30
                     },
                     {
-                        "s": "CARVANHA",
+                        "s": "LUVDISC",
                         "mn": 30
                     },
                     {
-                        "s": "WHISCASH",
+                        "s": "LUVDISC",
                         "mn": 20
                     },
                     {
-                        "s": "CARVANHA",
+                        "s": "LUVDISC",
                         "mn": 40
                     },
                     {
-                        "s": "CARVANHA",
+                        "s": "LUVDISC",
                         "mn": 40
                     }
                 ]
@@ -83148,23 +83453,23 @@ var overrides = {
             "surf": {
                 "encs": [
                     {
-                        "s": "WOOPER",
+                        "s": "LUVDISC",
                         "mn": 20
                     },
                     {
-                        "s": "WOOPER",
+                        "s": "LUVDISC",
                         "mn": 20
                     },
                     {
-                        "s": "QUAGSIRE",
+                        "s": "LUVDISC",
                         "mn": 20
                     },
                     {
-                        "s": "QUAGSIRE",
+                        "s": "LUVDISC",
                         "mn": 20
                     },
                     {
-                        "s": "QUAGSIRE",
+                        "s": "LUVDISC",
                         "mn": 20
                     }
                 ]
@@ -83172,23 +83477,23 @@ var overrides = {
             "old_rod": {
                 "encs": [
                     {
-                        "s": "MAGIKARP",
+                        "s": "LUVDISC",
                         "mn": 3
                     },
                     {
-                        "s": "MAGIKARP",
+                        "s": "LUVDISC",
                         "mn": 4
                     },
                     {
-                        "s": "MAGIKARP",
+                        "s": "LUVDISC",
                         "mn": 5
                     },
                     {
-                        "s": "MAGIKARP",
+                        "s": "LUVDISC",
                         "mn": 5
                     },
                     {
-                        "s": "MAGIKARP",
+                        "s": "LUVDISC",
                         "mn": 5
                     }
                 ]
@@ -83196,23 +83501,23 @@ var overrides = {
             "good_rod": {
                 "encs": [
                     {
-                        "s": "MAGIKARP",
+                        "s": "LUVDISC",
                         "mn": 15
                     },
                     {
-                        "s": "BARBOACH",
+                        "s": "LUVDISC",
                         "mn": 15
                     },
                     {
-                        "s": "MAGIKARP",
+                        "s": "LUVDISC",
                         "mn": 10
                     },
                     {
-                        "s": "BARBOACH",
+                        "s": "LUVDISC",
                         "mn": 10
                     },
                     {
-                        "s": "BARBOACH",
+                        "s": "LUVDISC",
                         "mn": 10
                     }
                 ]
@@ -83220,23 +83525,23 @@ var overrides = {
             "super_rod": {
                 "encs": [
                     {
-                        "s": "GYARADOS",
+                        "s": "LUVDISC",
                         "mn": 30
                     },
                     {
-                        "s": "CARVANHA",
+                        "s": "LUVDISC",
                         "mn": 30
                     },
                     {
-                        "s": "WHISCASH",
+                        "s": "LUVDISC",
                         "mn": 20
                     },
                     {
-                        "s": "CARVANHA",
+                        "s": "LUVDISC",
                         "mn": 40
                     },
                     {
-                        "s": "CARVANHA",
+                        "s": "LUVDISC",
                         "mn": 40
                     }
                 ]
@@ -114410,20 +114715,20 @@ var overrides = {
             "grass": {
                 "encs": [
                     {
-                        "s": "CHATOT",
-                        "mn": 50
+                        "s": "PIDGEOT",
+                        "mn": 70
                     },
                     {
                         "s": "PACHIRISU",
-                        "mn": 50
+                        "mn": 70
                     },
                     {
                         "s": "ELECTABUZZ",
-                        "mn": 50
+                        "mn": 70
                     },
                     {
                         "s": "PIDGEOT",
-                        "mn": 50
+                        "mn": 70
                     },
                     {
                         "s": "PELIPPER",
@@ -114435,11 +114740,11 @@ var overrides = {
                     },
                     {
                         "s": "PIDGEOTTO",
-                        "mn": 60
+                        "mn": 70
                     },
                     {
                         "s": "LUXIO",
-                        "mn": 60
+                        "mn": 70
                     },
                     {
                         "s": "DODUO",
@@ -116570,47 +116875,47 @@ var overrides = {
             "surf": {
                 "encs": [
                     {
-                        "s": "MAGIKARP",
-                        "mn": 99
+                        "s": "MASQUERAIN",
+                        "mn": 75
                     },
                     {
-                        "s": "MAGIKARP",
-                        "mn": 99
+                        "s": "TROPIUS",
+                        "mn": 75
                     },
                     {
-                        "s": "MAGIKARP",
-                        "mn": 100
+                        "s": "SWABLU",
+                        "mn": 75
                     },
                     {
-                        "s": "MAGIKARP",
-                        "mn": 100
+                        "s": "DELIBIRD",
+                        "mn": 75
                     },
                     {
-                        "s": "LAPRAS",
-                        "mn": 25
+                        "s": "DITTO",
+                        "mn": 75
                     }
                 ]
             },
             "old_rod": {
                 "encs": [
                     {
-                        "s": "DITTO",
+                        "s": "MAGIKARP",
                         "mn": 99
                     },
                     {
-                        "s": "DITTO",
+                        "s": "MAGIKARP",
                         "mn": 99
                     },
                     {
-                        "s": "DITTO",
+                        "s": "MAGIKARP",
                         "mn": 99
                     },
                     {
-                        "s": "DITTO",
+                        "s": "MAGIKARP",
                         "mn": 99
                     },
                     {
-                        "s": "DITTO",
+                        "s": "MAGIKARP",
                         "mn": 99
                     }
                 ]
@@ -116618,23 +116923,23 @@ var overrides = {
             "good_rod": {
                 "encs": [
                     {
-                        "s": "DITTO",
+                        "s": "MAGIKARP",
                         "mn": 99
                     },
                     {
-                        "s": "DITTO",
+                        "s": "MAGIKARP",
                         "mn": 99
                     },
                     {
-                        "s": "DITTO",
+                        "s": "MAGIKARP",
                         "mn": 99
                     },
                     {
-                        "s": "DITTO",
+                        "s": "MAGIKARP",
                         "mn": 100
                     },
                     {
-                        "s": "DITTO",
+                        "s": "MAGIKARP",
                         "mn": 100
                     }
                 ]
@@ -116642,23 +116947,23 @@ var overrides = {
             "super_rod": {
                 "encs": [
                     {
-                        "s": "DITTO",
+                        "s": "GYARADOS",
                         "mn": 100
                     },
                     {
-                        "s": "DITTO",
+                        "s": "MAGIKARP",
                         "mn": 100
                     },
                     {
-                        "s": "DITTO",
+                        "s": "MAGIKARP",
                         "mn": 100
                     },
                     {
-                        "s": "DITTO",
+                        "s": "MAGIKARP",
                         "mn": 100
                     },
                     {
-                        "s": "DITTO",
+                        "s": "MAGIKARP",
                         "mn": 100
                     }
                 ]
@@ -117825,15 +118130,15 @@ var overrides = {
                 "encs": [
                     {
                         "s": "SILCOON",
-                        "mn": 15
+                        "mn": 10
                     },
                     {
                         "s": "CASCOON",
-                        "mn": 15
+                        "mn": 10
                     },
                     {
                         "s": "SILCOON",
-                        "mn": 15
+                        "mn": 10
                     },
                     {
                         "s": "BEAUTIFLY",
@@ -117865,11 +118170,11 @@ var overrides = {
                     },
                     {
                         "s": "BELLOSSOM",
-                        "mn": 15
+                        "mn": 17
                     },
                     {
                         "s": "SUNFLORA",
-                        "mn": 15
+                        "mn": 17
                     }
                 ]
             },
@@ -117923,101 +118228,6 @@ var overrides = {
                         "mn": 0
                     }
                 ]
-            },
-            "dual_ruby": {
-                "encs": []
-            },
-            "dual_sapphire": {
-                "encs": []
-            },
-            "dual_emerald": {
-                "encs": []
-            },
-            "dual_fire_red": {
-                "encs": []
-            },
-            "dual_leaf_green": {
-                "encs": []
-            }
-        },
-        "unknown186": {
-            "name": "unknown_186",
-            "locationNameId": null,
-            "grass": {
-                "encs": [
-                    {
-                        "s": "ROSELIA",
-                        "mn": 16
-                    },
-                    {
-                        "s": "CHERUBI",
-                        "mn": 16
-                    },
-                    {
-                        "s": "SKIPLOOM",
-                        "mn": 17
-                    },
-                    {
-                        "s": "BELLSPROUT",
-                        "mn": 15
-                    },
-                    {
-                        "s": "BELLSPROUT",
-                        "mn": 17
-                    },
-                    {
-                        "s": "BELLSPROUT",
-                        "mn": 18
-                    },
-                    {
-                        "s": "WORMADAM",
-                        "mn": 21
-                    },
-                    {
-                        "s": "CACNEA",
-                        "mn": 15
-                    },
-                    {
-                        "s": "IVYSAUR",
-                        "mn": 16
-                    },
-                    {
-                        "s": "BAYLEEF",
-                        "mn": 16
-                    },
-                    {
-                        "s": "SUNFLORA",
-                        "mn": 18
-                    },
-                    {
-                        "s": "GLOOM",
-                        "mn": 16
-                    }
-                ]
-            },
-            "surf": {
-                "encs": []
-            },
-            "old_rod": {
-                "encs": []
-            },
-            "good_rod": {
-                "encs": []
-            },
-            "super_rod": {
-                "encs": []
-            },
-            "radar": {
-                "encs": []
-            },
-            "swarm": {
-                "encs": []
-            },
-            "time_day": {
-                "encs": []
-            },
-            "time_night": {
-                "encs": []
             },
             "dual_ruby": {
                 "encs": []
@@ -120796,6 +121006,122 @@ var overrides = {
                 1,
                 1
             ]
+        },
+        "thepumpkinpatch": {
+            "name": "The Pumpkin Patch",
+            "locationNameId": 126,
+            "grass": {
+                "encs": [
+                    {
+                        "s": "SMEARGLE",
+                        "mn": 14
+                    },
+                    {
+                        "s": "SMEARGLE",
+                        "mn": 10
+                    },
+                    {
+                        "s": "SMEARGLE",
+                        "mn": 11
+                    },
+                    {
+                        "s": "SMEARGLE",
+                        "mn": 9
+                    },
+                    {
+                        "s": "SMEARGLE",
+                        "mn": 12
+                    },
+                    {
+                        "s": "SMEARGLE",
+                        "mn": 14
+                    },
+                    {
+                        "s": "SMEARGLE",
+                        "mn": 16
+                    },
+                    {
+                        "s": "SMEARGLE",
+                        "mn": 5
+                    },
+                    {
+                        "s": "SMEARGLE",
+                        "mn": 15
+                    },
+                    {
+                        "s": "SMEARGLE",
+                        "mn": 15
+                    },
+                    {
+                        "s": "SMEARGLE",
+                        "mn": 30
+                    },
+                    {
+                        "s": "SMEARGLE",
+                        "mn": 70
+                    }
+                ]
+            },
+            "surf": {
+                "encs": []
+            },
+            "old_rod": {
+                "encs": []
+            },
+            "good_rod": {
+                "encs": []
+            },
+            "super_rod": {
+                "encs": []
+            },
+            "radar": {
+                "encs": []
+            },
+            "swarm": {
+                "encs": []
+            },
+            "time_day": {
+                "encs": [
+                    {
+                        "s": "SMEARGLE",
+                        "mn": 0
+                    },
+                    {
+                        "s": "SMEARGLE",
+                        "mn": 0
+                    }
+                ]
+            },
+            "time_night": {
+                "encs": [
+                    {
+                        "s": "SMEARGLE",
+                        "mn": 0
+                    },
+                    {
+                        "s": "SMEARGLE",
+                        "mn": 0
+                    }
+                ]
+            },
+            "dual_ruby": {
+                "encs": []
+            },
+            "dual_sapphire": {
+                "encs": []
+            },
+            "dual_emerald": {
+                "encs": []
+            },
+            "dual_fire_red": {
+                "encs": []
+            },
+            "dual_leaf_green": {
+                "encs": []
+            },
+            "rock_smash": {
+                "encs": []
+            }
         }
     },
     "moves": {
@@ -120867,10 +121193,10 @@ var overrides = {
         },
         "Pay Day": {
             "t": "Normal",
-            "bp": 40,
+            "bp": 70,
             "cat": "Physical",
             "pp": 20,
-            "acc": 100,
+            "acc": 0,
             "prio": 0,
             "name": "Pay Day",
             "num": 5,
@@ -120941,7 +121267,7 @@ var overrides = {
             "num": 10,
             "e_id": 261,
             "e_chance": 0,
-            "desc": "Powerful pincers grip and squeeze sthe foe, trapping them for two to five turns.",
+            "desc": "Powerful pincers grip and squeeze the foe, trapping them for two to five turns.",
             "oldDesc": "Huge, impressive pincers grip and squeeze the foe."
         },
         "Guillotine": {
@@ -122369,7 +122695,7 @@ var overrides = {
             "t": "Normal",
             "bp": 200,
             "cat": "Physical",
-            "pp": 5,
+            "pp": 1,
             "acc": 100,
             "prio": 0,
             "name": "Selfdestruct",
@@ -122803,7 +123129,7 @@ var overrides = {
             "t": "Normal",
             "bp": 250,
             "cat": "Physical",
-            "pp": 5,
+            "pp": 1,
             "acc": 100,
             "prio": 0,
             "name": "Explosion",
@@ -122974,7 +123300,7 @@ var overrides = {
             "cat": "Status",
             "pp": 1,
             "acc": 0,
-            "prio": 0,
+            "prio": -1,
             "name": "Sketch",
             "num": 165,
             "e_id": 95,
@@ -122983,7 +123309,7 @@ var overrides = {
         },
         "Triple Kick": {
             "t": "Fighting",
-            "bp": 30,
+            "bp": 20,
             "cat": "Physical",
             "pp": 10,
             "acc": 95,
@@ -124232,7 +124558,7 @@ var overrides = {
             "t": "Dark",
             "bp": 255,
             "cat": "Special",
-            "pp": 10,
+            "pp": 1,
             "acc": 100,
             "prio": 0,
             "name": "Memento",
@@ -126564,7 +126890,7 @@ var overrides = {
         },
         "Rock Wrecker": {
             "t": "Rock",
-            "bp": 30,
+            "bp": 20,
             "cat": "Physical",
             "pp": 8,
             "acc": 90,
@@ -127123,7 +127449,6 @@ var overrides = {
             "name": "Repeat Ball",
             "desc": "A somewhat different Poké Ball that works especially well on Pokémon species that were previously caught.",
             "ground_locations": [
-                "route224",
                 "greatmarsh"
             ]
         },
@@ -127474,6 +127799,7 @@ var overrides = {
             "desc": "It restores the PP of a Pokémon’s selected move by a maximum of 10 points.",
             "ground_locations": [
                 "eternaforest",
+                "mtcoronet",
                 "route206",
                 "route209"
             ],
@@ -127648,6 +127974,11 @@ var overrides = {
                     "spriteID": null,
                     "location": "twinleaftown",
                     "orientation": 0
+                },
+                {
+                    "spriteID": 153,
+                    "location": "floaromatown",
+                    "orientation": 1
                 }
             ]
         },
@@ -127781,10 +128112,18 @@ var overrides = {
             "desc": "A famous candy in Mahogany Town. Heals 100 HP in a pinch.",
             "npcs": [
                 {
+                    "spriteID": 147,
+                    "location": "jubilifetv",
+                    "orientation": 0
+                },
+                {
                     "spriteID": null,
                     "location": "jubilifecity",
                     "orientation": 0
                 }
+            ],
+            "ground_locations": [
+                "canalavecity"
             ]
         },
         "redshard": {
@@ -129867,11 +130206,7 @@ var overrides = {
             "name": "Muscle Band",
             "desc": "An item to be held by a Pokémon. It is a headband that slightly boosts the power of physical moves.",
             "ground_locations": [
-                "veilstonecity",
-                "route217"
-            ],
-            "hidden_ground_locations": [
-                "route217"
+                "veilstonecity"
             ]
         },
         "wiseglasses": {
@@ -130064,10 +130399,7 @@ var overrides = {
         },
         "poweranklet": {
             "name": "Power Anklet",
-            "desc": "A Pokémon hold item that promotes Speed gain on leveling, but reduces the Speed stat.",
-            "ground_locations": [
-                "galactichq"
-            ]
+            "desc": "A Pokémon hold item that promotes Speed gain on leveling, but reduces the Speed stat."
         },
         "powerweight": {
             "name": "Power Weight",
@@ -130290,16 +130622,14 @@ var overrides = {
         },
         "dubiousdisc": {
             "name": "Dubious Disc",
-            "desc": "A transparent device overflowing with dubious data. Its producer is unknown.",
-            "ground_locations": [
-                "galactichq"
-            ]
+            "desc": "A transparent device overflowing with dubious data. Its producer is unknown."
         },
         "reapercloth": {
             "name": "Reaper Cloth",
             "desc": "A cloth imbued with horrifyingly strong spiritual energy. It is loved by a certain Pokémon.",
             "ground_locations": [
-                "acuitylakefront"
+                "acuitylakefront",
+                "turnbackcave"
             ]
         },
         "razorclaw": {
@@ -130319,11 +130649,7 @@ var overrides = {
             "desc": "An item to be held by a Pokémon. It may cause the foe to flinch when the holder inflicts damage.",
             "ground_locations": [
                 "battlepark",
-                "route214",
                 "route225"
-            ],
-            "hidden_ground_locations": [
-                "route214"
             ]
         },
         "tm01": {
@@ -130760,10 +131086,7 @@ var overrides = {
         },
         "tm58": {
             "name": "TM58",
-            "desc": "The user endures any attack, leaving 1 HP. Its chance of failing rises if it is used in succession.",
-            "ground_locations": [
-                "route221"
-            ]
+            "desc": "The user endures any attack, leaving 1 HP. Its chance of failing rises if it is used in succession."
         },
         "tm59": {
             "name": "TM59",
@@ -130849,10 +131172,7 @@ var overrides = {
         },
         "tm69": {
             "name": "TM69",
-            "desc": "The user polishes its body to reduce drag. It sharply raises the Speed stat.",
-            "ground_locations": [
-                "mtcoronet"
-            ]
+            "desc": "The user polishes its body to reduce drag. It sharply raises the Speed stat."
         },
         "tm70": {
             "name": "TM70",
@@ -132006,12 +132326,12 @@ var overrides = {
                 },
                 {
                     "index": 3,
-                    "moveId": 210,
-                    "moveName": "Fury Cutter",
+                    "moveId": 404,
+                    "moveName": "X-Scissor",
                     "shards": {
                         "red": 0,
                         "blue": 0,
-                        "green": 8,
+                        "green": 3,
                         "yellow": 0
                     },
                     "tutorId": 0,
@@ -132847,141 +133167,6 @@ var overrides = {
             "ROTOM - Heat",
             "ROTOM - Wash",
             "ROTOM - Frost"
-        ],
-        "Fury Cutter": [
-            "BULBASAUR",
-            "IVYSAUR",
-            "VENUSAUR",
-            "CHARMANDER",
-            "CHARMELEON",
-            "CHARIZARD",
-            "BEEDRILL",
-            "SANDSHREW",
-            "SANDSLASH",
-            "NIDOQUEEN",
-            "NIDOKING",
-            "PARAS",
-            "PARASECT",
-            "GOLDUCK",
-            "GOLEM",
-            "SLOWBRO",
-            "FARFETCH’D",
-            "KRABBY",
-            "KINGLER",
-            "CUBONE",
-            "MAROWAK",
-            "RHYDON",
-            "KANGASKHAN",
-            "GOLDEEN",
-            "SEAKING",
-            "SCYTHER",
-            "PINSIR",
-            "KABUTOPS",
-            "DRAGONITE",
-            "MEW",
-            "CHIKORITA",
-            "BAYLEEF",
-            "MEGANIUM",
-            "QUILAVA",
-            "TYPHLOSION",
-            "CROCONAW",
-            "FERALIGATR",
-            "SENTRET",
-            "FURRET",
-            "AIPOM",
-            "SLOWKING",
-            "GLIGAR",
-            "SCIZOR",
-            "HERACROSS",
-            "SNEASEL",
-            "TEDDIURSA",
-            "URSARING",
-            "SKARMORY",
-            "TYRANITAR",
-            "TREECKO",
-            "GROVYLE",
-            "SCEPTILE",
-            "COMBUSKEN",
-            "BLAZIKEN",
-            "ZIGZAGOON",
-            "LINOONE",
-            "NUZLEAF",
-            "SHIFTRY",
-            "BRELOOM",
-            "SLAKOTH",
-            "VIGOROTH",
-            "SLAKING",
-            "NINCADA",
-            "NINJASK",
-            "SHEDINJA",
-            "SABLEYE",
-            "ARON",
-            "LAIRON",
-            "AGGRON",
-            "ROSELIA",
-            "CARVANHA",
-            "SHARPEDO",
-            "TRAPINCH",
-            "VIBRAVA",
-            "FLYGON",
-            "CACNEA",
-            "CACTURNE",
-            "ZANGOOSE",
-            "SEVIPER",
-            "CORPHISH",
-            "CRAWDAUNT",
-            "ANORITH",
-            "ARMALDO",
-            "KECLEON",
-            "TROPIUS",
-            "ABSOL",
-            "WALREIN",
-            "BAGON",
-            "SHELGON",
-            "SALAMENCE",
-            "METANG",
-            "METAGROSS",
-            "LATIAS",
-            "LATIOS",
-            "GROUDON",
-            "RAYQUAZA",
-            "EMPOLEON",
-            "BIDOOF",
-            "BIBAREL",
-            "KRICKETUNE",
-            "SHINX",
-            "LUXIO",
-            "LUXRAY",
-            "ROSERADE",
-            "VESPIQUEN",
-            "AMBIPOM",
-            "LOPUNNY",
-            "GLAMEOW",
-            "PURUGLY",
-            "STUNKY",
-            "SKUNTANK",
-            "GIBLE",
-            "GABITE",
-            "GARCHOMP",
-            "RIOLU",
-            "LUCARIO",
-            "SKORUPI",
-            "DRAPION",
-            "CROAGUNK",
-            "TOXICROAK",
-            "CARNIVINE",
-            "WEAVILE",
-            "RHYPERIOR",
-            "LEAFEON",
-            "GLISCOR",
-            "MAMOSWINE",
-            "GALLADE",
-            "DIALGA",
-            "PALKIA",
-            "GIRATINA",
-            "CRESSELIA",
-            "ARCEUS",
-            "WORMADAM - Sandy"
         ],
         "Tickle": [
             "BULBASAUR",
@@ -136712,6 +136897,141 @@ var overrides = {
             "GIRATINA",
             "PHIONE",
             "MANAPHY",
+            "ARCEUS",
+            "WORMADAM - Sandy"
+        ],
+        "X-Scissor": [
+            "BULBASAUR",
+            "IVYSAUR",
+            "VENUSAUR",
+            "CHARMANDER",
+            "CHARMELEON",
+            "CHARIZARD",
+            "BEEDRILL",
+            "SANDSHREW",
+            "SANDSLASH",
+            "NIDOQUEEN",
+            "NIDOKING",
+            "PARAS",
+            "PARASECT",
+            "GOLDUCK",
+            "GOLEM",
+            "SLOWBRO",
+            "FARFETCH’D",
+            "KRABBY",
+            "KINGLER",
+            "CUBONE",
+            "MAROWAK",
+            "RHYDON",
+            "KANGASKHAN",
+            "GOLDEEN",
+            "SEAKING",
+            "SCYTHER",
+            "PINSIR",
+            "KABUTOPS",
+            "DRAGONITE",
+            "MEW",
+            "CHIKORITA",
+            "BAYLEEF",
+            "MEGANIUM",
+            "QUILAVA",
+            "TYPHLOSION",
+            "CROCONAW",
+            "FERALIGATR",
+            "SENTRET",
+            "FURRET",
+            "AIPOM",
+            "SLOWKING",
+            "GLIGAR",
+            "SCIZOR",
+            "HERACROSS",
+            "SNEASEL",
+            "TEDDIURSA",
+            "URSARING",
+            "SKARMORY",
+            "TYRANITAR",
+            "TREECKO",
+            "GROVYLE",
+            "SCEPTILE",
+            "COMBUSKEN",
+            "BLAZIKEN",
+            "ZIGZAGOON",
+            "LINOONE",
+            "NUZLEAF",
+            "SHIFTRY",
+            "BRELOOM",
+            "SLAKOTH",
+            "VIGOROTH",
+            "SLAKING",
+            "NINCADA",
+            "NINJASK",
+            "SHEDINJA",
+            "SABLEYE",
+            "ARON",
+            "LAIRON",
+            "AGGRON",
+            "ROSELIA",
+            "CARVANHA",
+            "SHARPEDO",
+            "TRAPINCH",
+            "VIBRAVA",
+            "FLYGON",
+            "CACNEA",
+            "CACTURNE",
+            "ZANGOOSE",
+            "SEVIPER",
+            "CORPHISH",
+            "CRAWDAUNT",
+            "ANORITH",
+            "ARMALDO",
+            "KECLEON",
+            "TROPIUS",
+            "ABSOL",
+            "WALREIN",
+            "BAGON",
+            "SHELGON",
+            "SALAMENCE",
+            "METANG",
+            "METAGROSS",
+            "LATIAS",
+            "LATIOS",
+            "GROUDON",
+            "RAYQUAZA",
+            "EMPOLEON",
+            "BIDOOF",
+            "BIBAREL",
+            "KRICKETUNE",
+            "SHINX",
+            "LUXIO",
+            "LUXRAY",
+            "ROSERADE",
+            "VESPIQUEN",
+            "AMBIPOM",
+            "LOPUNNY",
+            "GLAMEOW",
+            "PURUGLY",
+            "STUNKY",
+            "SKUNTANK",
+            "GIBLE",
+            "GABITE",
+            "GARCHOMP",
+            "RIOLU",
+            "LUCARIO",
+            "SKORUPI",
+            "DRAPION",
+            "CROAGUNK",
+            "TOXICROAK",
+            "CARNIVINE",
+            "WEAVILE",
+            "RHYPERIOR",
+            "LEAFEON",
+            "GLISCOR",
+            "MAMOSWINE",
+            "GALLADE",
+            "DIALGA",
+            "PALKIA",
+            "GIRATINA",
+            "CRESSELIA",
             "ARCEUS",
             "WORMADAM - Sandy"
         ]
