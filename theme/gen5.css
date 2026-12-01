@@ -570,6 +570,31 @@ html.gen5ui .utilichart li > a.ddex-row-move :is(.movenamecol, .shortmovenamecol
   color: var(--g5-bag);
 }
 
+/* "Only" or "−N" at the right end of a learnset move's button: a level-up move its evolutions don't learn, or
+   learn N levels later. The name keeps the middle of the button: the padding is the same on both sides. */
+html.gen5ui .utilichart li > a.ddex-row-move .shortmovenamecol.ddex-has-move-badge {
+  padding: 0 64px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+html.gen5ui .utilichart li > a.ddex-row-move .ddex-move-badge {
+  position: absolute;
+  top: 50%;
+  right: 24px;
+  min-width: 28px;
+  height: 16px;
+  padding: 0 4px;
+  box-sizing: border-box;
+  transform: translateY(-50%);
+  border: 1px solid #585858;
+  background: var(--g5-bag);
+  color: #282828;
+  font: 700 11px/14px var(--g5-font);
+  text-align: center;
+  text-shadow: none;
+}
+
 /* Group headings in lists and on entry pages: the calc's slanted band */
 html.gen5ui.ddex-fixed-layout .utilichart li.result > h3,
 html.gen5ui.ddex-fixed-layout .utilichart li.resultheader > h3,

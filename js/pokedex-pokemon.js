@@ -114,15 +114,18 @@ function getPrevoMoveHighlights(pokemon) {
       minEarlyLevels = Math.min(minEarlyLevels, descendantLevel - currentLevel);
     }
 
+    // A tag inside the move button says why the name is highlighted; it fits the calc's narrow window too.
     if (isExclusive) {
       highlights[moveid] = {
         boldName: true,
-        descPrefix: "Exclusive!",
+        badge: "Only",
+        badgeTitle: "Its evolutions don't learn this move by level-up",
       };
     } else if (minEarlyLevels !== Infinity && minEarlyLevels > 0) {
       highlights[moveid] = {
         boldName: true,
-        descPrefix: minEarlyLevels + " lvls early!",
+        badge: "\u2212" + minEarlyLevels,
+        badgeTitle: "Learned " + minEarlyLevels + (minEarlyLevels === 1 ? " level" : " levels") + " earlier than its evolutions learn it",
       };
     }
   }

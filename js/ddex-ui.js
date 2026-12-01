@@ -1,5 +1,4 @@
-/* Interface helpers shared by both looks:
-   - the Gen 5 interface switch (More panel), saved in localStorage "gen5ui";
+/* Interface helpers:
    - single-pane mode under 720px: the list keeps its scroll position while an entry
      is open, entries open at the top, and the entry's back button names the list. */
 ;(function () {
@@ -12,39 +11,7 @@
     return !!(window.matchMedia && window.matchMedia(SINGLE_PANE_QUERY).matches);
   }
 
-  /* ---------- Gen 5 interface switch ---------- */
-  function isGen5On() {
-    return document.documentElement.classList.contains("gen5ui");
-  }
-
-  function setGen5(on) {
-    document.documentElement.classList.toggle("gen5ui", !!on);
-    try {
-      localStorage.setItem("gen5ui", on ? "1" : "0");
-    } catch (error) {}
-    syncGen5Toggles();
-  }
-
-  function syncGen5Toggles() {
-    var on = isGen5On();
-    var buttons = document.querySelectorAll(".ddex-gen5-toggle");
-    for (var i = 0; i < buttons.length; i++) {
-      buttons[i].setAttribute("aria-pressed", on ? "true" : "false");
-      buttons[i].textContent = on ? "Gen 5 interface: on" : "Gen 5 interface: off";
-    }
-  }
-
-  document.addEventListener("click", function (event) {
-    var target = event.target && event.target.closest ? event.target.closest(".ddex-gen5-toggle") : null;
-    if (!target) return;
-    event.preventDefault();
-    setGen5(!isGen5On());
-  });
-
   window.DDEX_UI = {
-    isGen5On: isGen5On,
-    setGen5: setGen5,
-    syncGen5Toggles: syncGen5Toggles,
     isSinglePane: isSinglePane,
   };
 

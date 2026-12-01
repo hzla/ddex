@@ -18,27 +18,10 @@
     <link rel="stylesheet" href="/theme/pokedex.css?b35b" />
     <link rel="stylesheet" href="/theme/rows.css?r1" />
     <link rel="stylesheet" href="/theme/entry.css?e1" />
-    <link rel="stylesheet" href="/theme/gen5.css?g5b" />
+    <link rel="stylesheet" href="/theme/gen5.css?g5c" />
     <script>
-      (function () {
-        /* Gen 5 interface: on unless switched off. ?gen5ui=1|0 (saved unless embedded) wins, then the saved choice. */
-        try {
-          var params = new URLSearchParams(window.location.search || "");
-          var explicit = params.get("gen5ui");
-          var saved = null;
-          try { saved = localStorage.getItem("gen5ui"); } catch (error) {}
-          var embeddedValue = params.get("embedded");
-          var embedded = params.has("embedded") && !/^(?:0|false|off|no)$/i.test(String(embeddedValue || "").trim());
-          if (explicit === "1" || explicit === "0") {
-            saved = explicit;
-            /* The calc's embedded dex follows the calc's look without changing the saved choice. */
-            if (!embedded) {
-              try { localStorage.setItem("gen5ui", explicit); } catch (error) {}
-            }
-          }
-          if (saved !== "0") document.documentElement.classList.add("gen5ui");
-        } catch (error) {}
-      })();
+      /* The dex always uses the Gen 5 interface (the old layout is retired). */
+      document.documentElement.classList.add("gen5ui");
     </script>
     <script>
       (function () {
@@ -121,7 +104,7 @@
     <script src="/data/alias.js?v0"></script>
     <script src="/data/platinum_location_aliases.js?v0"></script>
     <script src="/js/battle-dex-search.js?v2"></script>
-    <script src="/js/search.js?v4"></script>
+    <script src="/js/search.js?v5"></script>
 
     <script src="/data/vanilla_species.js?v0"></script>
     <script src="/data/vanilla_moves.js?v0"></script>
@@ -135,11 +118,11 @@
 
     <script src="/js/pokedex-layout.js?mobile-dex-title"></script>
     <script src="/js/pokedex.js?5"></script>
-    <script src="/js/pokedex-pokemon.js?e"></script>
+    <script src="/js/pokedex-pokemon.js?f"></script>
     <script src="/js/pokedex-moves.js?2"></script>
     <script src="/js/pokedex-encounters.js?8"></script>
-    <script src="/js/pokedex-search.js?4"></script>
-    <script src="/js/ddex-ui.js?1"></script>
+    <script src="/js/pokedex-search.js?5"></script>
+    <script src="/js/ddex-ui.js?3"></script>
     <script type="module" src="/rom/loader.js?c"></script>
     <script src="/js/overrides.js?wishy-washy-redux-20261114"></script>
     <script src="/js/nuzlocke-box.js?1"></script>
