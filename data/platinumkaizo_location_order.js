@@ -89,3 +89,5 @@ window.DDEX_LOCATION_ORDERS["Platinum Kaizo"] = {
     119: 47,
   },
 };
+
+window.DDEX_LOCATION_ORDERS["Platinum Kaizo Nightmare"] = window.DDEX_LOCATION_ORDERS["Platinum Kaizo"];

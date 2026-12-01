@@ -91,7 +91,9 @@ function resolveLocationMapKey(mapSet, locationId, locationName) {
 }
 
 async function ensureLocationMapSet() {
-  var titles = getCurrentMapSetCandidates();
+  var titles = getCurrentMapSetCandidates().map(function(title) {
+    return cleanString(title) === "platinumkaizonightmare" ? "Platinum Kaizo" : title;
+  });
   for (var i = 0; i < titles.length; i++) {
     var existingSet = getRegisteredLocationMapSet(titles[i]);
     if (existingSet) {
@@ -248,7 +250,7 @@ function isCurrentEncounterGame(title) {
 }
 
 function isPlatinumKaizoEncounterGame() {
-  return isCurrentEncounterGame("Platinum Kaizo");
+  return isCurrentEncounterGame("Platinum Kaizo") || isCurrentEncounterGame("Platinum Kaizo Nightmare");
 }
 
 function isPlatinumBasedEncounterGame() {

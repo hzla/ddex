@@ -38,6 +38,21 @@ test("Pumpkin Patch is a named encounter location and Pumpkin move data is prese
   assert.ok(BattleSearchIndex.some(([id, kind, ref]) => id === "thepumpkinpatch" && kind === "location" && ref === undefined));
 });
 
+test("Nightmare uses the pre-Pumpkin overrides and search index", () => {
+  const nightmare = { exports: {} };
+  for (const suffix of [".js", "_searchindex.js", "_customdesc.js"]) {
+    const url = new URL(`../data/overrides/platinumkaizonightmare${suffix}`, import.meta.url);
+    vm.runInNewContext(fs.readFileSync(url, "utf8"), nightmare);
+  }
+  assert.equal(nightmare.overrides.moves["Pay Day"].bp, 40);
+  assert.equal(nightmare.overrides.moves["Pay Day"].acc, 100);
+  assert.equal(nightmare.overrides.encs.thepumpkinpatch, undefined);
+  const { BattleSearchIndex, BattleSearchIndexOffset } = nightmare.exports;
+  assert.equal(BattleSearchIndex.length, BattleSearchIndexOffset.length);
+  assert.ok(!BattleSearchIndex.some(([id]) => id === "thepumpkinpatch"));
+  assert.ok(nightmare.customOverrides);
+});
+
 test("Pumpkin item locations reflect the moved and removed pickups", () => {
   const { items } = scope.overrides;
   const { itemLocations } = scope.customOverrides;

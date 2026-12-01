@@ -102,6 +102,7 @@ var gameTitles = {
   "pokemonunbound": "Pokemon Unbound",
   "reignitedruby": "Reignited Ruby",
   "platinumkaizo": "Platinum Kaizo",
+  "platinumkaizonightmare": "Platinum Kaizo Nightmare",
   "cascadewhitedev": "Cascade White Dev",
   "sacredgoldstormsilver": "Sacred Gold",
   "autumnred": "Autumn Red"
@@ -171,7 +172,8 @@ function setDexTitleFromStorage() {
 function maybeApplyRomFamilyFromTitle(title) {
   if (!title) return;
   const normalized = String(title).trim().toLowerCase();
-  if (normalized === "renegade platinum" || normalized === "platinum redux" || normalized === "platinum kaizo") {
+  if (normalized === "renegade platinum" || normalized === "platinum redux" ||
+      normalized === "platinum kaizo" || normalized === "platinum kaizo nightmare") {
     localStorage.romFamily = "Plat";
   } else if (normalized === "sterling silver") {
     localStorage.romFamily = "HGSS";
@@ -243,6 +245,8 @@ async function applyGameOverridesFromCache() {
     setGameDexTitle(gameKey || sourceGameKey);
     if (sourceGameKey === "platinumkaizo") {
       await loadGameSearchIndex(sourceGameKey, `?v=${PLATINUM_KAIZO_OVERRIDE_VERSION}`);
+    } else if (sourceGameKey === "platinumkaizonightmare") {
+      await loadGameSearchIndex(sourceGameKey, "");
     }
     console.log("Loaded game overrides from cache");
     return true;
