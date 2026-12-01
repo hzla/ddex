@@ -21,7 +21,7 @@ test("the older LHEA trainer patch uses the final PID for gender and ability", (
 });
 
 test("Pumpkin Patch is a named encounter location and Pumpkin move data is present", () => {
-  const { encs, items, moves, poks } = scope.overrides;
+  const { encs, moves, poks } = scope.overrides;
   const { BattleSearchIndex, BattleSearchIndexOffset } = scope.exports;
   assert.equal(moves["Pay Day"].bp, 70);
   assert.equal(moves["Pay Day"].acc, 0);
@@ -30,11 +30,66 @@ test("Pumpkin Patch is a named encounter location and Pumpkin move data is prese
   assert.equal(moves["Rock Wrecker"].bp, 20);
   assert.equal(moves.Sketch.prio, -1);
   assert.match(scope.customOverrides.moveDescs.sketch, /moves and Ability/);
-  assert.ok(items.reapercloth.ground_locations.includes("turnbackcave"));
   assert.equal(poks.CHARMANDER.bs.sp, 65);
   assert.equal(encs.thepumpkinpatch.locationNameId, 126);
   assert.equal(encs.thepumpkinpatch.grass.encs[0].s, "SMEARGLE");
   for (const key of ["unknown186", "unknown202", "unknown203"]) assert.equal(encs[key], undefined);
   assert.equal(BattleSearchIndex.length, BattleSearchIndexOffset.length);
   assert.ok(BattleSearchIndex.some(([id, kind, ref]) => id === "thepumpkinpatch" && kind === "location" && ref === undefined));
+});
+
+test("Pumpkin item locations reflect the moved and removed pickups", () => {
+  const { items } = scope.overrides;
+  const { itemLocations } = scope.customOverrides;
+  assert.deepEqual(Array.from(items.reapercloth.ground_locations), ["turnbackcave"]);
+  assert.match(itemLocations.reapercloth, /exactly three rooms/);
+  for (const key of ["rarebone", "stardust"]) {
+    assert.ok(items[key].ground_locations.includes("turnbackcave"));
+    assert.ok(!items[key].npcs?.some((npc) => npc.location === "turnbackcave"));
+  }
+  assert.ok(items.razorclaw.ground_locations.includes("galactichq"));
+  assert.ok(!items.razorclaw.ground_locations.includes("turnbackcave"));
+  assert.deepEqual(Array.from(items.razorfang.ground_locations), ["battlepark", "route225"]);
+  assert.ok(!items.muscleband.ground_locations.includes("route217"));
+  for (const key of ["dubiousdisc", "poweranklet"]) {
+    assert.ok(!items[key].ground_locations?.includes("galactichq"));
+  }
+  for (const key of ["tm58", "tm69"]) {
+    for (const field of ["ground_locations", "hidden_ground_locations", "marts", "npcs"]) {
+      assert.equal(items[key][field], undefined);
+    }
+  }
+});
+
+test("Pumpkin item data includes verified gifts, prizes, and shops", () => {
+  const { items } = scope.overrides;
+  const { itemLocations } = scope.customOverrides;
+  assert.ok(items.ragecandybar.ground_locations.includes("canalavecity"));
+  assert.ok(items.ragecandybar.npcs.some(({ location }) => location === "jubilifetv"));
+  assert.match(itemLocations.ragecandybar, /Harbor Inn, Friday 11:59PM, Jubilife TV Interview/);
+  assert.match(itemLocations.ragecandybar, /Trainer ID dependent.*unlock a PC wallpaper/);
+  assert.ok(items.pokeball.npcs.some(({ location }) => location === "twinleaftown"));
+  assert.ok(items.lumberry.npcs.some(({ location }) => location === "palpark"));
+  assert.ok(!items.burnheal.npcs?.some(({ location }) => location === "palpark"));
+  assert.ok(items.shinystone.marts.includes("Veilstone Department Store vending machine"));
+  assert.ok(items.repel.marts.includes("Sandgem Town (1 badge)"));
+  assert.ok(items.netball.marts.includes("Oreburgh City"));
+  assert.ok(items.repeatball.marts.includes("Canalave City"));
+});
+
+test("all Platinum Kaizo items, including RageCandyBar, are indexed and aliases still resolve", () => {
+  const { BattleSearchIndex: index, BattleSearchIndexOffset: offsets } = scope.exports;
+  const itemIds = new Set(index.filter((row) => row[1] === "item" && row.length === 2).map(([id]) => id));
+  assert.equal(index.length, offsets.length);
+  assert.ok(itemIds.has("ragecandybar"));
+  for (const id of Object.keys(scope.overrides.items)) {
+    if (id !== "none") assert.ok(itemIds.has(id), id);
+  }
+  for (const [i, row] of index.entries()) {
+    if (i > 0) assert.ok(index[i - 1][0] <= row[0]);
+    if (row.length === 2) continue;
+    const target = index[row[2]];
+    assert.equal(target?.[1], row[1]);
+    assert.equal(target.length, 2);
+  }
 });

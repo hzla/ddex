@@ -73,6 +73,8 @@ function setCalcBridgeStatus(status) {
 
 var params = new URLSearchParams(window.location.search);
 var gameParam = params.get("game");
+const PLATINUM_KAIZO_OVERRIDE_VERSION = "pk-pumpkin-items2";
+const PLATINUM_KAIZO_CACHE_VERSION_KEY = "ddexPlatinumKaizoOverrideVersion";
 var GAME_SOURCE_ALIASES = {
   "platinumreduxhc": "platinumredux",
   "sterlingsilver117": "sterlingsilver",
@@ -169,7 +171,7 @@ function setDexTitleFromStorage() {
 function maybeApplyRomFamilyFromTitle(title) {
   if (!title) return;
   const normalized = String(title).trim().toLowerCase();
-  if (normalized === "renegade platinum" || normalized === "platinum redux") {
+  if (normalized === "renegade platinum" || normalized === "platinum redux" || normalized === "platinum kaizo") {
     localStorage.romFamily = "Plat";
   } else if (normalized === "sterling silver") {
     localStorage.romFamily = "HGSS";
@@ -225,6 +227,9 @@ async function applyGameOverridesFromCache() {
   const sourceGameKey = normalizeGameSourceKey(gameKey);
   if (!sourceGameKey || !(gameTitles[gameKey] || gameTitles[sourceGameKey])) return false;
   try {
+    if (sourceGameKey === "platinumkaizo" &&
+        localStorage.getItem(PLATINUM_KAIZO_CACHE_VERSION_KEY) !== PLATINUM_KAIZO_OVERRIDE_VERSION &&
+        await loadRequestedGameOverrides(gameKey)) return true;
     let parsedOverrides = JSON.parse(localStorage.overrides || "null");
     if (!parsedOverrides) return false;
     restoreCachedHideEffectIds();
@@ -236,6 +241,9 @@ async function applyGameOverridesFromCache() {
     localStorage.game = sourceGameKey;
     overrideDexData(parsedOverrides);
     setGameDexTitle(gameKey || sourceGameKey);
+    if (sourceGameKey === "platinumkaizo") {
+      await loadGameSearchIndex(sourceGameKey, `?v=${PLATINUM_KAIZO_OVERRIDE_VERSION}`);
+    }
     console.log("Loaded game overrides from cache");
     return true;
   } catch (e) {
@@ -2303,7 +2311,7 @@ async function loadOptionalCustomDescriptionOverrides(gameName, baseOverrides) {
   if (!gameName || !baseOverrides) return baseOverrides;
   window.customOverrides = null;
 
-  const versionQuery = gameName === "platinumkaizo" ? "?v=pk-pumpkin2" : "";
+  const versionQuery = gameName === "platinumkaizo" ? `?v=${PLATINUM_KAIZO_OVERRIDE_VERSION}` : "";
   const loaded = await checkAndLoadScript(`/data/overrides/${gameName}_customdesc.js${versionQuery}`, {
     onNotFound: (src) => console.log(`Not found: ${src}`),
   });
@@ -2340,7 +2348,8 @@ async function loadRequestedGameOverrides(gameName) {
   const versionQuery = {
     badem: "?v=1.0.8.3-full",
     frd: "?v=20261106",
-    platinumkaizo: "?v=pk-pumpkin2",
+    platinumkaizo: `?v=${PLATINUM_KAIZO_OVERRIDE_VERSION}`,
+    sterlingsilver: "?v=1.1.8",
     wishywashywhite2redux: "?v=20261114",
   }[sourceGameName] || "";
   clearRomCache();
@@ -2363,9 +2372,17 @@ async function loadRequestedGameOverrides(gameName) {
   overrideDexData(normalizedOverrides);
   localStorage.overrides = JSON.stringify(normalizedOverrides);
   localStorage.game = sourceGameName;
+  if (sourceGameName === "platinumkaizo") {
+    localStorage.setItem(PLATINUM_KAIZO_CACHE_VERSION_KEY, PLATINUM_KAIZO_OVERRIDE_VERSION);
+  }
   console.log("Stored override data in cache");
 
-  await checkAndLoadScript(`/data/overrides/${sourceGameName}_searchindex.js${versionQuery}`, {
+  await loadGameSearchIndex(sourceGameName, versionQuery);
+  return true;
+}
+
+function loadGameSearchIndex(sourceGameName, versionQuery) {
+  return checkAndLoadScript(`/data/overrides/${sourceGameName}_searchindex.js${versionQuery}`, {
     onLoad: () => {
       applyLocationSearchAliasesToSearchIndex();
       console.log(`search index loaded for ${sourceGameName}`);
@@ -2373,7 +2390,6 @@ async function loadRequestedGameOverrides(gameName) {
     onNotFound: (src) => console.log(`Not found: ${src}`),
   });
 
-  return true;
 }
 
 function overrideDexData(dexOverides) {

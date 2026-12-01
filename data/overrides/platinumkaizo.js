@@ -127358,6 +127358,26 @@ var overrides = {
                 "route222",
                 "route224",
                 "route225"
+            ],
+            "marts": [
+                "Jubilife City (5 badges)",
+                "Canalave City (5 badges)",
+                "Oreburgh City (5 badges)",
+                "Eterna City (5 badges)",
+                "Hearthome City (5 badges)",
+                "Pastoria City (5 badges)",
+                "Sunyshore City (5 badges)",
+                "Snowpoint City (5 badges)",
+                "Pokémon League (5 badges)",
+                "Fight Area (5 badges)",
+                "Celestica Ruins Mart Dispenser (5 badges)",
+                "Sandgem Town (5 badges)",
+                "Floaroma Town (5 badges)",
+                "Solaceon Town (5 badges)",
+                "Celestic Town (5 badges)",
+                "Survival Area (5 badges)",
+                "Resort Area (5 badges)",
+                "Veilstone Department Store 1F"
             ]
         },
         "greatball": {
@@ -127400,9 +127420,29 @@ var overrides = {
                     "location": "celestictown",
                     "orientation": 3
                 }
+            ],
+            "marts": [
+                "Jubilife City (3 badges)",
+                "Canalave City (3 badges)",
+                "Oreburgh City (3 badges)",
+                "Eterna City (3 badges)",
+                "Hearthome City (3 badges)",
+                "Pastoria City (3 badges)",
+                "Sunyshore City (3 badges)",
+                "Snowpoint City (3 badges)",
+                "Pokémon League (3 badges)",
+                "Fight Area (3 badges)",
+                "Celestica Ruins Mart Dispenser (3 badges)",
+                "Sandgem Town (3 badges)",
+                "Floaroma Town (3 badges)",
+                "Solaceon Town (3 badges)",
+                "Celestic Town (3 badges)",
+                "Survival Area (3 badges)",
+                "Resort Area (3 badges)",
+                "Veilstone Department Store 1F"
             ]
         },
-        "pokball": {
+        "pokeball": {
             "name": "Poké Ball",
             "desc": "A device for catching wild Pokémon. It is thrown like a ball at the target. It is designed as a capsule system.",
             "ground_locations": [
@@ -127416,7 +127456,32 @@ var overrides = {
                     "spriteID": null,
                     "location": "route204",
                     "orientation": 0
+                },
+                {
+                    "spriteID": null,
+                    "location": "twinleaftown",
+                    "orientation": 0
                 }
+            ],
+            "marts": [
+                "Jubilife City",
+                "Canalave City",
+                "Oreburgh City",
+                "Eterna City",
+                "Hearthome City",
+                "Pastoria City",
+                "Sunyshore City",
+                "Snowpoint City",
+                "Pokémon League",
+                "Fight Area",
+                "Celestica Ruins Mart Dispenser",
+                "Sandgem Town",
+                "Floaroma Town",
+                "Solaceon Town",
+                "Celestic Town",
+                "Survival Area",
+                "Resort Area",
+                "Veilstone Department Store 1F"
             ]
         },
         "safariball": {
@@ -127431,6 +127496,14 @@ var overrides = {
                 "route205",
                 "route215",
                 "route218"
+            ],
+            "marts": [
+                "Oreburgh City",
+                "Eterna City",
+                "Hearthome City",
+                "Pokémon League",
+                "Floaroma Town",
+                "Solaceon Town"
             ]
         },
         "diveball": {
@@ -127443,13 +127516,24 @@ var overrides = {
         },
         "nestball": {
             "name": "Nest Ball",
-            "desc": "A somewhat different Poké Ball that works especially well on weaker Pokémon in the wild."
+            "desc": "A somewhat different Poké Ball that works especially well on weaker Pokémon in the wild.",
+            "marts": [
+                "Eterna City",
+                "Hearthome City",
+                "Pastoria City",
+                "Pokémon League",
+                "Solaceon Town"
+            ]
         },
         "repeatball": {
             "name": "Repeat Ball",
             "desc": "A somewhat different Poké Ball that works especially well on Pokémon species that were previously caught.",
             "ground_locations": [
                 "greatmarsh"
+            ],
+            "marts": [
+                "Canalave City",
+                "Pokémon League"
             ]
         },
         "timerball": {
@@ -127457,6 +127541,12 @@ var overrides = {
             "desc": "A somewhat different Ball that becomes progressively better the more turns there are in a battle.",
             "ground_locations": [
                 "route207"
+            ],
+            "marts": [
+                "Canalave City",
+                "Snowpoint City",
+                "Pokémon League",
+                "Celestic Town"
             ]
         },
         "luxuryball": {
@@ -127483,6 +127573,9 @@ var overrides = {
                 "route228",
                 "survivalarea",
                 "route226"
+            ],
+            "marts": [
+                "Pokémon League"
             ]
         },
         "premierball": {
@@ -127502,6 +127595,13 @@ var overrides = {
                     "location": "oreburghcity",
                     "orientation": 2
                 }
+            ],
+            "marts": [
+                "Pastoria City",
+                "Snowpoint City",
+                "Pokémon League",
+                "Solaceon Town",
+                "Celestic Town"
             ]
         },
         "healball": {
@@ -127518,6 +127618,15 @@ var overrides = {
                     "location": "twinleaftown",
                     "orientation": 0
                 }
+            ],
+            "marts": [
+                "Jubilife City",
+                "Oreburgh City",
+                "Eterna City",
+                "Hearthome City",
+                "Sunyshore City",
+                "Pokémon League",
+                "Floaroma Town"
             ]
         },
         "quickball": {
@@ -127529,6 +127638,13 @@ var overrides = {
                     "location": "route207",
                     "orientation": 0
                 }
+            ],
+            "marts": [
+                "Canalave City",
+                "Pastoria City",
+                "Snowpoint City",
+                "Pokémon League",
+                "Celestic Town"
             ]
         },
         "cherishball": {
@@ -127540,21 +127656,74 @@ var overrides = {
         },
         "potion": {
             "name": "Potion",
-            "desc": "A spray-type medicine for wounds. It restores the HP of one Pokémon by just 20 points."
+            "desc": "A spray-type medicine for wounds. It restores the HP of one Pokémon by just 20 points.",
+            "marts": [
+                "Jubilife City",
+                "Canalave City",
+                "Oreburgh City",
+                "Eterna City",
+                "Hearthome City",
+                "Pastoria City",
+                "Sunyshore City",
+                "Snowpoint City",
+                "Pokémon League",
+                "Fight Area",
+                "Celestica Ruins Mart Dispenser",
+                "Sandgem Town",
+                "Floaroma Town",
+                "Solaceon Town",
+                "Celestic Town",
+                "Survival Area",
+                "Resort Area",
+                "Veilstone Department Store 1F"
+            ]
         },
         "antidote": {
             "name": "Antidote",
-            "desc": "A spray-type medicine. It lifts the effect of poison from one Pokémon."
+            "desc": "A spray-type medicine. It lifts the effect of poison from one Pokémon.",
+            "marts": [
+                "Jubilife City",
+                "Canalave City",
+                "Oreburgh City",
+                "Eterna City",
+                "Hearthome City",
+                "Pastoria City",
+                "Sunyshore City",
+                "Snowpoint City",
+                "Pokémon League",
+                "Fight Area",
+                "Celestica Ruins Mart Dispenser",
+                "Sandgem Town",
+                "Floaroma Town",
+                "Solaceon Town",
+                "Celestic Town",
+                "Survival Area",
+                "Resort Area",
+                "Veilstone Department Store 1F"
+            ]
         },
         "burnheal": {
             "name": "Burn Heal",
             "desc": "A spray-type medicine. It heals a single Pokémon that is suffering from a burn.",
-            "npcs": [
-                {
-                    "spriteID": null,
-                    "location": "palpark",
-                    "orientation": 0
-                }
+            "marts": [
+                "Jubilife City (1 badge)",
+                "Canalave City (1 badge)",
+                "Oreburgh City (1 badge)",
+                "Eterna City (1 badge)",
+                "Hearthome City (1 badge)",
+                "Pastoria City (1 badge)",
+                "Sunyshore City (1 badge)",
+                "Snowpoint City (1 badge)",
+                "Pokémon League (1 badge)",
+                "Fight Area (1 badge)",
+                "Celestica Ruins Mart Dispenser (1 badge)",
+                "Sandgem Town (1 badge)",
+                "Floaroma Town (1 badge)",
+                "Solaceon Town (1 badge)",
+                "Celestic Town (1 badge)",
+                "Survival Area (1 badge)",
+                "Resort Area (1 badge)",
+                "Veilstone Department Store 1F"
             ]
         },
         "iceheal": {
@@ -127562,17 +127731,77 @@ var overrides = {
             "desc": "A spray-type medicine. It defrosts a Pokémon that has been frozen solid.",
             "ground_locations": [
                 "mtcoronet"
+            ],
+            "marts": [
+                "Jubilife City (1 badge)",
+                "Canalave City (1 badge)",
+                "Oreburgh City (1 badge)",
+                "Eterna City (1 badge)",
+                "Hearthome City (1 badge)",
+                "Pastoria City (1 badge)",
+                "Sunyshore City (1 badge)",
+                "Snowpoint City (1 badge)",
+                "Pokémon League (1 badge)",
+                "Fight Area (1 badge)",
+                "Celestica Ruins Mart Dispenser (1 badge)",
+                "Sandgem Town (1 badge)",
+                "Floaroma Town (1 badge)",
+                "Solaceon Town (1 badge)",
+                "Celestic Town (1 badge)",
+                "Survival Area (1 badge)",
+                "Resort Area (1 badge)",
+                "Veilstone Department Store 1F"
             ]
         },
         "awakening": {
             "name": "Awakening",
-            "desc": "A spray-type medicine. It awakens a Pokémon from the clutches of sleep."
+            "desc": "A spray-type medicine. It awakens a Pokémon from the clutches of sleep.",
+            "marts": [
+                "Jubilife City (1 badge)",
+                "Canalave City (1 badge)",
+                "Oreburgh City (1 badge)",
+                "Eterna City (1 badge)",
+                "Hearthome City (1 badge)",
+                "Pastoria City (1 badge)",
+                "Sunyshore City (1 badge)",
+                "Snowpoint City (1 badge)",
+                "Pokémon League (1 badge)",
+                "Fight Area (1 badge)",
+                "Celestica Ruins Mart Dispenser (1 badge)",
+                "Sandgem Town (1 badge)",
+                "Floaroma Town (1 badge)",
+                "Solaceon Town (1 badge)",
+                "Celestic Town (1 badge)",
+                "Survival Area (1 badge)",
+                "Resort Area (1 badge)",
+                "Veilstone Department Store 1F"
+            ]
         },
         "parlyzheal": {
             "name": "Parlyz Heal",
             "desc": "A spray-type medicine. It eliminates paralysis from a single Pokémon.",
             "ground_locations": [
                 "eternaforest"
+            ],
+            "marts": [
+                "Jubilife City",
+                "Canalave City",
+                "Oreburgh City",
+                "Eterna City",
+                "Hearthome City",
+                "Pastoria City",
+                "Sunyshore City",
+                "Snowpoint City",
+                "Pokémon League",
+                "Fight Area",
+                "Celestica Ruins Mart Dispenser",
+                "Sandgem Town",
+                "Floaroma Town",
+                "Solaceon Town",
+                "Celestic Town",
+                "Survival Area",
+                "Resort Area",
+                "Veilstone Department Store 1F"
             ]
         },
         "fullrestore": {
@@ -127591,6 +127820,25 @@ var overrides = {
                 "victoryroad",
                 "route222",
                 "route228"
+            ],
+            "marts": [
+                "Jubilife City (8 badges)",
+                "Canalave City (8 badges)",
+                "Oreburgh City (8 badges)",
+                "Eterna City (8 badges)",
+                "Hearthome City (8 badges)",
+                "Pastoria City (8 badges)",
+                "Sunyshore City (8 badges)",
+                "Snowpoint City (8 badges)",
+                "Pokémon League (8 badges)",
+                "Fight Area (8 badges)",
+                "Celestica Ruins Mart Dispenser (8 badges)",
+                "Sandgem Town (8 badges)",
+                "Floaroma Town (8 badges)",
+                "Solaceon Town (8 badges)",
+                "Celestic Town (8 badges)",
+                "Survival Area (8 badges)",
+                "Resort Area (8 badges)"
             ]
         },
         "maxpotion": {
@@ -127603,6 +127851,26 @@ var overrides = {
             "hidden_ground_locations": [
                 "coronethighlands",
                 "celesticaruins"
+            ],
+            "marts": [
+                "Jubilife City (7 badges)",
+                "Canalave City (7 badges)",
+                "Oreburgh City (7 badges)",
+                "Eterna City (7 badges)",
+                "Hearthome City (7 badges)",
+                "Pastoria City (7 badges)",
+                "Sunyshore City (7 badges)",
+                "Snowpoint City (7 badges)",
+                "Pokémon League (7 badges)",
+                "Fight Area (7 badges)",
+                "Celestica Ruins Mart Dispenser (7 badges)",
+                "Sandgem Town (7 badges)",
+                "Floaroma Town (7 badges)",
+                "Solaceon Town (7 badges)",
+                "Celestic Town (7 badges)",
+                "Survival Area (7 badges)",
+                "Resort Area (7 badges)",
+                "Veilstone Department Store 1F"
             ]
         },
         "hyperpotion": {
@@ -127621,6 +127889,26 @@ var overrides = {
                 "route213",
                 "route221",
                 "greatmarsh"
+            ],
+            "marts": [
+                "Jubilife City (5 badges)",
+                "Canalave City (5 badges)",
+                "Oreburgh City (5 badges)",
+                "Eterna City (5 badges)",
+                "Hearthome City (5 badges)",
+                "Pastoria City (5 badges)",
+                "Sunyshore City (5 badges)",
+                "Snowpoint City (5 badges)",
+                "Pokémon League (5 badges)",
+                "Fight Area (5 badges)",
+                "Celestica Ruins Mart Dispenser (5 badges)",
+                "Sandgem Town (5 badges)",
+                "Floaroma Town (5 badges)",
+                "Solaceon Town (5 badges)",
+                "Celestic Town (5 badges)",
+                "Survival Area (5 badges)",
+                "Resort Area (5 badges)",
+                "Veilstone Department Store 1F"
             ]
         },
         "superpotion": {
@@ -127648,6 +127936,26 @@ var overrides = {
                     "location": "route201",
                     "orientation": 1
                 }
+            ],
+            "marts": [
+                "Jubilife City (1 badge)",
+                "Canalave City (1 badge)",
+                "Oreburgh City (1 badge)",
+                "Eterna City (1 badge)",
+                "Hearthome City (1 badge)",
+                "Pastoria City (1 badge)",
+                "Sunyshore City (1 badge)",
+                "Snowpoint City (1 badge)",
+                "Pokémon League (1 badge)",
+                "Fight Area (1 badge)",
+                "Celestica Ruins Mart Dispenser (1 badge)",
+                "Sandgem Town (1 badge)",
+                "Floaroma Town (1 badge)",
+                "Solaceon Town (1 badge)",
+                "Celestic Town (1 badge)",
+                "Survival Area (1 badge)",
+                "Resort Area (1 badge)",
+                "Veilstone Department Store 1F"
             ]
         },
         "fullheal": {
@@ -127664,6 +127972,26 @@ var overrides = {
                 "coronethighlands",
                 "route212",
                 "route217"
+            ],
+            "marts": [
+                "Jubilife City (5 badges)",
+                "Canalave City (5 badges)",
+                "Oreburgh City (5 badges)",
+                "Eterna City (5 badges)",
+                "Hearthome City (5 badges)",
+                "Pastoria City (5 badges)",
+                "Sunyshore City (5 badges)",
+                "Snowpoint City (5 badges)",
+                "Pokémon League (5 badges)",
+                "Fight Area (5 badges)",
+                "Celestica Ruins Mart Dispenser (5 badges)",
+                "Sandgem Town (5 badges)",
+                "Floaroma Town (5 badges)",
+                "Solaceon Town (5 badges)",
+                "Celestic Town (5 badges)",
+                "Survival Area (5 badges)",
+                "Resort Area (5 badges)",
+                "Veilstone Department Store 1F"
             ]
         },
         "revive": {
@@ -127680,6 +128008,26 @@ var overrides = {
             ],
             "hidden_ground_locations": [
                 "route209"
+            ],
+            "marts": [
+                "Jubilife City (3 badges)",
+                "Canalave City (3 badges)",
+                "Oreburgh City (3 badges)",
+                "Eterna City (3 badges)",
+                "Hearthome City (3 badges)",
+                "Pastoria City (3 badges)",
+                "Sunyshore City (3 badges)",
+                "Snowpoint City (3 badges)",
+                "Pokémon League (3 badges)",
+                "Fight Area (3 badges)",
+                "Celestica Ruins Mart Dispenser (3 badges)",
+                "Sandgem Town (3 badges)",
+                "Floaroma Town (3 badges)",
+                "Solaceon Town (3 badges)",
+                "Celestic Town (3 badges)",
+                "Survival Area (3 badges)",
+                "Resort Area (3 badges)",
+                "Veilstone Department Store 1F"
             ]
         },
         "maxrevive": {
@@ -127747,12 +128095,8 @@ var overrides = {
         "moomoomilk": {
             "name": "Moomoo Milk",
             "desc": "Milk with a very high nutrition content. It restores the HP of one Pokémon by 100 points.",
-            "npcs": [
-                {
-                    "spriteID": 58,
-                    "location": "caf",
-                    "orientation": 2
-                }
+            "marts": [
+                "Cafe on Route 210"
             ]
         },
         "energypowder": {
@@ -127763,6 +128107,9 @@ var overrides = {
             ],
             "hidden_ground_locations": [
                 "mtcoronet"
+            ],
+            "marts": [
+                "Eterna City herb shop"
             ]
         },
         "energyroot": {
@@ -127770,6 +128117,9 @@ var overrides = {
             "desc": "A very bitter root. It restores the HP of one Pokémon by 200 points.",
             "ground_locations": [
                 "route206"
+            ],
+            "marts": [
+                "Eterna City herb shop"
             ]
         },
         "healpowder": {
@@ -127782,6 +128132,9 @@ var overrides = {
             "hidden_ground_locations": [
                 "coronethighlands",
                 "celesticaruins"
+            ],
+            "marts": [
+                "Eterna City herb shop"
             ]
         },
         "revivalherb": {
@@ -127792,6 +128145,9 @@ var overrides = {
             ],
             "hidden_ground_locations": [
                 "route217"
+            ],
+            "marts": [
+                "Eterna City herb shop"
             ]
         },
         "ether": {
@@ -127879,13 +128235,19 @@ var overrides = {
         },
         "hpup": {
             "name": "HP Up",
-            "desc": "A nutritious drink for Pokémon. It raises the base HP of a single Pokémon."
+            "desc": "A nutritious drink for Pokémon. It raises the base HP of a single Pokémon.",
+            "marts": [
+                "Veilstone Department Store 2F"
+            ]
         },
         "protein": {
             "name": "Protein",
             "desc": "A nutritious drink for Pokémon. It raises the base Attack stat of a single Pokémon.",
             "ground_locations": [
                 "galactichq"
+            ],
+            "marts": [
+                "Veilstone Department Store 2F"
             ]
         },
         "iron": {
@@ -127893,6 +128255,9 @@ var overrides = {
             "desc": "A nutritious drink for Pokémon. It raises the base Defense stat of a single Pokémon.",
             "ground_locations": [
                 "galactichq"
+            ],
+            "marts": [
+                "Veilstone Department Store 2F"
             ]
         },
         "carbos": {
@@ -127900,6 +128265,9 @@ var overrides = {
             "desc": "A nutritious drink for Pokémon. It raises the base Speed stat of a single Pokémon.",
             "ground_locations": [
                 "galactichq"
+            ],
+            "marts": [
+                "Veilstone Department Store 2F"
             ]
         },
         "calcium": {
@@ -127908,6 +128276,9 @@ var overrides = {
             "ground_locations": [
                 "starkmountain",
                 "galactichq"
+            ],
+            "marts": [
+                "Veilstone Department Store 2F"
             ]
         },
         "rarecandy": {
@@ -127938,7 +128309,8 @@ var overrides = {
                 "survivalarea",
                 "route223",
                 "route226",
-                "greatmarsh"
+                "greatmarsh",
+                "floaromatown"
             ],
             "hidden_ground_locations": [
                 "oreburghcity",
@@ -127974,11 +128346,6 @@ var overrides = {
                     "spriteID": null,
                     "location": "twinleaftown",
                     "orientation": 0
-                },
-                {
-                    "spriteID": 153,
-                    "location": "floaromatown",
-                    "orientation": 1
                 }
             ]
         },
@@ -127991,6 +128358,9 @@ var overrides = {
             "desc": "A nutritious drink for Pokémon. It raises the base Sp. Def (Special Defense) stat of a single Pokémon.",
             "ground_locations": [
                 "galactichq"
+            ],
+            "marts": [
+                "Veilstone Department Store 2F"
             ]
         },
         "ppmax": {
@@ -128013,37 +128383,61 @@ var overrides = {
         },
         "guardspec": {
             "name": "Guard Spec.",
-            "desc": "An item that prevents stat reduction among the Trainer’s party Pokémon for five turns after use."
+            "desc": "An item that prevents stat reduction among the Trainer’s party Pokémon for five turns after use.",
+            "marts": [
+                "Veilstone Department Store 2F"
+            ]
         },
         "direhit": {
             "name": "Dire Hit",
-            "desc": "An item that raises the critical-hit ratio of a Pokémon in battle. It wears off if the Pokémon is withdrawn."
+            "desc": "An item that raises the critical-hit ratio of a Pokémon in battle. It wears off if the Pokémon is withdrawn.",
+            "marts": [
+                "Veilstone Department Store 2F"
+            ]
         },
         "xattack": {
             "name": "X Attack",
-            "desc": "An item that raises the Attack stat of a Pokémon in battle. It wears off if the Pokémon is withdrawn."
+            "desc": "An item that raises the Attack stat of a Pokémon in battle. It wears off if the Pokémon is withdrawn.",
+            "marts": [
+                "Veilstone Department Store 2F"
+            ]
         },
         "xdefend": {
             "name": "X Defend",
-            "desc": "An item that raises the Defense stat of a Pokémon in battle. It wears off if the Pokémon is withdrawn."
+            "desc": "An item that raises the Defense stat of a Pokémon in battle. It wears off if the Pokémon is withdrawn.",
+            "marts": [
+                "Veilstone Department Store 2F"
+            ]
         },
         "xspeed": {
             "name": "X Speed",
-            "desc": "An item that raises the Speed stat of a Pokémon in battle. It wears off if the Pokémon is withdrawn."
+            "desc": "An item that raises the Speed stat of a Pokémon in battle. It wears off if the Pokémon is withdrawn.",
+            "marts": [
+                "Veilstone Department Store 2F"
+            ]
         },
         "xaccuracy": {
             "name": "X Accuracy",
-            "desc": "An item that raises the accuracy of a Pokémon in battle. It wears off if the Pokémon is withdrawn."
+            "desc": "An item that raises the accuracy of a Pokémon in battle. It wears off if the Pokémon is withdrawn.",
+            "marts": [
+                "Veilstone Department Store 2F"
+            ]
         },
         "xspecial": {
             "name": "X Special",
-            "desc": "An item that raises the Sp. Atk stat of a Pokémon in battle. It wears off if the Pokémon is withdrawn."
+            "desc": "An item that raises the Sp. Atk stat of a Pokémon in battle. It wears off if the Pokémon is withdrawn.",
+            "marts": [
+                "Veilstone Department Store 2F"
+            ]
         },
         "xspdef": {
             "name": "X Sp. Def",
-            "desc": "An item that raises the Sp. Def stat of a Pokémon in battle. It wears off if the Pokémon is withdrawn."
+            "desc": "An item that raises the Sp. Def stat of a Pokémon in battle. It wears off if the Pokémon is withdrawn.",
+            "marts": [
+                "Veilstone Department Store 2F"
+            ]
         },
-        "pokdoll": {
+        "pokedoll": {
             "name": "Poké Doll",
             "desc": "A doll that attracts Pokémon. Use it to flee from any battle with a wild Pokémon.",
             "ground_locations": [
@@ -128052,6 +128446,9 @@ var overrides = {
             ],
             "hidden_ground_locations": [
                 "galactichq"
+            ],
+            "marts": [
+                "Veilstone Department Store 1F"
             ]
         },
         "fluffytail": {
@@ -128297,7 +128694,27 @@ var overrides = {
         },
         "superrepel": {
             "name": "Super Repel",
-            "desc": "An item that prevents weak wild Pokémon from appearing for 200 steps after its use."
+            "desc": "An item that prevents weak wild Pokémon from appearing for 200 steps after its use.",
+            "marts": [
+                "Jubilife City (3 badges)",
+                "Canalave City (3 badges)",
+                "Oreburgh City (3 badges)",
+                "Eterna City (3 badges)",
+                "Hearthome City (3 badges)",
+                "Pastoria City (3 badges)",
+                "Sunyshore City (3 badges)",
+                "Snowpoint City (3 badges)",
+                "Pokémon League (3 badges)",
+                "Fight Area (3 badges)",
+                "Celestica Ruins Mart Dispenser (3 badges)",
+                "Sandgem Town (3 badges)",
+                "Floaroma Town (3 badges)",
+                "Solaceon Town (3 badges)",
+                "Celestic Town (3 badges)",
+                "Survival Area (3 badges)",
+                "Resort Area (3 badges)",
+                "Veilstone Department Store 1F"
+            ]
         },
         "maxrepel": {
             "name": "Max Repel",
@@ -128317,6 +128734,26 @@ var overrides = {
                 "route227",
                 "route228",
                 "greatmarsh"
+            ],
+            "marts": [
+                "Jubilife City (5 badges)",
+                "Canalave City (5 badges)",
+                "Oreburgh City (5 badges)",
+                "Eterna City (5 badges)",
+                "Hearthome City (5 badges)",
+                "Pastoria City (5 badges)",
+                "Sunyshore City (5 badges)",
+                "Snowpoint City (5 badges)",
+                "Pokémon League (5 badges)",
+                "Fight Area (5 badges)",
+                "Celestica Ruins Mart Dispenser (5 badges)",
+                "Sandgem Town (5 badges)",
+                "Floaroma Town (5 badges)",
+                "Solaceon Town (5 badges)",
+                "Celestic Town (5 badges)",
+                "Survival Area (5 badges)",
+                "Resort Area (5 badges)",
+                "Veilstone Department Store 1F"
             ]
         },
         "escaperope": {
@@ -128326,6 +128763,26 @@ var overrides = {
                 "mtcoronet",
                 "starkmountain",
                 "waywardcave"
+            ],
+            "marts": [
+                "Jubilife City (1 badge)",
+                "Canalave City (1 badge)",
+                "Oreburgh City (1 badge)",
+                "Eterna City (1 badge)",
+                "Hearthome City (1 badge)",
+                "Pastoria City (1 badge)",
+                "Sunyshore City (1 badge)",
+                "Snowpoint City (1 badge)",
+                "Pokémon League (1 badge)",
+                "Fight Area (1 badge)",
+                "Celestica Ruins Mart Dispenser (1 badge)",
+                "Sandgem Town (1 badge)",
+                "Floaroma Town (1 badge)",
+                "Solaceon Town (1 badge)",
+                "Celestic Town (1 badge)",
+                "Survival Area (1 badge)",
+                "Resort Area (1 badge)",
+                "Veilstone Department Store 1F"
             ]
         },
         "repel": {
@@ -128333,6 +128790,26 @@ var overrides = {
             "desc": "An item that prevents weak wild Pokémon from appearing for 100 steps after its use.",
             "ground_locations": [
                 "route203"
+            ],
+            "marts": [
+                "Jubilife City (1 badge)",
+                "Canalave City (1 badge)",
+                "Oreburgh City (1 badge)",
+                "Eterna City (1 badge)",
+                "Hearthome City (1 badge)",
+                "Pastoria City (1 badge)",
+                "Sunyshore City (1 badge)",
+                "Snowpoint City (1 badge)",
+                "Pokémon League (1 badge)",
+                "Fight Area (1 badge)",
+                "Celestica Ruins Mart Dispenser (1 badge)",
+                "Sandgem Town (1 badge)",
+                "Floaroma Town (1 badge)",
+                "Solaceon Town (1 badge)",
+                "Celestic Town (1 badge)",
+                "Survival Area (1 badge)",
+                "Resort Area (1 badge)",
+                "Veilstone Department Store 1F"
             ]
         },
         "sunstone": {
@@ -128351,6 +128828,9 @@ var overrides = {
             ],
             "wilds": [
                 "SUNKERN"
+            ],
+            "marts": [
+                "Veilstone Department Store vending machine"
             ]
         },
         "moonstone": {
@@ -128364,6 +128844,9 @@ var overrides = {
             ],
             "hidden_ground_locations": [
                 "coronethighlands"
+            ],
+            "marts": [
+                "Veilstone Department Store vending machine"
             ]
         },
         "firestone": {
@@ -128383,6 +128866,9 @@ var overrides = {
                     "location": "eternacity",
                     "orientation": 0
                 }
+            ],
+            "marts": [
+                "Veilstone Department Store vending machine"
             ]
         },
         "thunderstone": {
@@ -128396,6 +128882,9 @@ var overrides = {
             "hidden_ground_locations": [
                 "resortarea",
                 "solaceonruins"
+            ],
+            "marts": [
+                "Veilstone Department Store vending machine"
             ]
         },
         "waterstone": {
@@ -128416,6 +128905,9 @@ var overrides = {
                     "location": "eternacity",
                     "orientation": 0
                 }
+            ],
+            "marts": [
+                "Veilstone Department Store vending machine"
             ]
         },
         "leafstone": {
@@ -128437,6 +128929,9 @@ var overrides = {
                     "location": "eternacity",
                     "orientation": 0
                 }
+            ],
+            "marts": [
+                "Veilstone Department Store vending machine"
             ]
         },
         "tinymushroom": {
@@ -128529,7 +129024,8 @@ var overrides = {
                 "route202",
                 "route205",
                 "route209",
-                "route217"
+                "route217",
+                "turnbackcave"
             ],
             "hidden_ground_locations": [
                 "jubilifecity",
@@ -128542,13 +129038,6 @@ var overrides = {
                 "route205",
                 "route209",
                 "route217"
-            ],
-            "npcs": [
-                {
-                    "spriteID": 85,
-                    "location": "turnbackcave",
-                    "orientation": 0
-                }
             ]
         },
         "starpiece": {
@@ -128711,19 +129200,31 @@ var overrides = {
         },
         "growthmulch": {
             "name": "Growth Mulch",
-            "desc": "A plant fertilizer spread on soft soil. It speeds up the growth of Berries. However, it also dries the soil faster."
+            "desc": "A plant fertilizer spread on soft soil. It speeds up the growth of Berries. However, it also dries the soil faster.",
+            "marts": [
+                "Berry Masters house on Route 208"
+            ]
         },
         "dampmulch": {
             "name": "Damp Mulch",
-            "desc": "A plant fertilizer spread on soft soil. It slows the growth of Berries and causes the soil to dry slower."
+            "desc": "A plant fertilizer spread on soft soil. It slows the growth of Berries and causes the soil to dry slower.",
+            "marts": [
+                "Berry Masters house on Route 208"
+            ]
         },
         "stablemulch": {
             "name": "Stable Mulch",
-            "desc": "A plant fertilizer spread on soft soil. It extends the time ripened Berries remain on their plants before falling."
+            "desc": "A plant fertilizer spread on soft soil. It extends the time ripened Berries remain on their plants before falling.",
+            "marts": [
+                "Berry Masters house on Route 208"
+            ]
         },
         "gooeymulch": {
             "name": "Gooey Mulch",
-            "desc": "A plant fertilizer spread on soft soil. It ups the number of times new plants grow where mature plants withered."
+            "desc": "A plant fertilizer spread on soft soil. It ups the number of times new plants grow where mature plants withered.",
+            "marts": [
+                "Berry Masters house on Route 208"
+            ]
         },
         "rootfossil": {
             "name": "Root Fossil",
@@ -128806,14 +129307,8 @@ var overrides = {
             "name": "Rare Bone",
             "desc": "A bone that is extremely valuable for Pokémon archaeology. It can be sold for a high price to shops.",
             "ground_locations": [
-                "theunderground"
-            ],
-            "npcs": [
-                {
-                    "spriteID": 85,
-                    "location": "turnbackcave",
-                    "orientation": 0
-                }
+                "theunderground",
+                "turnbackcave"
             ]
         },
         "shinystone": {
@@ -128824,11 +129319,17 @@ var overrides = {
             ],
             "hidden_ground_locations": [
                 "clamberclawcliffs"
+            ],
+            "marts": [
+                "Veilstone Department Store vending machine"
             ]
         },
         "duskstone": {
             "name": "Dusk Stone",
-            "desc": "A peculiar stone that makes certain species of Pokémon evolve. It is as dark as dark can be."
+            "desc": "A peculiar stone that makes certain species of Pokémon evolve. It is as dark as dark can be.",
+            "marts": [
+                "Veilstone Department Store vending machine"
+            ]
         },
         "dawnstone": {
             "name": "Dawn Stone",
@@ -128839,6 +129340,9 @@ var overrides = {
             ],
             "hidden_ground_locations": [
                 "route212"
+            ],
+            "marts": [
+                "Veilstone Department Store vending machine"
             ]
         },
         "ovalstone": {
@@ -128870,23 +129374,38 @@ var overrides = {
         },
         "grassmail": {
             "name": "Grass Mail",
-            "desc": "Stationery featuring a print of a refreshingly green field. Let a Pokémon hold it for delivery."
+            "desc": "Stationery featuring a print of a refreshingly green field. Let a Pokémon hold it for delivery.",
+            "marts": [
+                "Veilstone Department Store 1F"
+            ]
         },
         "flamemail": {
             "name": "Flame Mail",
-            "desc": "Stationery featuring a print of flames in blazing red. Let a Pokémon hold it for delivery."
+            "desc": "Stationery featuring a print of flames in blazing red. Let a Pokémon hold it for delivery.",
+            "marts": [
+                "Veilstone Department Store 1F"
+            ]
         },
         "bubblemail": {
             "name": "Bubble Mail",
-            "desc": "Stationery featuring a print of a blue world underwater. Let a Pokémon hold it for delivery."
+            "desc": "Stationery featuring a print of a blue world underwater. Let a Pokémon hold it for delivery.",
+            "marts": [
+                "Veilstone Department Store 1F"
+            ]
         },
         "bloommail": {
             "name": "Bloom Mail",
-            "desc": "Stationery featuring a print of pretty floral patterns. Let a Pokémon hold it for delivery."
+            "desc": "Stationery featuring a print of pretty floral patterns. Let a Pokémon hold it for delivery.",
+            "marts": [
+                "Floaroma Town"
+            ]
         },
         "tunnelmail": {
             "name": "Tunnel Mail",
-            "desc": "Stationery featuring a print of a dimly lit coal mine. Let a Pokémon hold it for delivery."
+            "desc": "Stationery featuring a print of a dimly lit coal mine. Let a Pokémon hold it for delivery.",
+            "marts": [
+                "Oreburgh City"
+            ]
         },
         "steelmail": {
             "name": "Steel Mail",
@@ -128894,19 +129413,37 @@ var overrides = {
         },
         "heartmail": {
             "name": "Heart Mail",
-            "desc": "Stationery featuring a print of giant heart patterns. Let a Pokémon hold it for delivery."
+            "desc": "Stationery featuring a print of giant heart patterns. Let a Pokémon hold it for delivery.",
+            "marts": [
+                "Hearthome City"
+            ]
         },
         "snowmail": {
             "name": "Snow Mail",
-            "desc": "Stationery featuring a print of a chilly, snow-covered world. Let a Pokémon hold it for delivery."
+            "desc": "Stationery featuring a print of a chilly, snow-covered world. Let a Pokémon hold it for delivery.",
+            "marts": [
+                "Snowpoint City"
+            ]
         },
         "spacemail": {
             "name": "Space Mail",
-            "desc": "Stationery featuring a print depicting the huge expanse of space. Let a Pokémon hold it for delivery."
+            "desc": "Stationery featuring a print depicting the huge expanse of space. Let a Pokémon hold it for delivery.",
+            "marts": [
+                "Veilstone Department Store 1F"
+            ]
         },
         "airmail": {
             "name": "Air Mail",
-            "desc": "Stationery featuring a print of colorful letter sets. Let a Pokémon hold it for delivery."
+            "desc": "Stationery featuring a print of colorful letter sets. Let a Pokémon hold it for delivery.",
+            "marts": [
+                "Jubilife City",
+                "Canalave City",
+                "Eterna City",
+                "Pastoria City",
+                "Sunyshore City",
+                "Solaceon Town",
+                "Celestic Town"
+            ]
         },
         "mosaicmail": {
             "name": "Mosaic Mail",
@@ -129085,6 +129622,11 @@ var overrides = {
                     "spriteID": 19,
                     "location": "route217",
                     "orientation": 0
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
             ]
         },
@@ -129111,6 +129653,11 @@ var overrides = {
                     "spriteID": 19,
                     "location": "route217",
                     "orientation": 0
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
             ]
         },
@@ -129125,6 +129672,11 @@ var overrides = {
                 {
                     "spriteID": null,
                     "location": "jubilifecity",
+                    "orientation": 0
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
                     "orientation": 0
                 }
             ]
@@ -129150,6 +129702,11 @@ var overrides = {
                     "spriteID": 19,
                     "location": "route217",
                     "orientation": 0
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
             ]
         },
@@ -129166,7 +129723,15 @@ var overrides = {
                     "spriteID": 19,
                     "location": "route217",
                     "orientation": 0
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
+            ],
+            "marts": [
+                "Veilstone Department Store B1F"
             ]
         },
         "wikiberry": {
@@ -129182,7 +129747,15 @@ var overrides = {
                     "spriteID": 19,
                     "location": "route217",
                     "orientation": 0
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
+            ],
+            "marts": [
+                "Veilstone Department Store B1F"
             ]
         },
         "magoberry": {
@@ -129198,7 +129771,15 @@ var overrides = {
                     "spriteID": 19,
                     "location": "route217",
                     "orientation": 0
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
+            ],
+            "marts": [
+                "Veilstone Department Store B1F"
             ]
         },
         "aguavberry": {
@@ -129214,7 +129795,15 @@ var overrides = {
                     "spriteID": 19,
                     "location": "route217",
                     "orientation": 0
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
+            ],
+            "marts": [
+                "Veilstone Department Store B1F"
             ]
         },
         "iapapaberry": {
@@ -129230,7 +129819,15 @@ var overrides = {
                     "spriteID": 19,
                     "location": "route217",
                     "orientation": 0
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
+            ],
+            "marts": [
+                "Veilstone Department Store B1F"
             ]
         },
         "razzberry": {
@@ -129241,6 +129838,11 @@ var overrides = {
                     "spriteID": 372,
                     "location": "flowershop",
                     "orientation": 1
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
             ]
         },
@@ -129252,6 +129854,11 @@ var overrides = {
                     "spriteID": 372,
                     "location": "flowershop",
                     "orientation": 1
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
             ]
         },
@@ -129263,6 +129870,11 @@ var overrides = {
                     "spriteID": 372,
                     "location": "flowershop",
                     "orientation": 1
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
             ]
         },
@@ -129274,6 +129886,11 @@ var overrides = {
                     "spriteID": 372,
                     "location": "flowershop",
                     "orientation": 1
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
             ]
         },
@@ -129285,6 +129902,11 @@ var overrides = {
                     "spriteID": 372,
                     "location": "flowershop",
                     "orientation": 1
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
             ]
         },
@@ -129296,6 +129918,11 @@ var overrides = {
                     "spriteID": 372,
                     "location": "flowershop",
                     "orientation": 1
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
             ]
         },
@@ -129307,6 +129934,11 @@ var overrides = {
                     "spriteID": 372,
                     "location": "flowershop",
                     "orientation": 1
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
             ]
         },
@@ -129318,6 +129950,11 @@ var overrides = {
                     "spriteID": 372,
                     "location": "flowershop",
                     "orientation": 1
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
             ]
         },
@@ -129329,6 +129966,11 @@ var overrides = {
                     "spriteID": 372,
                     "location": "flowershop",
                     "orientation": 1
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
             ]
         },
@@ -129340,6 +129982,11 @@ var overrides = {
                     "spriteID": 372,
                     "location": "flowershop",
                     "orientation": 1
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
             ]
         },
@@ -129351,6 +129998,11 @@ var overrides = {
                     "spriteID": 372,
                     "location": "flowershop",
                     "orientation": 1
+                },
+                {
+                    "spriteID": null,
+                    "location": "palpark",
+                    "orientation": 0
                 }
             ]
         },
@@ -130628,7 +131280,6 @@ var overrides = {
             "name": "Reaper Cloth",
             "desc": "A cloth imbued with horrifyingly strong spiritual energy. It is loved by a certain Pokémon.",
             "ground_locations": [
-                "acuitylakefront",
                 "turnbackcave"
             ]
         },
@@ -130755,19 +131406,31 @@ var overrides = {
             "desc": "A howling blizzard is summoned to strike the foe. It may also freeze the target solid.",
             "ground_locations": [
                 "lakeacuity"
+            ],
+            "marts": [
+                "Veilstone Department Store 3F"
             ]
         },
         "tm15": {
             "name": "TM15",
-            "desc": "An attack that can be used only if the user is asleep. The harsh noise may also make the foe flinch."
+            "desc": "An attack that can be used only if the user is asleep. The harsh noise may also make the foe flinch.",
+            "marts": [
+                "Veilstone Department Store 3F"
+            ]
         },
         "tm16": {
             "name": "TM16",
-            "desc": "A wondrous wall of light is put up to suppress damage from special attacks for five turns."
+            "desc": "A wondrous wall of light is put up to suppress damage from special attacks for five turns.",
+            "marts": [
+                "Veilstone Department Store 3F"
+            ]
         },
         "tm17": {
             "name": "TM17",
-            "desc": "The user launches a head-first tackle at the foe. Effective in Super Contests."
+            "desc": "The user launches a head-first tackle at the foe. Effective in Super Contests.",
+            "marts": [
+                "Veilstone Department Store 3F"
+            ]
         },
         "tm18": {
             "name": "TM18",
@@ -130786,6 +131449,9 @@ var overrides = {
             "desc": "The user creates a protective field that prevents status problems like poison, paralysis, burn, and sleep.",
             "ground_locations": [
                 "oldchateau"
+            ],
+            "marts": [
+                "Veilstone Department Store 3F"
             ]
         },
         "tm21": {
@@ -130800,6 +131466,9 @@ var overrides = {
             "desc": "A two-turn attack. The user gathers light, then blasts a bundled beam on the second turn.",
             "ground_locations": [
                 "valleywindworks"
+            ],
+            "marts": [
+                "Veilstone Department Store 3F"
             ]
         },
         "tm23": {
@@ -130829,6 +131498,9 @@ var overrides = {
             "ground_locations": [
                 "lakevalor",
                 "route223"
+            ],
+            "marts": [
+                "Veilstone Department Store 3F"
             ]
         },
         "tm26": {
@@ -130887,7 +131559,10 @@ var overrides = {
         },
         "tm33": {
             "name": "TM33",
-            "desc": "A wondrous wall of light is put up to suppress damage from physical attacks for five turns."
+            "desc": "A wondrous wall of light is put up to suppress damage from physical attacks for five turns.",
+            "marts": [
+                "Veilstone Department Store 3F"
+            ]
         },
         "tm34": {
             "name": "TM34",
@@ -130921,6 +131596,9 @@ var overrides = {
             "desc": "The foe is attacked with an intense blast of all-consuming fire. It may also leave the target with a burn.",
             "ground_locations": [
                 "lakeverity"
+            ],
+            "marts": [
+                "Veilstone Department Store 3F"
             ]
         },
         "tm39": {
@@ -131042,7 +131720,10 @@ var overrides = {
         },
         "tm52": {
             "name": "TM52",
-            "desc": "The user attacks at full power. It may also lower the foe’s Sp. Def stat if it hits."
+            "desc": "The user attacks at full power. It may also lower the foe’s Sp. Def stat if it hits.",
+            "marts": [
+                "Veilstone Department Store 3F"
+            ]
         },
         "tm53": {
             "name": "TM53",
@@ -131053,7 +131734,10 @@ var overrides = {
         },
         "tm54": {
             "name": "TM54",
-            "desc": "A restrained attack that prevents the foe from fainting. The target is left with at least 1 HP."
+            "desc": "A restrained attack that prevents the foe from fainting. The target is left with at least 1 HP.",
+            "marts": [
+                "Veilstone Department Store 3F"
+            ]
         },
         "tm55": {
             "name": "TM55",
@@ -131179,6 +131863,9 @@ var overrides = {
             "desc": "The user flashes a light that cuts the foe’s accuracy. It can also be used to illuminate caves.",
             "ground_locations": [
                 "oreburghgate"
+            ],
+            "marts": [
+                "Veilstone Department Store 3F"
             ]
         },
         "tm71": {
@@ -131273,7 +131960,10 @@ var overrides = {
         },
         "tm83": {
             "name": "TM83",
-            "desc": "The user draws power from the Berry it is holding to attack. The Berry determines its type and power."
+            "desc": "The user draws power from the Berry it is holding to attack. The Berry determines its type and power.",
+            "marts": [
+                "Veilstone Department Store 3F"
+            ]
         },
         "tm84": {
             "name": "TM84",
@@ -131441,7 +132131,7 @@ var overrides = {
             "name": "Rule Book",
             "desc": "It lists the rules for holding battles. For linked battles, you may choose which set of rules you wish to use."
         },
-        "pokradar": {
+        "pokeradar": {
             "name": "Poké Radar",
             "desc": "A tool that can search out Pokémon that are hiding in grass. Its battery is recharged as you walk.",
             "npcs": [
@@ -131511,11 +132201,6 @@ var overrides = {
             "name": "Works Key",
             "desc": "A large key for operating the doors of the Valley Windworks in the canyon. It was held by a Team Galactic Grunt.",
             "npcs": [
-                {
-                    "spriteID": 85,
-                    "location": "floaromameadow",
-                    "orientation": 1
-                },
                 {
                     "spriteID": null,
                     "location": "floaromameadow",
