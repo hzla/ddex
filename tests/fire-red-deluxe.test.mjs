@@ -50,6 +50,12 @@ for (const [slug, count, moveCount] of [["frd", 405, 354], ["frdnormal", 393, 35
       assert.deepEqual(dex.poks["Pidgeot-Mega"].abs, ["Limber"]);
       assert.deepEqual(dex.poks["Pinsir-Mega"].bs, { hp: 75, at: 155, df: 120, sp: 105, sa: 65, sd: 90 });
       assert.deepEqual(dex.poks["Pinsir-Mega"].abs, ["Hyper Cutter"]);
+      assert.equal(dex.poks.Mewtwo.bs.sa, 154);
+      assert.equal(dex.poks["Mewtwo-Mega-Y"].bs.sa, 194);
+      assert.equal(dex.poks["Sandy Shocks"].bs.at, 121);
+      for (const name of ["Nidoran-F", "Nidoran-M"]) {
+        assert.deepEqual(dex.poks[name].items, [null, "Moon Stone", null]);
+      }
       assert.ok(!dex.poks["PIDGEOT-M"]);
       assert.ok(!dex.poks["PINSIR-M"]);
       assert.deepEqual(dex.poks.Ditto.learnset_info.learnset, [[1, "Pound"], [25, "Recover"], [40, "Transform"]]);

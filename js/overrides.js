@@ -2351,7 +2351,7 @@ async function loadRequestedGameOverrides(gameName) {
   if (!sourceGameName) return false;
   const versionQuery = {
     badem: "?v=1.0.8.3-full",
-    frd: "?v=20261106",
+    frd: "?v=20261201",
     platinumkaizo: `?v=${PLATINUM_KAIZO_OVERRIDE_VERSION}`,
     sterlingsilver: "?v=1.1.8",
     wishywashywhite2redux: "?v=20261114",
