@@ -115,6 +115,13 @@ If you are done developing your romhack and want to permanently host your Calc/D
 - Cascade White 
 - Blinding White
 
+### Refreshing Pokemon Null
+
+Run `node scripts/sync-pokemon-null-dex.mjs` to refresh the bundled Pokemon
+Null Dex and search index from [NullDex](https://nulldex.pokemon0null.workers.dev/).
+The sync keeps Ddex's existing encounter links, wild held items, tutor
+locations, and other details not published by NullDex. Run `npm test` before
+committing the generated files.
 
 
 

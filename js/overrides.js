@@ -75,6 +75,8 @@ var params = new URLSearchParams(window.location.search);
 var gameParam = params.get("game");
 const PLATINUM_KAIZO_OVERRIDE_VERSION = "pk-pumpkin-items2";
 const PLATINUM_KAIZO_CACHE_VERSION_KEY = "ddexPlatinumKaizoOverrideVersion";
+const POKEMON_NULL_OVERRIDE_VERSION = "nulldex-20261201";
+const POKEMON_NULL_CACHE_VERSION_KEY = "ddexPokemonNullOverrideVersion";
 var GAME_SOURCE_ALIASES = {
   "platinumreduxhc": "platinumredux",
   "sterlingsilver117": "sterlingsilver",
@@ -232,6 +234,9 @@ async function applyGameOverridesFromCache() {
     if (sourceGameKey === "platinumkaizo" &&
         localStorage.getItem(PLATINUM_KAIZO_CACHE_VERSION_KEY) !== PLATINUM_KAIZO_OVERRIDE_VERSION &&
         await loadRequestedGameOverrides(gameKey)) return true;
+    if (sourceGameKey === "pokemonnull" &&
+        localStorage.getItem(POKEMON_NULL_CACHE_VERSION_KEY) !== POKEMON_NULL_OVERRIDE_VERSION &&
+        await loadRequestedGameOverrides(gameKey)) return true;
     let parsedOverrides = JSON.parse(localStorage.overrides || "null");
     if (!parsedOverrides) return false;
     restoreCachedHideEffectIds();
@@ -245,6 +250,8 @@ async function applyGameOverridesFromCache() {
     setGameDexTitle(gameKey || sourceGameKey);
     if (sourceGameKey === "platinumkaizo") {
       await loadGameSearchIndex(sourceGameKey, `?v=${PLATINUM_KAIZO_OVERRIDE_VERSION}`);
+    } else if (sourceGameKey === "pokemonnull") {
+      await loadGameSearchIndex(sourceGameKey, `?v=${POKEMON_NULL_OVERRIDE_VERSION}`);
     } else if (sourceGameKey === "platinumkaizonightmare") {
       await loadGameSearchIndex(sourceGameKey, "");
     }
@@ -2353,6 +2360,7 @@ async function loadRequestedGameOverrides(gameName) {
     badem: "?v=1.0.8.3-full",
     frd: "?v=20261201",
     platinumkaizo: `?v=${PLATINUM_KAIZO_OVERRIDE_VERSION}`,
+    pokemonnull: `?v=${POKEMON_NULL_OVERRIDE_VERSION}`,
     sterlingsilver: "?v=1.1.8",
     wishywashywhite2redux: "?v=20261114",
   }[sourceGameName] || "";
@@ -2378,6 +2386,8 @@ async function loadRequestedGameOverrides(gameName) {
   localStorage.game = sourceGameName;
   if (sourceGameName === "platinumkaizo") {
     localStorage.setItem(PLATINUM_KAIZO_CACHE_VERSION_KEY, PLATINUM_KAIZO_OVERRIDE_VERSION);
+  } else if (sourceGameName === "pokemonnull") {
+    localStorage.setItem(POKEMON_NULL_CACHE_VERSION_KEY, POKEMON_NULL_OVERRIDE_VERSION);
   }
   console.log("Stored override data in cache");
 
@@ -2834,8 +2844,9 @@ function overrideMonData(monOverrides) {
 		BattlePokedex[speciesId].abilities[0] = monData.abs[0]
 		BattlePokedex[speciesId].abilities[1] = monData.abs[1]
 		BattlePokedex[speciesId].abilities["H"] = monData.abs[2]
+		if (monData.specialAbility) BattlePokedex[speciesId].abilities["S"] = monData.specialAbility
 		BattlePokedex[speciesId].wildItems = monData.items
-		BattlePokedex[speciesId].tier = "obtainable"
+		BattlePokedex[speciesId].tier = monData.tier || "obtainable"
 		if (
 			typeof monData.catchRate != "undefined" &&
 			monData.catchRate !== null &&
@@ -2919,6 +2930,8 @@ function overrideMonData(monOverrides) {
 			"evoLevel",
 			"evoType",
 			"evoCondition",
+			"evoItem",
+			"evoMap",
 			"baseSpecies",
 			"baseForme",
 			"forme",
