@@ -43,7 +43,13 @@
     this.$el.on("click", ".filter", function (e) {
       e.preventDefault();
       self.removeFilter(e);
-      if (self.$inputEl) self.$inputEl.focus();
+      if (self.$inputEl && self.$inputEl[0]) {
+        try {
+          self.$inputEl[0].focus({ preventScroll: true });
+        } catch (error) {
+          self.$inputEl.focus();
+        }
+      }
     });
     this.$el.on("click", ".sortcol", function (e) {
       e.preventDefault();

@@ -1,3 +1,16 @@
+// Focuses the search field without scrolling to it. The field is sticky at the top of the sidebar, and a plain
+// focus() scrolls the sidebar to the field's place in the list (its top); Safari does so after any scroll position
+// put back afterwards, so a click on the gap between two rows sent the list back up.
+function focusSearchboxInPlace($searchbox) {
+  var input = $searchbox && $searchbox[0];
+  if (!input) return;
+  try {
+    input.focus({ preventScroll: true });
+  } catch (error) {
+    input.focus();
+  }
+}
+
 var PokedexSearchPanel = Panels.Panel.extend({
   minWidth: 639,
   maxWidth: 10000,
@@ -300,7 +313,7 @@ var PokedexSearchPanel = Panels.Panel.extend({
   removeFilter: function (e) {
     this.search.removeFilter(e);
     this.updateFilters();
-    this.$searchbox.focus();
+    focusSearchboxInPlace(this.$searchbox);
   },
   updateFilters: function () {
     // this.search.externalFilter = true;
@@ -511,8 +524,8 @@ var PokedexSearchPanel = Panels.Panel.extend({
     }
     if (!this.$searchbox || !this.$searchbox.length) return;
     var scrollLoc = this.$el.scrollTop();
-    this.$searchbox.focus();
-    this.$el.scrollTop(scrollLoc);
+    focusSearchboxInPlace(this.$searchbox);
+    if (this.$el.scrollTop() !== scrollLoc) this.$el.scrollTop(scrollLoc);
   },
   clickResult: function (e) {
     if (this.search.addFilter(e.currentTarget)) {
@@ -534,7 +547,7 @@ var PokedexSearchPanel = Panels.Panel.extend({
       window.DDEX_NUZLOCKE_BOX.toggleLocationMissed(locationId);
     }
     if (this.$searchbox && this.$searchbox.length) {
-      this.$searchbox.focus();
+      focusSearchboxInPlace(this.$searchbox);
     }
   },
   downloadCalcData: function (e) {
