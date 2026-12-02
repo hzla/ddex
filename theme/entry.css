@@ -25,6 +25,11 @@
   .ddex-fixed-layout .ddex-detail-shell:has(> .ddex-detail-secondary-empty) {
     grid-template-columns: minmax(0, 1fr);
   }
+  /* Pokémon page: the info and stats column stays narrow (340px keeps the stats table's min/max
+     columns), and the learnset gets the rest, so its moves have room for their notes. */
+  .ddex-fixed-layout .ddex-detail-shell[data-pk-tab]:not(:has(> .ddex-detail-secondary-empty)) {
+    grid-template-columns: minmax(340px, 0.72fr) minmax(0, 1.28fr);
+  }
 }
 
 /* Location pages stay one column at every width, so encounter tables get the full width and

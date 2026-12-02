@@ -79,6 +79,13 @@ var PokedexSearchPanel = Panels.Panel.extend({
 
 
     buf += `<h1 id="dex-title"><a href="/" data-target="replace">Pok&eacute;dex</a></h1>`;
+    // Settings (interface look); the panel itself is built by ddex-ui.js. It sits beside the
+    // title rather than inside it because setDexTitle() replaces the title's contents.
+    buf +=
+      '<button type="button" class="ddex-settings-button" aria-label="Settings" title="Settings" aria-haspopup="dialog" aria-expanded="false" aria-controls="ddex-settings">' +
+      '<svg viewBox="0 0 14 14" width="14" height="14" aria-hidden="true" focusable="false" shape-rendering="crispEdges">' +
+      '<path fill="currentColor" d="M6 0h2v1H6zM6 1h2v1H6zM2 2h2v1H2zM5 2h4v1H5zM10 2h2v1H10zM2 3h10v1H2zM3 4h8v1H3zM2 5h3v1H2zM9 5h3v1H9zM0 6h5v1H0zM9 6h5v1H9zM0 7h5v1H0zM9 7h5v1H9zM2 8h3v1H2zM9 8h3v1H9zM3 9h8v1H3zM2 10h10v1H2zM2 11h2v1H2zM5 11h4v1H5zM10 11h2v1H10zM6 12h2v1H6zM6 13h2v1H6z"/>' +
+      "</svg></button>";
 
     buf += '<ul class="tabbar centered" style="margin-bottom: 7px"><li><button class="button nav-first' + (fragment === '' ? ' cur' : '') + '" value="">Search</button></li>';
     buf += '<li><button class="button' + (fragment === 'pokemon/' ? ' cur' : '') + '" value="pokemon/">Mons</button></li>';
@@ -487,6 +494,8 @@ var PokedexSearchPanel = Panels.Panel.extend({
     }
   },
   click: function (e) {
+    // The settings gear opens its own panel (ddex-ui.js); don't move focus to the search box.
+    if ($(e.target).closest(".ddex-settings-button").length) return;
     if (
       e.target.tagName === "BUTTON" &&
       $(e.target).closest(".tabbar").length

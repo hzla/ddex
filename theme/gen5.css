@@ -1,6 +1,6 @@
 /* Gen 5 interface: the dex in the same style as the calc's Unova UI.
    Everything here is scoped to html.gen5ui, which the head script sets unless
-   ?gen5ui=0 or the saved choice (More > Gen 5 interface) turns it off.
+   ?gen5ui=0 or the saved choice (Settings, the gear in the sidebar's title bar) turns it off.
    Assets live in theme/gen5/; paths are written from /assets/ so they work both
    from the built chunk and from theme/ in development. */
 
@@ -570,29 +570,11 @@ html.gen5ui .utilichart li > a.ddex-row-move :is(.movenamecol, .shortmovenamecol
   color: var(--g5-bag);
 }
 
-/* "Only" or "−N" at the right end of a learnset move's button: a level-up move its evolutions don't learn, or
-   learn N levels later. The name keeps the middle of the button: the padding is the same on both sides. */
-html.gen5ui .utilichart li > a.ddex-row-move .shortmovenamecol.ddex-has-move-badge {
-  padding: 0 64px;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-html.gen5ui .utilichart li > a.ddex-row-move .ddex-move-badge {
-  position: absolute;
-  top: 50%;
-  right: 24px;
-  min-width: 28px;
-  height: 16px;
-  padding: 0 4px;
-  box-sizing: border-box;
-  transform: translateY(-50%);
-  border: 1px solid #585858;
-  background: var(--g5-bag);
-  color: #282828;
-  font: 700 11px/14px var(--g5-font);
-  text-align: center;
-  text-shadow: none;
+/* Learnset note beside the button ("Exclusive!", "3 Lvls early"), in the same yellow as the
+   highlighted move name it explains. Its column comes from rows.css. */
+html.gen5ui .utilichart li > a.ddex-row-move .ddex-move-note {
+  color: var(--g5-bag);
+  font: 600 12px/18px var(--g5-font);
 }
 
 /* Group headings in lists and on entry pages: the calc's slanted band */

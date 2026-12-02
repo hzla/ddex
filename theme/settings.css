@@ -1,0 +1,204 @@
+/* Settings: the gear in the sidebar's title bar and the panel it opens (ddex-ui.js).
+   Classic look first; the Gen 5 look restyles both under html.gen5ui. */
+
+/* The search form is position: sticky, so the gear is placed against it. */
+.ddex-sidebar-panel form.pokedex > .ddex-settings-button {
+  position: absolute;
+  top: 6px;
+  right: 0;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #767676;
+  border-radius: 6px;
+  background: transparent;
+  color: #e6e6e6;
+  cursor: pointer;
+}
+.ddex-sidebar-panel form.pokedex > .ddex-settings-button:hover,
+.ddex-sidebar-panel form.pokedex > .ddex-settings-button[aria-expanded="true"] {
+  border-color: #b38cff;
+  background: #3a3a3a;
+}
+.ddex-settings-button svg {
+  display: block;
+  width: 14px;
+  height: 14px;
+}
+/* The centred title keeps clear of the gear on both sides. */
+html:not(.gen5ui).ddex-fixed-layout .ddex-sidebar-panel .pokedex h1#dex-title {
+  padding-right: 40px;
+  padding-left: 40px;
+}
+/* At 1040px and under the classic sidebar hides its title, so the gear sits beside the
+   search field instead (beside nothing on a page without one). */
+@media (max-width: 1040px) {
+  html:not(.gen5ui).ddex-fixed-layout .ddex-sidebar-panel form.pokedex {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 8px;
+  }
+  html:not(.gen5ui).ddex-fixed-layout .ddex-sidebar-panel form.pokedex > * {
+    grid-column: 1 / -1;
+  }
+  html:not(.gen5ui).ddex-fixed-layout .ddex-sidebar-panel form.pokedex > .tabbar {
+    grid-row: 1;
+  }
+  html:not(.gen5ui).ddex-fixed-layout .ddex-sidebar-panel form.pokedex > .searchboxwrapper {
+    grid-row: 2;
+    grid-column: 1;
+  }
+  html:not(.gen5ui).ddex-fixed-layout .ddex-sidebar-panel form.pokedex > .ddex-settings-button {
+    position: static;
+    grid-row: 2;
+    grid-column: 2;
+    align-self: start;
+    width: 40px;
+    height: 40px;
+  }
+}
+
+.ddex-settings {
+  position: fixed;
+  z-index: 1000;
+  width: 260px;
+  box-sizing: border-box;
+  padding: 14px 16px 16px;
+  border: 1px solid #767676;
+  border-radius: 8px;
+  background: #2f2f2f;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  color: #e6e6e6;
+  font-size: 13px;
+}
+.ddex-settings[hidden] {
+  display: none;
+}
+.ddex-settings-title {
+  margin: 0 0 12px;
+  font-size: 15px;
+  font-weight: 700;
+}
+.ddex-settings-field {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.ddex-settings-field legend {
+  margin: 0 0 6px;
+  padding: 0;
+  color: #bbb;
+  font-size: 12px;
+}
+/* Two options side by side; the radio itself is hidden and its label is the button. */
+.ddex-settings-choice {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.ddex-settings-choice label {
+  position: relative;
+  display: block;
+  cursor: pointer;
+}
+.ddex-settings-choice input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.ddex-settings-choice span {
+  display: block;
+  padding: 7px 8px;
+  border: 1px solid #767676;
+  border-radius: 6px;
+  text-align: center;
+}
+.ddex-settings-choice label:hover span {
+  background: #3a3a3a;
+}
+.ddex-settings-choice input:checked + span {
+  border-color: #b38cff;
+  background: #4a3d66;
+  color: #fff;
+  font-weight: 700;
+}
+.ddex-settings-choice input:focus-visible + span {
+  outline: 2px solid #b38cff;
+  outline-offset: 2px;
+}
+.ddex-settings-note {
+  margin: 10px 0 0;
+  color: #bbb;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* ---------- Gen 5 look ---------- */
+/* Left of the title bar's hatching (40px, inset 12px from the bar's right edge). A transparent
+   border on the hatching reserves the gear's place, so a long title wraps before reaching it. */
+html.gen5ui .ddex-sidebar-panel form.pokedex > h1#dex-title::after {
+  box-sizing: content-box;
+  border-left: 38px solid transparent;
+  background-clip: padding-box;
+  background-origin: padding-box;
+}
+html.gen5ui .ddex-sidebar-panel form.pokedex > .ddex-settings-button {
+  top: 4px;
+  right: 62px;
+  width: 28px;
+  height: 28px;
+  border: 2px solid transparent;
+  border-radius: 0;
+  color: var(--g5-text);
+}
+html.gen5ui .ddex-sidebar-panel form.pokedex > .ddex-settings-button:hover {
+  border-color: var(--g5-menu-edge);
+  background: var(--g5-black);
+}
+html.gen5ui .ddex-sidebar-panel form.pokedex > .ddex-settings-button[aria-expanded="true"] {
+  border-color: var(--g5-menu-on-edge);
+  background: var(--g5-menu-on);
+}
+
+html.gen5ui .ddex-settings {
+  width: 272px;
+  padding: 0 12px 14px;
+  border: 2px solid var(--g5-text);
+  border-radius: 0;
+  background: var(--g5-panel);
+  box-shadow: 4px 4px 0 var(--g5-black);
+  color: var(--g5-text);
+  font: 400 13px/1.4 var(--g5-font);
+}
+html.gen5ui .ddex-settings-title {
+  margin: 0 -12px 12px;
+  padding: 8px 12px;
+  border-bottom: 2px solid var(--g5-text);
+  background: var(--g5-black);
+  font: 600 14px/1.25 var(--g5-font);
+}
+html.gen5ui .ddex-settings-field legend,
+html.gen5ui .ddex-settings-note {
+  color: var(--g5-label);
+}
+html.gen5ui .ddex-settings-choice span {
+  padding: 6px 8px;
+  border: 2px solid var(--g5-menu-edge);
+  border-radius: 0;
+  background: var(--g5-menu);
+}
+html.gen5ui .ddex-settings-choice label:hover span {
+  background: var(--g5-raised);
+}
+html.gen5ui .ddex-settings-choice input:checked + span {
+  border-color: var(--g5-menu-on-edge);
+  background: var(--g5-menu-on);
+  color: var(--g5-text);
+  font-weight: 600;
+}
+html.gen5ui .ddex-settings-choice input:focus-visible + span {
+  outline-color: var(--g5-text);
+}

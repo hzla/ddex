@@ -253,6 +253,51 @@
   }
 }
 
+/* ---------- A Pokémon's learnset ----------
+   Descriptions are never shown here. The note column ("Exclusive!", "12 Lvls early") follows
+   the move name, whose width is capped so the note sits right beside it; the note column takes
+   the spare width, so the numbers stay at the right end. Under 480px there's no room beside
+   the name, so a row with a note puts it on a second line under the name. */
+.utilichart.ddex-pokemon-move-list li > a.ddex-row-move .movedesccol,
+.utilichart.ddex-pokemon-move-list .ddex-sortrow-move .descsortcol {
+  display: none;
+}
+.utilichart li > a.ddex-row-move .ddex-move-note {
+  grid-area: nt;
+  color: #b38cff;
+  font-size: 12px;
+  font-weight: 700;
+}
+.utilichart.ddex-pokemon-move-list :is(a.ddex-row-move.ddex-row-tag, .ddex-sortrow-move.ddex-sortrow-tag) {
+  grid-template-columns: 34px minmax(140px, 1fr) var(--dx-ty) 34px 4ch 4ch 3ch;
+  grid-template-areas: "tg nm ty ct pw ac pp";
+  column-gap: 6px;
+}
+.utilichart.ddex-pokemon-move-list a.ddex-row-move.ddex-row-tag:has(.ddex-move-note) {
+  grid-template-areas: "tg nm ty ct pw ac pp" "tg nt nt nt nt nt nt";
+}
+.utilichart.ddex-pokemon-move-list a.ddex-row-move.ddex-row-tag .ddex-move-note {
+  padding-left: 2px;
+}
+@container dxlist (min-width: 480px) {
+  .utilichart.ddex-pokemon-move-list :is(a.ddex-row-move.ddex-row-tag, .ddex-sortrow-move.ddex-sortrow-tag),
+  .utilichart.ddex-pokemon-move-list a.ddex-row-move.ddex-row-tag:has(.ddex-move-note) {
+    grid-template-columns: 34px minmax(150px, 240px) minmax(13ch, 1fr) var(--dx-ty) 34px 4ch 4ch 3ch;
+    grid-template-areas: "tg nm nt ty ct pw ac pp";
+    column-gap: 8px;
+  }
+}
+@container dxlist (max-width: 359.98px) {
+  .utilichart.ddex-pokemon-move-list :is(a.ddex-row-move.ddex-row-tag, .ddex-sortrow-move.ddex-sortrow-tag) {
+    grid-template-columns: 30px minmax(80px, 1fr) var(--dx-ty) 4ch 4ch 3ch;
+    grid-template-areas: "tg nm ty pw ac pp";
+    column-gap: 5px;
+  }
+  .utilichart.ddex-pokemon-move-list a.ddex-row-move.ddex-row-tag:has(.ddex-move-note) {
+    grid-template-areas: "tg nm ty pw ac pp" "tg nt nt nt nt nt";
+  }
+}
+
 /* ---------- Encounter rows (location pages) ----------
    Wide (700+): one line. Medium (480–699): abilities beside the four moves.
    Narrow: types and abilities on line 2, the moves on lines 3–4. */

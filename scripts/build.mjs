@@ -148,8 +148,27 @@ function renderIndexHtml(manifest, runtimeConfig) {
     <link rel="stylesheet" href="https://play.pokemonshowdown.com/style/font-awesome.css" />
     <link rel="stylesheet" href="${manifest.app}" />
     <script>
-      /* The dex always uses the Gen 5 interface (the old layout is retired). */
-      document.documentElement.classList.add("gen5ui");
+      (function () {
+        /* Interface: Gen 5 unless switched to Classic in Settings. ?gen5ui=1|0 (saved unless embedded) wins, then the saved choice. */
+        try {
+          var params = new URLSearchParams(window.location.search || "");
+          var explicit = params.get("gen5ui");
+          var saved = null;
+          try { saved = localStorage.getItem("gen5ui"); } catch (error) {}
+          var embeddedValue = params.get("embedded");
+          var embedded = params.has("embedded") && !/^(?:0|false|off|no)$/i.test(String(embeddedValue || "").trim());
+          if (explicit === "1" || explicit === "0") {
+            saved = explicit;
+            /* The calc's embedded dex follows the calc's look without changing the saved choice. */
+            if (!embedded) {
+              try { localStorage.setItem("gen5ui", explicit); } catch (error) {}
+            }
+          }
+          if (saved !== "0") document.documentElement.classList.add("gen5ui");
+        } catch (error) {
+          document.documentElement.classList.add("gen5ui");
+        }
+      })();
     </script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-26211653-3"></script>
     <script>

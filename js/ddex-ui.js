@@ -1,4 +1,7 @@
 /* Interface helpers:
+   - Settings (the gear in the sidebar's title bar): Gen 5 or Classic interface, saved in
+     localStorage "gen5ui". Both looks share the row and entry layout (rows.css, entry.css);
+     only the skin (gen5.css, scoped under html.gen5ui) changes.
    - single-pane mode under 720px: the list keeps its scroll position while an entry
      is open, entries open at the top, and the entry's back button names the list. */
 ;(function () {
@@ -11,7 +14,130 @@
     return !!(window.matchMedia && window.matchMedia(SINGLE_PANE_QUERY).matches);
   }
 
+  /* ---------- Interface: Gen 5 or Classic ---------- */
+  function isGen5On() {
+    return document.documentElement.classList.contains("gen5ui");
+  }
+
+  function setGen5(on) {
+    document.documentElement.classList.toggle("gen5ui", !!on);
+    try {
+      localStorage.setItem("gen5ui", on ? "1" : "0");
+    } catch (error) {}
+    syncSettings();
+    followButton();
+  }
+
+  /* ---------- Settings panel ---------- */
+  var SETTINGS_ID = "ddex-settings";
+  var settingsButton = null;
+
+  function settingsPanel() {
+    return document.getElementById(SETTINGS_ID);
+  }
+
+  function renderSettingsPanel() {
+    var panel = document.createElement("div");
+    panel.id = SETTINGS_ID;
+    panel.className = "ddex-settings";
+    panel.setAttribute("role", "dialog");
+    panel.setAttribute("aria-label", "Settings");
+    panel.hidden = true;
+    panel.innerHTML =
+      '<h2 class="ddex-settings-title">Settings</h2>' +
+      '<fieldset class="ddex-settings-field">' +
+      "<legend>Interface</legend>" +
+      '<div class="ddex-settings-choice">' +
+      '<label><input type="radio" name="ddex-interface" value="gen5" /><span>Gen 5</span></label>' +
+      '<label><input type="radio" name="ddex-interface" value="classic" /><span>Classic</span></label>' +
+      "</div>" +
+      "</fieldset>" +
+      '<p class="ddex-settings-note">Gen 5 matches the calc’s Unova look. Your choice is saved in this browser.</p>';
+    panel.addEventListener("change", function (event) {
+      var input = event.target;
+      if (input && input.name === "ddex-interface") setGen5(input.value === "gen5");
+    });
+    document.body.appendChild(panel);
+    return panel;
+  }
+
+  function syncSettings() {
+    var panel = settingsPanel();
+    if (!panel) return;
+    var value = isGen5On() ? "gen5" : "classic";
+    var inputs = panel.querySelectorAll('input[name="ddex-interface"]');
+    for (var i = 0; i < inputs.length; i++) inputs[i].checked = inputs[i].value === value;
+  }
+
+  function placeSettings(panel, button) {
+    var box = button.getBoundingClientRect();
+    var width = panel.offsetWidth;
+    var left = Math.min(box.right - width, window.innerWidth - width - 8);
+    panel.style.left = Math.max(8, left) + "px";
+    panel.style.top = box.bottom + 6 + "px";
+  }
+
+  function openSettings(button) {
+    var panel = settingsPanel() || renderSettingsPanel();
+    settingsButton = button;
+    syncSettings();
+    panel.hidden = false;
+    placeSettings(panel, button);
+    button.setAttribute("aria-expanded", "true");
+    var checked = panel.querySelector("input:checked");
+    if (checked) checked.focus({ preventScroll: true });
+  }
+
+  function closeSettings(returnFocus) {
+    var panel = settingsPanel();
+    if (!panel || panel.hidden) return;
+    panel.hidden = true;
+    if (settingsButton) {
+      settingsButton.setAttribute("aria-expanded", "false");
+      if (returnFocus && document.body.contains(settingsButton)) settingsButton.focus({ preventScroll: true });
+    }
+    settingsButton = null;
+  }
+
+  // Capture phase: the panels' link handlers stop propagation, and a click on a link should
+  // still close the settings.
+  document.addEventListener(
+    "click",
+    function (event) {
+      var target = event.target && event.target.closest ? event.target : null;
+      if (!target) return;
+      var button = target.closest(".ddex-settings-button");
+      if (button) {
+        event.preventDefault();
+        var panel = settingsPanel();
+        if (panel && !panel.hidden && settingsButton === button) closeSettings(false);
+        else openSettings(button);
+        return;
+      }
+      if (!target.closest("#" + SETTINGS_ID)) closeSettings(false);
+    },
+    true,
+  );
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") closeSettings(true);
+  });
+  /* The panel is fixed under the gear: it follows the gear when the page scrolls or resizes
+     (switching looks can move it), and closes if the sidebar re-renders without it. */
+  function followButton() {
+    var panel = settingsPanel();
+    if (!panel || panel.hidden || !settingsButton) return;
+    if (!document.body.contains(settingsButton)) {
+      closeSettings(false);
+      return;
+    }
+    placeSettings(panel, settingsButton);
+  }
+  window.addEventListener("resize", followButton);
+  document.addEventListener("scroll", followButton, true);
+
   window.DDEX_UI = {
+    isGen5On: isGen5On,
+    setGen5: setGen5,
     isSinglePane: isSinglePane,
   };
 

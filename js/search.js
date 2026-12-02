@@ -1403,17 +1403,15 @@
     var name = move.name;
     if (name.substr(0, 12) === "Hidden Power") name = "Hidden Power";
     if (options && options.boldName) name = "<strong>" + name + "</strong>";
-    if (options && options.badge) {
+    buf += '<span class="col shortmovenamecol">' + name + "</span> ";
+    // Learnset note ("Exclusive!", "3 Lvls early"): its own cell, beside the name.
+    if (options && options.note) {
       buf +=
-        '<span class="col shortmovenamecol ddex-has-move-badge">' +
-        name +
-        '<span class="ddex-move-badge" title="' +
-        BattleLog.escapeHTML(options.badgeTitle || "") +
+        '<span class="col ddex-move-note" title="' +
+        BattleLog.escapeHTML(options.noteTitle || "") +
         '">' +
-        BattleLog.escapeHTML(options.badge) +
-        "</span></span> ";
-    } else {
-      buf += '<span class="col shortmovenamecol">' + name + "</span> ";
+        BattleLog.escapeHTML(options.note) +
+        "</span> ";
     }
 
     // error

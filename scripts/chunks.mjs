@@ -55,6 +55,7 @@ export const styleChunks = {
     "theme/pokedex.css",
     "theme/rows.css",
     "theme/entry.css",
+    "theme/settings.css",
     "theme/gen5.css",
   ],
   embedded: [
