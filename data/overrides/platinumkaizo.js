@@ -12694,10 +12694,6 @@ var overrides = {
                         "Double-Edge"
                     ],
                     [
-                        1,
-                        "Whirlpool"
-                    ],
-                    [
                         3,
                         "Swift"
                     ],
@@ -12736,6 +12732,10 @@ var overrides = {
                     [
                         33,
                         "Drill Run"
+                    ],
+                    [
+                        34,
+                        "Whirlpool"
                     ],
                     [
                         41,
@@ -19997,10 +19997,6 @@ var overrides = {
                         "Aqua Tail"
                     ],
                     [
-                        57,
-                        "Roar"
-                    ],
-                    [
                         71,
                         "Ice Beam"
                     ],
@@ -20281,6 +20277,10 @@ var overrides = {
                     [
                         36,
                         "Fire Fang"
+                    ],
+                    [
+                        40,
+                        "Fire Spin"
                     ],
                     [
                         43,
@@ -29557,6 +29557,10 @@ var overrides = {
                         "Toxic"
                     ],
                     [
+                        37,
+                        "Sand Tomb"
+                    ],
+                    [
                         40,
                         "Poison Jab"
                     ],
@@ -36385,6 +36389,10 @@ var overrides = {
                     [
                         35,
                         "Double-Edge"
+                    ],
+                    [
+                        37,
+                        "Stomp"
                     ],
                     [
                         41,
@@ -47086,7 +47094,7 @@ var overrides = {
                         "Hyper Voice"
                     ],
                     [
-                        42,
+                        38,
                         "Discharge"
                     ],
                     [
@@ -47240,7 +47248,7 @@ var overrides = {
                         "Hyper Voice"
                     ],
                     [
-                        42,
+                        38,
                         "Discharge"
                     ],
                     [
@@ -59446,12 +59454,12 @@ var overrides = {
                         "Ice Punch"
                     ],
                     [
-                        84,
-                        "Fake Out"
+                        80,
+                        "Mach Punch"
                     ],
                     [
-                        99,
-                        "Mach Punch"
+                        84,
+                        "Fake Out"
                     ]
                 ],
                 "tms": [
@@ -71340,11 +71348,11 @@ var overrides = {
                 "learnset": [
                     [
                         1,
-                        "Copycat"
+                        "Gravity"
                     ],
                     [
                         1,
-                        "Ice Fang"
+                        "Copycat"
                     ],
                     [
                         21,
@@ -88921,7 +88929,7 @@ var overrides = {
                     },
                     {
                         "s": "SANDSHREW",
-                        "mn": 8
+                        "mn": 7
                     },
                     {
                         "s": "PHANPY",
@@ -88929,7 +88937,7 @@ var overrides = {
                     },
                     {
                         "s": "MACHOP",
-                        "mn": 8
+                        "mn": 7
                     }
                 ]
             },
@@ -123305,7 +123313,7 @@ var overrides = {
             "num": 165,
             "e_id": 95,
             "e_chance": 0,
-            "desc": "It enables the user to learn a move used by the foe. Once used, the move Sketch disappears."
+            "desc": "The user sketches the foe’s stance. Will fail if used in heavy weather conditions."
         },
         "Triple Kick": {
             "t": "Fighting",

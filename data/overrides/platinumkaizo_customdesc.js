@@ -1,7 +1,7 @@
 var customOverrides = {
   // Use normalized names/ids as keys, for example: thunderpunch, levitate, leftovers.
   moveDescs: {
-    sketch: "Copies the target's moves and Ability. Certain weather conditions and Gravity can make it fail.",
+    sketch: "Copies the target's moves and Ability like Transform. Fails in weather other than fog, or while Gravity is active.",
   },
   abilityDescs: {
   },

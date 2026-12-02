@@ -53,6 +53,31 @@ test("Nightmare uses the pre-Pumpkin overrides and search index", () => {
   assert.ok(nightmare.customOverrides);
 });
 
+test("Pumpkin Patch 1.2.1 JAK7 updates level-up moves, Sketch text, and Oreburgh Gate 1F", () => {
+  const { encs, moves, poks } = scope.overrides;
+  const learns = (species, level, move) =>
+    poks[species].learnset_info.learnset.some(([l, m]) => level === l && move === m);
+  for (const [species, level, move] of [
+    ["DEWGONG", 34, "Whirlpool"], ["FLAREON", 40, "Fire Spin"],
+    ["QUAGSIRE", 37, "Sand Tomb"], ["MILTANK", 37, "Stomp"],
+    ["PLUSLE", 38, "Discharge"], ["MINUN", 38, "Discharge"],
+    ["MONFERNO", 80, "Mach Punch"], ["GLACEON", 1, "Gravity"],
+  ]) assert.ok(learns(species, level, move), `${species}: ${move} at ${level}`);
+  for (const [species, level, move] of [
+    ["DEWGONG", 1, "Whirlpool"], ["VAPOREON", 57, "Roar"],
+    ["PLUSLE", 42, "Discharge"], ["MINUN", 42, "Discharge"],
+    ["MONFERNO", 99, "Mach Punch"], ["GLACEON", 1, "Ice Fang"],
+  ]) assert.ok(!learns(species, level, move), `${species}: no ${move} at ${level}`);
+  assert.ok(learns("VAPOREON", 8, "Roar"));
+  const slots = encs.oreburghgate.grass.encs;
+  assert.equal(slots[9].s, "SANDSHREW");
+  assert.equal(slots[9].mn, 7);
+  assert.equal(slots[11].s, "MACHOP");
+  assert.equal(slots[11].mn, 7);
+  assert.match(moves.Sketch.desc, /heavy weather/);
+  assert.match(scope.customOverrides.moveDescs.sketch, /weather other than fog.*Gravity/);
+});
+
 test("Pumpkin item locations reflect the moved and removed pickups", () => {
   const { items } = scope.overrides;
   const { itemLocations } = scope.customOverrides;
