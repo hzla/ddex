@@ -85,6 +85,7 @@ var GAME_SOURCE_ALIASES = {
 };
 var game = normalizeGameSourceKey(gameParam) || (isRomOverrideActive() ? null : normalizeGameSourceKey(localStorage.game));
 var gameTitles = {
+  "absolutesoulsilver": "Absolute SoulSilver: The End",
   "photonicsun": "Photonic Sun Rebalanced",
 	"vintagewhiteplus": "Vintage White+",
 	"blazeblack2redux": "Blaze Black/Volt White 2 Redux",
@@ -177,7 +178,7 @@ function maybeApplyRomFamilyFromTitle(title) {
   if (normalized === "renegade platinum" || normalized === "platinum redux" ||
       normalized === "platinum kaizo" || normalized === "platinum kaizo nightmare") {
     localStorage.romFamily = "Plat";
-  } else if (normalized === "sterling silver") {
+  } else if (normalized === "sterling silver" || normalized === "absolute soulsilver: the end") {
     localStorage.romFamily = "HGSS";
   }
 }

@@ -908,7 +908,7 @@ const BACKUP_ITEM_NAME_REPLACEMENTS_LOWER = Object.keys(BACKUP_ITEM_NAME_REPLACE
   return acc;
 }, {});
 
-function normalizeBackupMoveName(value) {
+export function normalizeBackupMoveName(value) {
   const text = String(value || "").trim();
   if (!text) return "";
   if (Object.prototype.hasOwnProperty.call(BACKUP_MOVE_NAME_REPLACEMENTS, text)) {
@@ -4621,13 +4621,13 @@ function buildOverridesAndSearchIndex(data, options) {
       });
 }
 
-export async function buildOverridesFromRom(arrayBuffer, { log } = {}) {
+export async function buildOverridesFromRom(arrayBuffer, { log, textOverrides, hgssLayout } = {}) {
   const u8 = new Uint8Array(arrayBuffer);
   const editor = new RomBrowser(u8);
   const header = editor.readHeader();
   const titleRaw = new TextDecoder("ascii").decode(u8.subarray(0x00, 0x0C));
   const romTitle = titleRaw.replace(/\0/g, "").trim() || header.romId;
-  const data = await collectDspreData(editor, { log: log || (() => {}) });
+  const data = await collectDspreData(editor, { log: log || (() => {}), textOverrides, hgssLayout });
   const built = await buildOverridesAndSearchIndex(data, { log });
   const includes = data.includes || null;
   const backupData = built.backupData
@@ -6676,7 +6676,7 @@ function buildScriptText(script, ctx, fileId) {
   return lines.join("\n");
 }
 
-async function collectDspreData(editor, { log }) {
+async function collectDspreData(editor, { log, textOverrides, hgssLayout }) {
   log("Reading ROM header...");
   const header = await editor.readHeader();
   const romId = header.romId;
@@ -6701,6 +6701,7 @@ async function collectDspreData(editor, { log }) {
   }
   const family = game.family;
   const version = game.version;
+  const layout = family === "HGSS" ? hgssLayout : null;
   log(`ROM ID: ${romId} (${version})`);
 
   log("Loading ARM9...");
@@ -6738,6 +6739,7 @@ async function collectDspreData(editor, { log }) {
     }
   }
   const readTextBank = async (bankId) => {
+    if (textOverrides && Object.hasOwn(textOverrides, bankId)) return textOverrides[bankId].slice();
     const { subfileBuffer } = await editor.getNarcSubfile(textNarc.handle, bankId);
     return parseTextBank(new Uint8Array(subfileBuffer));
   };
@@ -7013,7 +7015,7 @@ async function collectDspreData(editor, { log }) {
   await editor.closeNarc(moveNarc.handle);
 
   log("Reading machine moves...");
-  const machineOffset = family === "Plat" ? 0xF0BFC : 0x1000CC;
+  const machineOffset = family === "Plat" ? 0xF0BFC : layout?.machineOffset ?? 0x1000CC;
   const machineMoves = readU16List(arm9, machineOffset, 100, log);
   const machineMoveNames = machineMoves.map((id) => moveNames[id] ?? `UNK_${id}`);
 
@@ -7573,7 +7575,7 @@ async function collectDspreData(editor, { log }) {
       mapnameLength = 16 * 1024;
     }
     const headerCount = Math.floor(mapnameLength / 16);
-    const headerTableOffset = family === "Plat" ? 0xE601C : 0xF6BE0;
+    const headerTableOffset = family === "Plat" ? 0xE601C : layout?.headerTableOffset ?? 0xF6BE0;
     for (let i = 0; i < headerCount; i += 1) {
       const offset = headerTableOffset + i * 24;
       if (offset + 24 > arm9.length) {
@@ -7612,10 +7614,11 @@ async function collectDspreData(editor, { log }) {
   }
 
   const genderTableFromText = await loadTrainerClassGenderTable(family, log);
-  const genderTableOffset = family === "Plat" ? 0xF0714 : 0xFFB90;
+  const genderTableOffset = family === "Plat" ? 0xF0714 : layout?.genderTableOffset ?? 0xFFB90;
   const genderTableLength = family === "Plat" ? 105 : 128;
   const genderTableArm9 = arm9.subarray(genderTableOffset, genderTableOffset + genderTableLength);
   const trainerClassGenderCode = (id) => {
+    if (layout?.genderTableOffset != null) return genderTableArm9[id] ?? 0;
     const fromText = genderTableFromText[id];
     if (fromText !== undefined) return fromText;
     return genderTableArm9[id] ?? 0;
@@ -7689,18 +7692,18 @@ async function collectDspreData(editor, { log }) {
         : (NATURES[dvNatureFromPid(pid)] || NATURES[0]);
       const firstAbility = personalEntries[mon.pokeId]?.firstAbility ?? 0;
       const secondAbility = personalEntries[mon.pokeId]?.secondAbility ?? firstAbility;
-      const lheaTraits = trainerPidMode === "LHEA_OLD" ? getLheaOldTrainerTraits({
+      const pidTraits = trainerPidMode === "LHEA_OLD" || layout?.deriveTrainerTraitsFromPid ? getLheaOldTrainerTraits({
         pid, speciesGenderRatio: baseGenderRatio, firstAbility, secondAbility,
       }) : null;
-      const setGender = lheaTraits ? lheaTraits.gender : deriveTrainerSetGenderCode({
+      const setGender = pidTraits ? pidTraits.gender : deriveTrainerSetGenderCode({
         speciesGenderRatio: baseGenderRatio,
         trainerGenderCode,
       });
       let abilityIndex = firstAbility;
       if (mon.customAbility != null && mon.customAbility !== 0) {
         abilityIndex = mon.customAbility;
-      } else if (lheaTraits) {
-        abilityIndex = lheaTraits.ability;
+      } else if (pidTraits) {
+        abilityIndex = pidTraits.ability;
       } else if (abilityOverride === 2) {
         abilityIndex = secondAbility;
       }
