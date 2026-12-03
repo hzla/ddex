@@ -127,7 +127,8 @@ committing the generated files.
 ### Refreshing Hardlove Gold
 
 Use the same `beta_hardlove` checkout and trainer list as the calculator. From
-the calculator repo, export the Dex JSON without rewriting its backup data:
+the calculator repo, export the Dex JSON without rewriting its backup data.
+This uses Python 3 to run Hardlove's own TM and tutor compatibility builder:
 
 ```sh
 node scripts/update_hardlove_from_source.cjs <hardlove-checkout> <trainer-list> --ddex /tmp/hardlove-dex.json
