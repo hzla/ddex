@@ -90,6 +90,7 @@ var gameTitles = {
   "absolutesoulsilver": "Absolute SoulSilver: The End",
   "hardlove": "Hardlove Gold",
   "photonicsun": "Photonic Sun Rebalanced",
+	"vintagewhite": "Vintage White",
 	"vintagewhiteplus": "Vintage White+",
 	"blazeblack2redux": "Blaze Black/Volt White 2 Redux",
 	"blindingwhite2": "Blinding White 2",
@@ -261,7 +262,7 @@ async function applyGameOverridesFromCache() {
       await loadGameSearchIndex(sourceGameKey, `?v=${POKEMON_NULL_OVERRIDE_VERSION}`);
     } else if (sourceGameKey === "hardlove") {
       await loadGameSearchIndex(sourceGameKey, `?v=${HARDLOVE_OVERRIDE_VERSION}`);
-    } else if (sourceGameKey === "platinumkaizonightmare") {
+    } else if (sourceGameKey === "platinumkaizonightmare" || sourceGameKey === "vintagewhite") {
       await loadGameSearchIndex(sourceGameKey, "");
     }
     console.log("Loaded game overrides from cache");
