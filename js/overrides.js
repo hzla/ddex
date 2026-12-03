@@ -86,6 +86,7 @@ var GAME_SOURCE_ALIASES = {
 var game = normalizeGameSourceKey(gameParam) || (isRomOverrideActive() ? null : normalizeGameSourceKey(localStorage.game));
 var gameTitles = {
   "absolutesoulsilver": "Absolute SoulSilver: The End",
+  "hardlove": "Hardlove Gold",
   "photonicsun": "Photonic Sun Rebalanced",
 	"vintagewhiteplus": "Vintage White+",
 	"blazeblack2redux": "Blaze Black/Volt White 2 Redux",
@@ -178,7 +179,7 @@ function maybeApplyRomFamilyFromTitle(title) {
   if (normalized === "renegade platinum" || normalized === "platinum redux" ||
       normalized === "platinum kaizo" || normalized === "platinum kaizo nightmare") {
     localStorage.romFamily = "Plat";
-  } else if (normalized === "sterling silver" || normalized === "absolute soulsilver: the end") {
+  } else if (normalized === "sterling silver" || normalized === "absolute soulsilver: the end" || normalized === "hardlove gold") {
     localStorage.romFamily = "HGSS";
   }
 }
@@ -2359,6 +2360,7 @@ async function loadRequestedGameOverrides(gameName) {
   if (!sourceGameName) return false;
   const versionQuery = {
     badem: "?v=1.0.8.3-full",
+    hardlove: "?v=4b577985",
     frd: "?v=20261201",
     platinumkaizo: `?v=${PLATINUM_KAIZO_OVERRIDE_VERSION}`,
     pokemonnull: `?v=${POKEMON_NULL_OVERRIDE_VERSION}`,

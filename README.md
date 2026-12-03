@@ -108,6 +108,7 @@ If you are done developing your romhack and want to permanently host your Calc/D
 - Blaze Black 2 Redux
 - Vintage White Plus
 - Sterling Silver
+- Hardlove Gold
 - Pokemon Null
 - Pokemon Unbound
 - Sacred Gold
@@ -122,6 +123,26 @@ Null Dex and search index from [NullDex](https://nulldex.pokemon0null.workers.de
 The sync keeps Ddex's existing encounter links, wild held items, tutor
 locations, and other details not published by NullDex. Run `npm test` before
 committing the generated files.
+
+### Refreshing Hardlove Gold
+
+Use the same `beta_hardlove` checkout and trainer list as the calculator. From
+the calculator repo, export the Dex JSON without rewriting its backup data:
+
+```sh
+node scripts/update_hardlove_from_source.cjs <hardlove-checkout> <trainer-list> --ddex /tmp/hardlove-dex.json
+```
+
+From ddex, install both the override and the search index:
+
+```sh
+node scripts/install-hardlove-dex.mjs /tmp/hardlove-dex.json
+node --test tests/hardlove.test.mjs
+```
+
+The export covers source species, moves, abilities, learnsets, evolutions, wild
+held items, standard wild encounter tables, and the starter gift. It does not
+export Headbutt, Safari Zone, or item pickup locations.
 
 
 
