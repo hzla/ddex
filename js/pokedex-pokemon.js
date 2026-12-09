@@ -860,9 +860,9 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
       else if (pokemon.genderRatio) {
         buf +=
           "" +
-          pokemon.genderRatio.M * 100 +
+          Math.round(pokemon.genderRatio.M * 10000) / 100 +
           "% male, " +
-          pokemon.genderRatio.F * 100 +
+          Math.round(pokemon.genderRatio.F * 10000) / 100 +
           "% female";
       } else {
         buf += "50% male, 50% female";

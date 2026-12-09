@@ -30444,6 +30444,7 @@ var overrides = {
         "UNOWN": {
             "name": "UNOWN",
             "num": 201,
+            "gender": "N",
             "types": [
                 "Psychic"
             ],
@@ -44921,6 +44922,10 @@ var overrides = {
         "AZURILL": {
             "name": "AZURILL",
             "num": 298,
+            "genderRatio": {
+                "M": 0.5,
+                "F": 0.5
+            },
             "types": [
                 "Normal"
             ],
@@ -62838,6 +62843,10 @@ var overrides = {
         "COMBEE": {
             "name": "COMBEE",
             "num": 415,
+            "genderRatio": {
+                "M": 0.19140625,
+                "F": 0.80859375
+            },
             "types": [
                 "Bug",
                 "Flying"
