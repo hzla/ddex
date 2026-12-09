@@ -54,10 +54,6 @@ Takes into account dupes to show updated encounter rates for nuzlockers
 
 ## Feature for Romhack Developers
 
-To regenerate the bundled Hardlove Gold overrides and search index, follow the
-[Hardlove Gold data refresh guide](https://github.com/hzla/Dynamic-Calc-Decomps/blob/decomp/scripts/hardlove-data-refresh.md)
-in the calculator repository.
-
 Load any Gen 3 Romhack by uploading the .gba file and .toml file from HexManiac Advance
 
 Load any Gen 4 Romhack by uploading the .nds file 
@@ -97,12 +93,6 @@ are included in a data-only ZIP; the dex uses its existing sprite assets.
 
 <img width="314" height="299" alt="Screenshot 2026-05-03 at 1 34 45 PM" src="https://github.com/user-attachments/assets/2d7aed5b-fa54-4eac-93fb-14ddba4aa697" />
 
-### Local Vercel Dev
-
-Use `npm run dev:vercel` instead of invoking `vercel dev` directly. The wrapper disables the Vercel CLI update notifier, which can crash with `spawn EBADF` after the local server starts on Vercel CLI 48.12.0.
-
-
-
 If you are done developing your romhack and want to permanently host your Calc/Dex data so that users can view it without having to upload a rom, contact hzla on discord.
 
 ### Current Permanently hosted romhack dexes:
@@ -119,35 +109,3 @@ If you are done developing your romhack and want to permanently host your Calc/D
 - Autumn Red
 - Cascade White 
 - Blinding White
-
-### Refreshing Pokemon Null
-
-Run `node scripts/sync-pokemon-null-dex.mjs` to refresh the bundled Pokemon
-Null Dex and search index from [NullDex](https://nulldex.pokemon0null.workers.dev/).
-The sync keeps Ddex's existing encounter links, wild held items, tutor
-locations, and other details not published by NullDex. Run `npm test` before
-committing the generated files.
-
-### Refreshing Hardlove Gold
-
-Use the same `beta_hardlove` checkout and trainer list as the calculator. From
-the calculator repo, export the Dex JSON without rewriting its backup data.
-This uses Python 3 to run Hardlove's own TM and tutor compatibility builder:
-
-```sh
-node scripts/update_hardlove_from_source.cjs <hardlove-checkout> <trainer-list> --ddex /tmp/hardlove-dex.json
-```
-
-From ddex, install both the override and the search index:
-
-```sh
-node scripts/install-hardlove-dex.mjs /tmp/hardlove-dex.json
-node --test tests/hardlove.test.mjs
-```
-
-The export covers source species, moves, abilities, learnsets, evolutions, wild
-held items, standard wild encounter tables, and the starter gift. It does not
-export Headbutt, Safari Zone, or item pickup locations.
-
-
-

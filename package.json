@@ -3,15 +3,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test tests/*.test.mjs",
-    "dev:vercel": "node scripts/vercel-dev.mjs",
     "build": "npm run build:vercel",
     "build:vercel": "DDEX_TARGET=vercel node scripts/build.mjs",
     "build:pages": "DDEX_TARGET=github-pages node scripts/build.mjs",
     "build:pages:root": "DDEX_TARGET=github-pages DDEX_BASE_PATH= node scripts/build.mjs",
     "build:pages:subpath": "test -n \"$DDEX_BASE_PATH\" && DDEX_TARGET=github-pages node scripts/build.mjs",
-    "build:unbound": "node scripts/generate-pokemonunbound.mjs",
-    "extract:platinum-redux": "node scripts/extract-platinum-redux.mjs",
     "deploy:pages": "bash scripts/deploy-pages.sh",
     "clean": "node -e \"import('node:fs/promises').then(({rm}) => Promise.all(['dist','dist-pages'].map((dir) => rm(dir, {recursive: true, force: true}))))\""
   }
