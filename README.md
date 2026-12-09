@@ -54,6 +54,10 @@ Takes into account dupes to show updated encounter rates for nuzlockers
 
 ## Feature for Romhack Developers
 
+To regenerate the bundled Hardlove Gold overrides and search index, follow the
+[Hardlove Gold data refresh guide](https://github.com/hzla/Dynamic-Calc-Decomps/blob/decomp/scripts/hardlove-data-refresh.md)
+in the calculator repository.
+
 Load any Gen 3 Romhack by uploading the .gba file and .toml file from HexManiac Advance
 
 Load any Gen 4 Romhack by uploading the .nds file 

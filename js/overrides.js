@@ -77,7 +77,7 @@ const PLATINUM_KAIZO_OVERRIDE_VERSION = "pk-pumpkin-121-jak7";
 const PLATINUM_KAIZO_CACHE_VERSION_KEY = "ddexPlatinumKaizoOverrideVersion";
 const POKEMON_NULL_OVERRIDE_VERSION = "nulldex-20261201";
 const POKEMON_NULL_CACHE_VERSION_KEY = "ddexPokemonNullOverrideVersion";
-const HARDLOVE_OVERRIDE_VERSION = "4b577985-compat";
+const HARDLOVE_OVERRIDE_VERSION = "dfccd29c";
 const HARDLOVE_CACHE_VERSION_KEY = "ddexHardloveOverrideVersion";
 var GAME_SOURCE_ALIASES = {
   "platinumreduxhc": "platinumredux",

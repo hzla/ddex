@@ -12,11 +12,15 @@ const data = JSON.parse(JSON.stringify(scope.overrides));
 const { BattleSearchIndex, BattleSearchIndexOffset } = scope.exports;
 
 test("Hardlove follows the same beta species, moves and forms as the calculator", () => {
-  assert.equal(data.sourceRevision, "4b577985ab075d816f2809e2424742162a20f5a7");
+  assert.equal(data.sourceRevision, "dfccd29cee84d4c78e0a7abad4e1f3ab03fda021");
   assert.equal(data.poks.Bulbasaur.bs.hp, 45);
   assert.equal(data.moves.Slash.bp, 80);
   assert.equal(data.moves["Meteor Assault"].bp, 170);
   assert.equal(data.moves["Sunsteel Strike"].flags.contact, false);
+  assert.equal(data.moves["Sleep Powder"].pp, 10);
+  assert.equal(data.moves.Soak.acc, true);
+  assert.deepEqual(data.poks["Linoone-Galar"].abs, ["Quick Feet", "Gluttony", "Quick Feet"]);
+  assert(data.poks.Lopunny.learnset_info.learnset.some(([level, move]) => level === 31 && move === "Return"));
   assert.equal(data.poks["Farfetch’d-Galar"].baseSpecies, "Farfetch’d");
   assert(data.poks.Raichu.otherFormes.includes("Raichu-Mega-Y"));
   assert.equal(data.poks["Walking Wake"].name, "Walking Wake");

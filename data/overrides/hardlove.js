@@ -13633,23 +13633,18 @@ var overrides = {
       },
       "prevo": "Magnemite",
       "evos": [
-        "Magnezone",
         "Magnezone"
       ],
       "evoMethods": [
-        "levelLocation",
         "useItem"
       ],
       "evoMethodIds": [
-        24,
         7
       ],
       "evoParams": [
-        "Magnetic field",
         "Metal Coat"
       ],
       "evoLevels": [
-        null,
         null
       ]
     },
@@ -36221,15 +36216,19 @@ var overrides = {
             "Reversal"
           ],
           [
-            1,
+            2,
             "Bubble"
           ],
           [
-            1,
+            2,
             "Poison Sting"
           ],
           [
-            5,
+            2,
+            "Leer"
+          ],
+          [
+            3,
             "Pin Missile"
           ],
           [
@@ -72151,7 +72150,7 @@ var overrides = {
             "Jump Kick"
           ],
           [
-            30,
+            31,
             "Return"
           ],
           [
@@ -171382,7 +171381,7 @@ var overrides = {
             "Jump Kick"
           ],
           [
-            30,
+            31,
             "Return"
           ],
           [
@@ -180290,8 +180289,8 @@ var overrides = {
       "catchRate": 255,
       "weightkg": 17.5,
       "abs": [
+        "Quick Feet",
         "Gluttony",
-        "-",
         "Quick Feet"
       ],
       "items": [
@@ -180431,8 +180430,8 @@ var overrides = {
       "catchRate": 90,
       "weightkg": 32.5,
       "abs": [
+        "Quick Feet",
         "Gluttony",
-        "-",
         "Quick Feet"
       ],
       "items": [
@@ -233276,7 +233275,7 @@ var overrides = {
       "t": "Grass",
       "bp": 0,
       "cat": "Status",
-      "pp": 15,
+      "pp": 10,
       "acc": 80,
       "prio": 0,
       "target": "normal",
@@ -239802,7 +239801,7 @@ var overrides = {
       "bp": 0,
       "cat": "Status",
       "pp": 20,
-      "acc": 100,
+      "acc": true,
       "prio": 0,
       "target": "normal",
       "desc": "The user shoots a torrent of water at the target and changes the target’s type to Water.",
@@ -262654,6 +262653,67 @@ var overrides = {
         ]
       }
     },
+    "safarizoneplaceholderunused": {
+      "name": "Safari Zone Placeholder Unused",
+      "surf": {
+        "encs": [
+          {
+            "s": "Goldeen",
+            "mn": 10,
+            "mx": 20
+          },
+          {
+            "s": "Goldeen",
+            "mn": 10,
+            "mx": 20
+          },
+          {
+            "s": "Goldeen",
+            "mn": 10,
+            "mx": 20
+          },
+          {
+            "s": "Goldeen",
+            "mn": 10,
+            "mx": 20
+          },
+          {
+            "s": "Goldeen",
+            "mn": 10,
+            "mx": 20
+          }
+        ]
+      },
+      "old_rod": {
+        "encs": [
+          {
+            "s": "Goldeen",
+            "mn": 10,
+            "mx": 20
+          },
+          {
+            "s": "Goldeen",
+            "mn": 10,
+            "mx": 20
+          },
+          {
+            "s": "Goldeen",
+            "mn": 10,
+            "mx": 20
+          },
+          {
+            "s": "Goldeen",
+            "mn": 10,
+            "mx": 20
+          },
+          {
+            "s": "Goldeen",
+            "mn": 10,
+            "mx": 20
+          }
+        ]
+      }
+    },
     "route19": {
       "name": "Route 19",
       "rock_smash": {
@@ -263805,5 +263865,5 @@ var overrides = {
       }
     }
   },
-  "sourceRevision": "4b577985ab075d816f2809e2424742162a20f5a7"
+  "sourceRevision": "dfccd29cee84d4c78e0a7abad4e1f3ab03fda021"
 };
