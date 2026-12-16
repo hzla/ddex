@@ -79,6 +79,8 @@ const POKEMON_NULL_OVERRIDE_VERSION = "nulldex-20261201";
 const POKEMON_NULL_CACHE_VERSION_KEY = "ddexPokemonNullOverrideVersion";
 const HARDLOVE_OVERRIDE_VERSION = "dfccd29c";
 const HARDLOVE_CACHE_VERSION_KEY = "ddexHardloveOverrideVersion";
+const FRD_OVERRIDE_VERSION = "hard-1.2.2-r2";
+const FRD_CACHE_VERSION_KEY = "ddexFrdOverrideVersion";
 var GAME_SOURCE_ALIASES = {
   "platinumreduxhc": "platinumredux",
   "sterlingsilver117": "sterlingsilver",
@@ -245,6 +247,9 @@ async function applyGameOverridesFromCache() {
     if (sourceGameKey === "hardlove" &&
         localStorage.getItem(HARDLOVE_CACHE_VERSION_KEY) !== HARDLOVE_OVERRIDE_VERSION &&
         await loadRequestedGameOverrides(gameKey)) return true;
+    if (sourceGameKey === "frd" &&
+        localStorage.getItem(FRD_CACHE_VERSION_KEY) !== FRD_OVERRIDE_VERSION &&
+        await loadRequestedGameOverrides(gameKey)) return true;
     let parsedOverrides = JSON.parse(localStorage.overrides || "null");
     if (!parsedOverrides) return false;
     restoreCachedHideEffectIds();
@@ -262,6 +267,8 @@ async function applyGameOverridesFromCache() {
       await loadGameSearchIndex(sourceGameKey, `?v=${POKEMON_NULL_OVERRIDE_VERSION}`);
     } else if (sourceGameKey === "hardlove") {
       await loadGameSearchIndex(sourceGameKey, `?v=${HARDLOVE_OVERRIDE_VERSION}`);
+    } else if (sourceGameKey === "frd") {
+      await loadGameSearchIndex(sourceGameKey, `?v=${FRD_OVERRIDE_VERSION}`);
     } else if (sourceGameKey === "platinumkaizonightmare" || sourceGameKey === "vintagewhite") {
       await loadGameSearchIndex(sourceGameKey, "");
     }
@@ -2369,7 +2376,7 @@ async function loadRequestedGameOverrides(gameName) {
   const versionQuery = {
     badem: "?v=1.0.8.3-full",
     hardlove: `?v=${HARDLOVE_OVERRIDE_VERSION}`,
-    frd: "?v=20261201",
+    frd: `?v=${FRD_OVERRIDE_VERSION}`,
     platinumkaizo: `?v=${PLATINUM_KAIZO_OVERRIDE_VERSION}`,
     pokemonnull: `?v=${POKEMON_NULL_OVERRIDE_VERSION}`,
     sterlingsilver: "?v=1.1.8",
@@ -2401,6 +2408,8 @@ async function loadRequestedGameOverrides(gameName) {
     localStorage.setItem(POKEMON_NULL_CACHE_VERSION_KEY, POKEMON_NULL_OVERRIDE_VERSION);
   } else if (sourceGameName === "hardlove") {
     localStorage.setItem(HARDLOVE_CACHE_VERSION_KEY, HARDLOVE_OVERRIDE_VERSION);
+  } else if (sourceGameName === "frd") {
+    localStorage.setItem(FRD_CACHE_VERSION_KEY, FRD_OVERRIDE_VERSION);
   }
   console.log("Stored override data in cache");
 
