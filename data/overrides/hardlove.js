@@ -4197,10 +4197,6 @@ var overrides = {
           ],
           [
             40,
-            "Torment"
-          ],
-          [
-            42,
             "Super Fang"
           ],
           [
@@ -4703,7 +4699,7 @@ var overrides = {
             "Drill Run"
           ],
           [
-            42,
+            40,
             "Super Fang"
           ],
           [
@@ -6989,10 +6985,6 @@ var overrides = {
             "Mega Drain"
           ],
           [
-            21,
-            "Spore"
-          ],
-          [
             24,
             "Giga Drain"
           ],
@@ -7098,10 +7090,10 @@ var overrides = {
         4
       ],
       "evoParams": [
-        22
+        20
       ],
       "evoLevels": [
-        22
+        20
       ]
     },
     "Parasect": {
@@ -7158,12 +7150,12 @@ var overrides = {
             "Mega Drain"
           ],
           [
-            21,
-            "Spore"
-          ],
-          [
             25,
             "Giga Drain"
+          ],
+          [
+            26,
+            "Spore"
           ],
           [
             29,
@@ -9358,6 +9350,10 @@ var overrides = {
         "learnset": [
           [
             1,
+            "Close Combat"
+          ],
+          [
+            1,
             "Play Rough"
           ],
           [
@@ -9399,6 +9395,10 @@ var overrides = {
           [
             35,
             "Extreme Speed"
+          ],
+          [
+            38,
+            "Flamethrower"
           ],
           [
             40,
@@ -11948,6 +11948,10 @@ var overrides = {
           [
             55,
             "Gunk Shot"
+          ],
+          [
+            61,
+            "Reflect Type"
           ]
         ],
         "tms": [
@@ -13145,7 +13149,7 @@ var overrides = {
           ],
           [
             1,
-            "Tackle"
+            "Body Press"
           ],
           [
             5,
@@ -13178,6 +13182,10 @@ var overrides = {
           [
             36,
             "Block"
+          ],
+          [
+            40,
+            "Psyshock"
           ],
           [
             43,
@@ -13237,7 +13245,6 @@ var overrides = {
           "Thunder Wave",
           "Foul Play",
           "Captivate",
-          "Tackle",
           "Sleep Talk",
           "Mud Shot",
           "Bulldoze",
@@ -15700,6 +15707,10 @@ var overrides = {
           [
             60,
             "Sludge Bomb"
+          ],
+          [
+            61,
+            "Reflect Type"
           ],
           [
             82,
@@ -23640,6 +23651,10 @@ var overrides = {
           [
             55,
             "Hydro Pump"
+          ],
+          [
+            61,
+            "Reflect Type"
           ],
           [
             66,
@@ -34174,6 +34189,10 @@ var overrides = {
             "Teleport"
           ],
           [
+            40,
+            "Psyshock"
+          ],
+          [
             43,
             "Power Gem"
           ],
@@ -37489,10 +37508,6 @@ var overrides = {
             "Ancient Power"
           ],
           [
-            25,
-            "Flame Burst"
-          ],
-          [
             29,
             "Rock Slide"
           ],
@@ -37658,12 +37673,8 @@ var overrides = {
             "Ancient Power"
           ],
           [
-            25,
-            "Flame Burst"
-          ],
-          [
             26,
-            "Recover"
+            "Flame Burst"
           ],
           [
             29,
@@ -37672,6 +37683,10 @@ var overrides = {
           [
             30,
             "Lava Plume"
+          ],
+          [
+            31,
+            "Recover"
           ],
           [
             40,
@@ -46112,20 +46127,24 @@ var overrides = {
             "Nature Power"
           ],
           [
-            35,
-            "Seed Bomb"
+            36,
+            "Giga Drain"
           ],
           [
             39,
             "Knock Off"
           ],
           [
-            43,
+            40,
             "Surf"
           ],
           [
-            47,
+            43,
             "Teeter Dance"
+          ],
+          [
+            47,
+            "Scald"
           ],
           [
             52,
@@ -46253,7 +46272,7 @@ var overrides = {
         "learnset": [
           [
             1,
-            "Astonish"
+            "Giga Drain"
           ],
           [
             3,
@@ -46296,12 +46315,16 @@ var overrides = {
             "Knock Off"
           ],
           [
-            45,
+            43,
             "Surf"
           ],
           [
-            48,
+            47,
             "Teeter Dance"
+          ],
+          [
+            48,
+            "Scald"
           ],
           [
             51,
@@ -46587,15 +46610,15 @@ var overrides = {
             "Foul Play"
           ],
           [
-            41,
+            40,
             "Extrasensory"
           ],
           [
-            48,
+            47,
             "Heat Wave"
           ],
           [
-            51,
+            50,
             "Throat Chop"
           ],
           [
@@ -46763,15 +46786,15 @@ var overrides = {
             "Foul Play"
           ],
           [
+            40,
+            "Sucker Punch"
+          ],
+          [
             44,
             "Energy Ball"
           ],
           [
-            47,
-            "Sucker Punch"
-          ],
-          [
-            49,
+            48,
             "Petal Dance"
           ],
           [
@@ -47912,6 +47935,10 @@ var overrides = {
           [
             1,
             "Healing Wish"
+          ],
+          [
+            1,
+            "Aura Sphere"
           ],
           [
             1,
@@ -50952,19 +50979,19 @@ var overrides = {
         "Probopass"
       ],
       "evoMethods": [
-        "levelLocation",
+        "level",
         "useItem"
       ],
       "evoMethodIds": [
-        24,
+        4,
         7
       ],
       "evoParams": [
-        "Magnetic field",
+        40,
         "Metal Coat"
       ],
       "evoLevels": [
-        null,
+        40,
         null
       ]
     },
@@ -52017,10 +52044,10 @@ var overrides = {
         4
       ],
       "evoParams": [
-        42
+        40
       ],
       "evoLevels": [
-        42
+        40
       ]
     },
     "Aggron": {
@@ -64462,6 +64489,10 @@ var overrides = {
             "Recover"
           ],
           [
+            72,
+            "Future Sight"
+          ],
+          [
             77,
             "Psychic"
           ],
@@ -64639,7 +64670,7 @@ var overrides = {
           ],
           [
             49,
-            "Zen Headbutt"
+            "Psyshock"
           ],
           [
             55,
@@ -64652,6 +64683,10 @@ var overrides = {
           [
             69,
             "Aura Sphere"
+          ],
+          [
+            72,
+            "Future Sight"
           ],
           [
             77,
@@ -66189,7 +66224,7 @@ var overrides = {
       "weightkg": 6.2,
       "abs": [
         "Blaze",
-        "-",
+        "Vital Spirit",
         "Iron Fist"
       ],
       "items": [
@@ -66365,7 +66400,7 @@ var overrides = {
       "weightkg": 22,
       "abs": [
         "Blaze",
-        "-",
+        "Vital Spirit",
         "Iron Fist"
       ],
       "items": [
@@ -66551,7 +66586,7 @@ var overrides = {
       "weightkg": 55,
       "abs": [
         "Blaze",
-        "-",
+        "Vital Spirit",
         "Iron Fist"
       ],
       "items": [
@@ -73095,15 +73130,19 @@ var overrides = {
           ],
           [
             11,
-            "Smokescreen"
-          ],
-          [
-            14,
             "Feint"
           ],
           [
+            14,
+            "Poison Tail"
+          ],
+          [
+            16,
+            "Snarl"
+          ],
+          [
             17,
-            "Slash"
+            "Bite"
           ],
           [
             20,
@@ -73273,15 +73312,19 @@ var overrides = {
           ],
           [
             11,
-            "Smokescreen"
-          ],
-          [
-            14,
             "Feint"
           ],
           [
+            14,
+            "Poison Tail"
+          ],
+          [
+            16,
+            "Snarl"
+          ],
+          [
             17,
-            "Slash"
+            "Bite"
           ],
           [
             20,
@@ -73304,12 +73347,16 @@ var overrides = {
             "Venoshock"
           ],
           [
-            38,
+            36,
             "Clear Smog"
           ],
           [
-            40,
+            38,
             "Flamethrower"
+          ],
+          [
+            40,
+            "Crunch"
           ],
           [
             48,
@@ -87516,11 +87563,11 @@ var overrides = {
             "Lovely Kiss"
           ],
           [
-            43,
+            40,
             "Psychic"
           ],
           [
-            48,
+            47,
             "Moonblast"
           ],
           [
@@ -89369,10 +89416,6 @@ var overrides = {
           ],
           [
             40,
-            "Bulldoze"
-          ],
-          [
-            44,
             "Drill Run"
           ],
           [
@@ -97437,10 +97480,10 @@ var overrides = {
         4
       ],
       "evoParams": [
-        41
+        40
       ],
       "evoLevels": [
-        41
+        40
       ]
     },
     "Reuniclus": {
@@ -99061,23 +99104,18 @@ var overrides = {
       },
       "prevo": "",
       "evos": [
-        "Escavalier",
         "Escavalier"
       ],
       "evoMethods": [
-        "tradeSpecies",
         "useItem"
       ],
       "evoMethodIds": [
-        33,
         7
       ],
       "evoParams": [
-        "Shelmet",
         "Metal Coat"
       ],
       "evoLevels": [
-        null,
         null
       ]
     },
@@ -99604,7 +99642,7 @@ var overrides = {
             "Shadow Ball"
           ],
           [
-            55,
+            51,
             "Scald"
           ],
           [
@@ -99612,7 +99650,7 @@ var overrides = {
             "Water Spout"
           ],
           [
-            70,
+            64,
             "Recover"
           ]
         ],
@@ -99678,16 +99716,16 @@ var overrides = {
         "Jellicent"
       ],
       "evoMethods": [
-        "levelMale"
+        "level"
       ],
       "evoMethodIds": [
-        22
+        4
       ],
       "evoParams": [
         40
       ],
       "evoLevels": [
-        null
+        40
       ]
     },
     "Jellicent": {
@@ -99722,6 +99760,14 @@ var overrides = {
           [
             1,
             "Wring Out"
+          ],
+          [
+            1,
+            "Water Sport"
+          ],
+          [
+            1,
+            "Giga Drain"
           ],
           [
             1,
@@ -100677,8 +100723,8 @@ var overrides = {
       "catchRate": 130,
       "weightkg": 21,
       "abs": [
-        "Plus",
-        "Minus",
+        "Clear Body",
+        "-",
         "Clear Body"
       ],
       "items": [
@@ -100694,63 +100740,59 @@ var overrides = {
           ],
           [
             1,
-            "Vise Grip"
-          ],
-          [
-            7,
-            "Charge"
-          ],
-          [
-            11,
             "Bind"
           ],
           [
             11,
-            "Thunder Shock"
+            "Rock Smash"
+          ],
+          [
+            14,
+            "Vise Grip"
+          ],
+          [
+            16,
+            "Shock Wave"
           ],
           [
             18,
-            "Charge Beam"
+            "Hidden Power"
           ],
           [
-            24,
-            "Gear Grind"
+            20,
+            "Magnet Bomb"
           ],
           [
-            25,
-            "Autotomize"
+            28,
+            "Assurance"
           ],
           [
-            29,
-            "Metal Sound"
-          ],
-          [
-            32,
+            31,
             "Discharge"
           ],
           [
-            33,
-            "Screech"
-          ],
-          [
             36,
-            "Mirror Shot"
+            "Volt Switch"
           ],
           [
-            42,
-            "Lock-On"
+            37,
+            "Flash Cannon"
+          ],
+          [
+            39,
+            "Signal Beam"
           ],
           [
             43,
-            "Shift Gear"
+            "Power Gem"
           ],
           [
             48,
             "Zap Cannon"
           ],
           [
-            52,
-            "Hyper Beam"
+            60,
+            "Steel Roller"
           ]
         ],
         "tms": [
@@ -100772,9 +100814,7 @@ var overrides = {
           "Iron Defense",
           "Wild Charge",
           "Hyper Beam",
-          "Charge",
           "Uproar",
-          "Metal Sound",
           "Endure"
         ],
         "tutors": [
@@ -100793,10 +100833,10 @@ var overrides = {
         4
       ],
       "evoParams": [
-        38
+        26
       ],
       "evoLevels": [
-        38
+        26
       ]
     },
     "Klang": {
@@ -100816,8 +100856,8 @@ var overrides = {
       "catchRate": 60,
       "weightkg": 51,
       "abs": [
-        "Plus",
-        "Minus",
+        "Clear Body",
+        "-",
         "Clear Body"
       ],
       "items": [
@@ -100833,75 +100873,67 @@ var overrides = {
           ],
           [
             1,
-            "Vise Grip"
-          ],
-          [
-            1,
             "Bind"
-          ],
-          [
-            1,
-            "Charge"
-          ],
-          [
-            1,
-            "Gear Grind"
-          ],
-          [
-            6,
-            "Charge"
           ],
           [
             11,
-            "Thunder Shock"
+            "Rock Smash"
+          ],
+          [
+            14,
+            "Vise Grip"
+          ],
+          [
+            16,
+            "Shock Wave"
           ],
           [
             18,
-            "Charge Beam"
+            "Hidden Power"
           ],
           [
-            21,
-            "Bind"
+            26,
+            "Secret Power"
           ],
           [
-            24,
-            "Gear Grind"
-          ],
-          [
-            25,
-            "Autotomize"
-          ],
-          [
-            30,
-            "Metal Sound"
-          ],
-          [
-            33,
+            32,
             "Discharge"
           ],
           [
-            33,
-            "Screech"
-          ],
-          [
             36,
-            "Mirror Shot"
+            "Flash Cannon"
           ],
           [
-            45,
-            "Lock-On"
+            39,
+            "Signal Beam"
           ],
           [
-            46,
-            "Shift Gear"
+            43,
+            "Iron Head"
           ],
           [
-            53,
-            "Zap Cannon"
+            48,
+            "Volt Switch"
           ],
           [
-            58,
-            "Hyper Beam"
+            51,
+            "Power Gem"
+          ],
+          [
+            59,
+            "Gear Grind"
+          ],
+          [
+            60,
+            "Gravity"
+          ],
+          [
+            71,
+            "Recycle"
+          ],
+          [
+            81,
+            "Steel Roller"
           ]
         ],
         "tms": [
@@ -100917,15 +100949,15 @@ var overrides = {
           "Protect",
           "Flash Cannon",
           "Rock Smash",
+          "Iron Head",
           "Confide",
           "Power Gem",
           "Substitute",
           "Iron Defense",
           "Wild Charge",
           "Hyper Beam",
-          "Charge",
+          "Gravity",
           "Uproar",
-          "Metal Sound",
           "Endure",
           "Ally Switch"
         ],
@@ -100945,10 +100977,10 @@ var overrides = {
         4
       ],
       "evoParams": [
-        49
+        37
       ],
       "evoLevels": [
-        49
+        37
       ]
     },
     "Klinklang": {
@@ -100968,8 +101000,8 @@ var overrides = {
       "catchRate": 30,
       "weightkg": 81,
       "abs": [
-        "Plus",
-        "Minus",
+        "Clear Body",
+        "-",
         "Clear Body"
       ],
       "items": [
@@ -100980,96 +101012,76 @@ var overrides = {
       "learnset_info": {
         "learnset": [
           [
-            0,
-            "Magnetic Flux"
+            1,
+            "Volt Switch"
           ],
           [
             1,
-            "Gear Up"
-          ],
-          [
-            1,
-            "Magnetic Flux"
-          ],
-          [
-            1,
-            "Thunder Shock"
-          ],
-          [
-            1,
-            "Vise Grip"
-          ],
-          [
-            1,
-            "Bind"
-          ],
-          [
-            1,
-            "Charge"
-          ],
-          [
-            1,
-            "Gear Grind"
-          ],
-          [
-            6,
-            "Charge"
-          ],
-          [
-            11,
-            "Thunder Shock"
-          ],
-          [
-            18,
-            "Charge Beam"
-          ],
-          [
-            21,
-            "Bind"
-          ],
-          [
-            24,
-            "Gear Grind"
-          ],
-          [
-            25,
-            "Autotomize"
-          ],
-          [
-            30,
-            "Metal Sound"
-          ],
-          [
-            33,
-            "Discharge"
-          ],
-          [
-            33,
             "Screech"
           ],
           [
+            1,
+            "Bind"
+          ],
+          [
+            11,
+            "Rock Smash"
+          ],
+          [
+            14,
+            "Vise Grip"
+          ],
+          [
+            16,
+            "Shock Wave"
+          ],
+          [
+            20,
+            "Hidden Power"
+          ],
+          [
+            26,
+            "Magnet Bomb"
+          ],
+          [
+            32,
+            "Discharge"
+          ],
+          [
             36,
-            "Mirror Shot"
+            "Flash Cannon"
           ],
           [
-            47,
-            "Lock-On"
+            39,
+            "Signal Beam"
           ],
           [
-            47,
-            "Shift Gear"
+            40,
+            "Iron Head"
           ],
           [
-            56,
-            "Zap Cannon"
+            48,
+            "Volt Switch"
           ],
           [
-            63,
-            "Hyper Beam"
+            51,
+            "Power Gem"
+          ],
+          [
+            55,
+            "Gear Grind"
           ],
           [
             64,
-            "Electric Terrain"
+            "Gravity"
+          ],
+          [
+            72,
+            "Recycle"
+          ],
+          [
+            82,
+            "Steel Roller"
           ]
         ],
         "tms": [
@@ -101077,6 +101089,7 @@ var overrides = {
           "Hidden Power",
           "Thunderbolt",
           "Thunder",
+          "Smart Strike",
           "Shock Wave",
           "Facade",
           "Giga Impact",
@@ -101088,6 +101101,7 @@ var overrides = {
           "Flash Cannon",
           "Trick Room",
           "Rock Smash",
+          "Iron Head",
           "Confide",
           "Power Gem",
           "Substitute",
@@ -101095,9 +101109,8 @@ var overrides = {
           "Electric Terrain",
           "Wild Charge",
           "Hyper Beam",
-          "Charge",
+          "Gravity",
           "Uproar",
-          "Metal Sound",
           "Endure",
           "Ally Switch"
         ],
@@ -103618,23 +103631,18 @@ var overrides = {
       },
       "prevo": "",
       "evos": [
-        "Accelgor",
         "Accelgor"
       ],
       "evoMethods": [
-        "tradeSpecies",
         "level"
       ],
       "evoMethodIds": [
-        33,
         4
       ],
       "evoParams": [
-        "Karrablast",
         36
       ],
       "evoLevels": [
-        null,
         36
       ]
     },
@@ -107778,7 +107786,7 @@ var overrides = {
           ],
           [
             1,
-            "Thunder Shock"
+            "Weather Ball"
           ],
           [
             1,
@@ -107801,10 +107809,6 @@ var overrides = {
             "Knock Off"
           ],
           [
-            31,
-            "Volt Switch"
-          ],
-          [
             37,
             "Wild Charge"
           ],
@@ -107814,7 +107818,7 @@ var overrides = {
           ],
           [
             49,
-            "Electroweb"
+            "Volt Switch"
           ],
           [
             55,
@@ -107829,12 +107833,20 @@ var overrides = {
             "U-turn"
           ],
           [
-            74,
+            72,
             "Focus Blast"
           ],
           [
+            74,
+            "Tailwind"
+          ],
+          [
+            76,
+            "Supercell Slam"
+          ],
+          [
             81,
-            "Thunder"
+            "Wildbolt Storm"
           ]
         ],
         "tms": [
@@ -107851,6 +107863,7 @@ var overrides = {
           "Torment",
           "Facade",
           "Defog",
+          "Tailwind",
           "Focus Blast",
           "Fling",
           "Embargo",
@@ -110626,7 +110639,7 @@ var overrides = {
           ],
           [
             1,
-            "Ice Beam"
+            "Extrasensory"
           ],
           [
             1,
@@ -110677,11 +110690,11 @@ var overrides = {
             "Waterfall"
           ],
           [
-            35,
+            37,
             "Fling"
           ],
           [
-            37,
+            38,
             "Scald"
           ],
           [
@@ -110690,10 +110703,10 @@ var overrides = {
           ],
           [
             43,
-            "Extrasensory"
+            "Ice Beam"
           ],
           [
-            47,
+            48,
             "Sludge Wave"
           ],
           [
@@ -110707,6 +110720,10 @@ var overrides = {
           [
             65,
             "Hydro Cannon"
+          ],
+          [
+            72,
+            "Liquidation"
           ]
         ],
         "tms": [
@@ -124136,7 +124153,7 @@ var overrides = {
           ],
           [
             4,
-            "Sand Attack"
+            "Covet"
           ],
           [
             7,
@@ -124151,16 +124168,20 @@ var overrides = {
             "Roar"
           ],
           [
-            18,
-            "Attract"
-          ],
-          [
-            23,
+            20,
             "Rock Tomb"
           ],
           [
-            26,
+            24,
             "Snarl"
+          ],
+          [
+            27,
+            "Fire Fang"
+          ],
+          [
+            27,
+            "Thunder Fang"
           ],
           [
             29,
@@ -124169,6 +124190,10 @@ var overrides = {
           [
             34,
             "Rock Slide"
+          ],
+          [
+            36,
+            "Trailblaze"
           ],
           [
             37,
@@ -124322,12 +124347,12 @@ var overrides = {
             "Roar"
           ],
           [
-            18,
-            "Revenge"
+            20,
+            "Rock Tomb"
           ],
           [
             23,
-            "Rock Tomb"
+            "Revenge"
           ],
           [
             26,
@@ -130499,7 +130524,7 @@ var overrides = {
       "catchRate": 3,
       "weightkg": 18.6,
       "abs": [
-        "Psychic Surge",
+        "Telepathy",
         "-",
         "Telepathy"
       ],
@@ -130512,15 +130537,11 @@ var overrides = {
         "learnset": [
           [
             1,
-            "Astonish"
+            "Nature's Madness"
           ],
           [
             1,
-            "Confusion"
-          ],
-          [
-            5,
-            "Withdraw"
+            "Psybeam"
           ],
           [
             10,
@@ -130540,7 +130561,7 @@ var overrides = {
           ],
           [
             30,
-            "Aromatic Mist"
+            "Speed Swap"
           ],
           [
             35,
@@ -130560,7 +130581,7 @@ var overrides = {
           ],
           [
             55,
-            "Nature's Madness"
+            "Dazzling Gleam"
           ],
           [
             60,
@@ -130568,15 +130589,31 @@ var overrides = {
           ],
           [
             65,
-            "Tickle"
+            "Psychic"
           ],
           [
             70,
+            "Gravity"
+          ],
+          [
+            71,
             "Skill Swap"
           ],
           [
-            75,
-            "Psychic Terrain"
+            72,
+            "Future Sight"
+          ],
+          [
+            76,
+            "Magic Room"
+          ],
+          [
+            81,
+            "Focus Blast"
+          ],
+          [
+            82,
+            "Nature's Madness"
           ]
         ],
         "tms": [
@@ -130605,6 +130642,7 @@ var overrides = {
           "Calm Mind",
           "Psychic Terrain",
           "Hyper Beam",
+          "Gravity",
           "Psych Up",
           "Future Sight",
           "Psyshock",
@@ -130794,7 +130832,7 @@ var overrides = {
       "catchRate": 3,
       "weightkg": 21.2,
       "abs": [
-        "Misty Surge",
+        "Telepathy",
         "-",
         "Telepathy"
       ],
@@ -130807,51 +130845,43 @@ var overrides = {
         "learnset": [
           [
             1,
-            "Disarming Voice"
+            "Nature's Madness"
           ],
           [
             1,
-            "Water Gun"
-          ],
-          [
-            5,
-            "Withdraw"
+            "Ice Beam"
           ],
           [
             10,
-            "Mist"
-          ],
-          [
-            10,
-            "Haze"
+            "Aromatherapy"
           ],
           [
             15,
-            "Aqua Ring"
+            "Draining Kiss"
           ],
           [
             20,
-            "Water Pulse"
+            "Grass Knot"
           ],
           [
             25,
-            "Brine"
+            "Flatter"
           ],
           [
             30,
-            "Defog"
+            "Speed Swap"
           ],
           [
             35,
-            "Heal Pulse"
+            "Sweet Scent"
           ],
           [
             40,
-            "Surf"
+            "Muddy Water"
           ],
           [
             45,
-            "Muddy Water"
+            "Chilling Water"
           ],
           [
             50,
@@ -130859,7 +130889,7 @@ var overrides = {
           ],
           [
             55,
-            "Nature's Madness"
+            "Dazzling Gleam"
           ],
           [
             60,
@@ -130867,15 +130897,31 @@ var overrides = {
           ],
           [
             65,
-            "Hydro Pump"
+            "Scald"
           ],
           [
             70,
             "Soak"
           ],
           [
-            75,
-            "Misty Terrain"
+            71,
+            "Mist"
+          ],
+          [
+            72,
+            "Heal Pulse"
+          ],
+          [
+            76,
+            "Protect"
+          ],
+          [
+            81,
+            "Taunt"
+          ],
+          [
+            82,
+            "Nature's Madness"
           ]
         ],
         "tms": [
@@ -130912,7 +130958,6 @@ var overrides = {
           "Misty Terrain",
           "Hydro Pump",
           "Hyper Beam",
-          "Haze",
           "Scald",
           "Psych Up",
           "Muddy Water",
@@ -136755,7 +136800,7 @@ var overrides = {
             "Ice Fang"
           ],
           [
-            21,
+            20,
             "Headbutt"
           ],
           [
@@ -136817,10 +136862,10 @@ var overrides = {
         4
       ],
       "evoParams": [
-        22
+        26
       ],
       "evoLevels": [
-        22
+        26
       ]
     },
     "Drednaw": {
@@ -138753,12 +138798,12 @@ var overrides = {
         "Toxtricity-Low-Key"
       ],
       "evoMethods": [
-        "levelNatureAmped",
-        "levelNatureLowKey"
+        "levelPersonalityLow",
+        "levelPersonalityHigh"
       ],
       "evoMethodIds": [
-        34,
-        35
+        11,
+        12
       ],
       "evoParams": [
         30,
@@ -141302,12 +141347,7 @@ var overrides = {
           "Safeguard",
           "Helping Hand"
         ],
-        "eggMoves": [
-          "Confuse Ray",
-          "Fake Out",
-          "Power Split",
-          "Tickle"
-        ]
+        "eggMoves": []
       },
       "prevo": "Mr. Mime-Galar"
     },
@@ -141342,19 +141382,11 @@ var overrides = {
         "learnset": [
           [
             1,
-            "Shadow Claw"
+            "Will-O-Wisp"
           ],
           [
             1,
             "Scary Face"
-          ],
-          [
-            1,
-            "Astonish"
-          ],
-          [
-            1,
-            "Protect"
           ],
           [
             1,
@@ -141369,24 +141401,12 @@ var overrides = {
             "Disable"
           ],
           [
-            16,
-            "Brutal Swing"
-          ],
-          [
-            20,
-            "Crafty Shield"
-          ],
-          [
             24,
             "Hex"
           ],
           [
             28,
             "Mean Look"
-          ],
-          [
-            32,
-            "Slam"
           ],
           [
             38,
@@ -141397,7 +141417,19 @@ var overrides = {
             "Shadow Ball"
           ],
           [
+            48,
+            "Destiny Bond"
+          ],
+          [
             50,
+            "Knock Off"
+          ],
+          [
+            54,
+            "Shadow Claw"
+          ],
+          [
+            55,
             "Earthquake"
           ],
           [
@@ -141409,8 +141441,32 @@ var overrides = {
             "Guard Split"
           ],
           [
-            62,
-            "Destiny Bond"
+            60,
+            "Fake Tears"
+          ],
+          [
+            61,
+            "Revenge"
+          ],
+          [
+            64,
+            "Body Press"
+          ],
+          [
+            65,
+            "Phantom Force"
+          ],
+          [
+            71,
+            "Explosion"
+          ],
+          [
+            72,
+            "Poltergeist"
+          ],
+          [
+            76,
+            "Will-O-Wisp"
           ]
         ],
         "tms": [
@@ -141428,6 +141484,7 @@ var overrides = {
           "Earth Power",
           "Dragon Pulse",
           "Will-O-Wisp",
+          "Explosion",
           "Shadow Claw",
           "Payback",
           "Giga Impact",
@@ -141449,6 +141506,8 @@ var overrides = {
           "Hyper Beam",
           "Haze",
           "Sand Tomb",
+          "Knock Off",
+          "Poltergeist",
           "Endure",
           "Taunt",
           "Toxic Spikes",
@@ -141457,8 +141516,11 @@ var overrides = {
           "Ally Switch"
         ],
         "tutors": [
+          "Infestation",
           "Sand Tomb",
-          "Safeguard"
+          "Lucky Chant",
+          "Safeguard",
+          "Embargo"
         ],
         "eggMoves": [
           "Memento"
@@ -146483,7 +146545,7 @@ var overrides = {
           ],
           [
             1,
-            "Attract"
+            "Earth Power"
           ],
           [
             7,
@@ -146514,10 +146576,6 @@ var overrides = {
             "Superpower"
           ],
           [
-            49,
-            "Fly"
-          ],
-          [
             55,
             "Tailwind"
           ],
@@ -146530,12 +146588,24 @@ var overrides = {
             "Mystical Fire"
           ],
           [
+            71,
+            "Weather Ball"
+          ],
+          [
             74,
             "Hurricane"
           ],
           [
+            76,
+            "Springtide Storm"
+          ],
+          [
             81,
             "Moonblast"
+          ],
+          [
+            82,
+            "Misty Explosion"
           ]
         ],
         "tms": [
@@ -151063,7 +151133,7 @@ var overrides = {
       "catchRate": 190,
       "weightkg": 0.4,
       "abs": [
-        "Own Tempo",
+        "Static",
         "Static",
         "Damp"
       ],
@@ -151088,7 +151158,51 @@ var overrides = {
           ],
           [
             1,
-            "Water Gun"
+            "Thunder Wave"
+          ],
+          [
+            8,
+            "Electroweb"
+          ],
+          [
+            12,
+            "Mud Shot"
+          ],
+          [
+            16,
+            "Shock Wave"
+          ],
+          [
+            18,
+            "Water Pulse"
+          ],
+          [
+            21,
+            "Soak"
+          ],
+          [
+            25,
+            "Acid Spray"
+          ],
+          [
+            28,
+            "Discharge"
+          ],
+          [
+            35,
+            "Parabolic Charge"
+          ],
+          [
+            39,
+            "Muddy Water"
+          ],
+          [
+            40,
+            "Weather Ball"
+          ],
+          [
+            42,
+            "Slack Off"
           ]
         ],
         "tms": [
@@ -151098,12 +151212,14 @@ var overrides = {
           "Hyper Voice",
           "Thunderbolt",
           "Thunder",
+          "Shock Wave",
           "Soak",
           "Thunder Wave",
           "Tackle",
           "Sleep Talk",
           "Mud Shot",
-          "Protect"
+          "Protect",
+          "Muddy Water"
         ],
         "tutors": [
           "Thunder"
@@ -151115,16 +151231,16 @@ var overrides = {
         "Bellibolt"
       ],
       "evoMethods": [
-        "useItem"
+        "level"
       ],
       "evoMethodIds": [
-        7
+        4
       ],
       "evoParams": [
-        "Thunder Stone"
+        26
       ],
       "evoLevels": [
-        null
+        26
       ]
     },
     "Bellibolt": {
@@ -151144,7 +151260,7 @@ var overrides = {
       "catchRate": 50,
       "weightkg": 113,
       "abs": [
-        "Electromorphosis",
+        "Static",
         "Static",
         "Damp"
       ],
@@ -151157,11 +151273,7 @@ var overrides = {
         "learnset": [
           [
             1,
-            "Slack Off"
-          ],
-          [
-            1,
-            "Tackle"
+            "Muddy Water"
           ],
           [
             1,
@@ -151169,55 +151281,79 @@ var overrides = {
           ],
           [
             1,
-            "Eerie Impulse"
+            "Volt Switch"
           ],
           [
-            7,
-            "Thunder Shock"
-          ],
-          [
-            11,
-            "Water Gun"
-          ],
-          [
-            21,
-            "Spark"
-          ],
-          [
-            24,
-            "Mud Shot"
-          ],
-          [
-            25,
-            "Flail"
-          ],
-          [
-            32,
-            "Soak"
-          ],
-          [
-            36,
-            "Discharge"
-          ],
-          [
-            40,
-            "Weather Ball"
-          ],
-          [
-            45,
-            "Sucker Punch"
-          ],
-          [
-            50,
+            1,
             "Thunder Wave"
           ],
           [
-            61,
-            "Muddy Water"
+            8,
+            "Electroweb"
           ],
           [
-            65,
-            "Volt Switch"
+            12,
+            "Mud Shot"
+          ],
+          [
+            16,
+            "Shock Wave"
+          ],
+          [
+            18,
+            "Water Pulse"
+          ],
+          [
+            21,
+            "Soak"
+          ],
+          [
+            25,
+            "Acid Spray"
+          ],
+          [
+            26,
+            "Spark"
+          ],
+          [
+            30,
+            "Discharge"
+          ],
+          [
+            31,
+            "Sucker Punch"
+          ],
+          [
+            35,
+            "Parabolic Charge"
+          ],
+          [
+            38,
+            "Sucker Punch"
+          ],
+          [
+            43,
+            "Thunderbolt"
+          ],
+          [
+            47,
+            "Slack Off"
+          ],
+          [
+            50,
+            "Weather Ball"
+          ],
+          [
+            51,
+            "Eerie Impulse"
+          ],
+          [
+            52,
+            "Soak"
+          ],
+          [
+            54,
+            "Thunder"
           ]
         ],
         "tms": [
@@ -151233,7 +151369,6 @@ var overrides = {
           "Soak",
           "Giga Impact",
           "Thunder Wave",
-          "Tackle",
           "Sleep Talk",
           "Mud Shot",
           "Protect",
@@ -151568,8 +151703,8 @@ var overrides = {
       "catchRate": 150,
       "weightkg": 16,
       "abs": [
-        "Intimidate",
-        "Run Away",
+        "Stakeout",
+        "-",
         "Stakeout"
       ],
       "items": [
@@ -151588,20 +151723,12 @@ var overrides = {
             "Leer"
           ],
           [
-            1,
-            "Scary Face"
-          ],
-          [
             4,
             "Lick"
           ],
           [
-            7,
-            "Snarl"
-          ],
-          [
-            10,
-            "Hone Claws"
+            12,
+            "Scary Face"
           ],
           [
             14,
@@ -151609,35 +151736,43 @@ var overrides = {
           ],
           [
             18,
-            "Roar"
+            "Snarl"
           ],
           [
             22,
-            "Headbutt"
+            "Roar"
+          ],
+          [
+            25,
+            "Swagger"
           ],
           [
             26,
             "Payback"
           ],
           [
-            31,
+            28,
+            "Retaliate"
+          ],
+          [
+            36,
             "Crunch"
           ],
           [
-            35,
-            "Swagger"
-          ],
-          [
             39,
-            "Reversal"
+            "Play Rough"
           ],
           [
-            43,
+            40,
             "Jaw Lock"
           ],
           [
-            49,
-            "Double-Edge"
+            43,
+            "Body Slam"
+          ],
+          [
+            48,
+            "Wild Charge"
           ]
         ],
         "tms": [
@@ -151656,6 +151791,7 @@ var overrides = {
           "Crunch",
           "Helping Hand",
           "Reversal",
+          "Wild Charge",
           "Tera Blast",
           "Lash Out",
           "Double-Edge",
@@ -151710,7 +151846,7 @@ var overrides = {
       "weightkg": 61,
       "abs": [
         "Intimidate",
-        "Guard Dog",
+        "-",
         "Stakeout"
       ],
       "items": [
@@ -151721,32 +151857,28 @@ var overrides = {
       "learnset_info": {
         "learnset": [
           [
-            0,
-            "Comeuppance"
+            1,
+            "Trailblaze"
           ],
           [
             1,
-            "Leer"
-          ],
-          [
-            1,
-            "Scary Face"
+            "Psychic Fangs"
           ],
           [
             1,
             "Tackle"
           ],
           [
+            1,
+            "Leer"
+          ],
+          [
             4,
             "Lick"
           ],
           [
-            7,
-            "Snarl"
-          ],
-          [
-            10,
-            "Hone Claws"
+            12,
+            "Scary Face"
           ],
           [
             14,
@@ -151754,39 +151886,75 @@ var overrides = {
           ],
           [
             18,
-            "Roar"
+            "Snarl"
           ],
           [
             22,
-            "Headbutt"
+            "Roar"
+          ],
+          [
+            25,
+            "Swagger"
           ],
           [
             26,
             "Payback"
           ],
           [
-            34,
+            28,
+            "Retaliate"
+          ],
+          [
+            30,
+            "Ice Fang"
+          ],
+          [
+            30,
+            "Fire Fang"
+          ],
+          [
+            30,
+            "Thunder Fang"
+          ],
+          [
+            37,
             "Crunch"
           ],
           [
-            39,
-            "Swagger"
+            40,
+            "Play Rough"
           ],
           [
             43,
-            "Reversal"
-          ],
-          [
-            48,
             "Jaw Lock"
           ],
           [
-            55,
+            48,
+            "Psychic Fangs"
+          ],
+          [
+            50,
+            "Wild Charge"
+          ],
+          [
+            54,
             "Double-Edge"
           ],
           [
             60,
             "Outrage"
+          ],
+          [
+            65,
+            "Lash Out"
+          ],
+          [
+            66,
+            "Taunt"
+          ],
+          [
+            71,
+            "Comeuppance"
           ]
         ],
         "tms": [
@@ -151852,7 +152020,7 @@ var overrides = {
       "weightkg": 0.7,
       "abs": [
         "Unburden",
-        "Pickpocket",
+        "Prankster",
         "Prankster"
       ],
       "items": [
@@ -151879,14 +152047,6 @@ var overrides = {
             "Bite"
           ],
           [
-            8,
-            "Fury Swipes"
-          ],
-          [
-            11,
-            "Switcheroo"
-          ],
-          [
             14,
             "Poison Fang"
           ],
@@ -151900,27 +152060,31 @@ var overrides = {
           ],
           [
             25,
-            "U-turn"
+            "Mud Shot"
           ],
           [
             29,
-            "Poison Jab"
-          ],
-          [
-            33,
-            "Taunt"
+            "Cross Poison"
           ],
           [
             36,
-            "Substitute"
+            "Acrobatics"
+          ],
+          [
+            38,
+            "Knock Off"
           ],
           [
             40,
-            "Knock Off"
+            "Super Fang"
           ],
           [
             45,
             "Gunk Shot"
+          ],
+          [
+            51,
+            "Taunt"
           ]
         ],
         "tms": [
@@ -152007,7 +152171,7 @@ var overrides = {
       "weightkg": 27.2,
       "abs": [
         "Unburden",
-        "Poison Touch",
+        "Prankster",
         "Prankster"
       ],
       "items": [
@@ -152018,12 +152182,16 @@ var overrides = {
       "learnset_info": {
         "learnset": [
           [
-            0,
-            "Doodle"
+            1,
+            "Parting Shot"
           ],
           [
             1,
-            "Scratch"
+            "Encore"
+          ],
+          [
+            1,
+            "Fling"
           ],
           [
             1,
@@ -152035,11 +152203,7 @@ var overrides = {
           ],
           [
             8,
-            "Fury Swipes"
-          ],
-          [
-            11,
-            "Switcheroo"
+            "Bite"
           ],
           [
             14,
@@ -152055,27 +152219,59 @@ var overrides = {
           ],
           [
             25,
-            "U-turn"
+            "Mud Shot"
+          ],
+          [
+            29,
+            "Cross Poison"
           ],
           [
             33,
-            "Poison Jab"
+            "Low Sweep"
           ],
           [
-            37,
-            "Taunt"
+            36,
+            "Toxic"
+          ],
+          [
+            38,
+            "Acrobatics"
           ],
           [
             40,
-            "Substitute"
-          ],
-          [
-            45,
             "Knock Off"
           ],
           [
-            51,
+            43,
+            "Super Fang"
+          ],
+          [
+            48,
             "Gunk Shot"
+          ],
+          [
+            51,
+            "Double-Edge"
+          ],
+          [
+            55,
+            "Parting Shot"
+          ],
+          [
+            60,
+            "Encore"
+          ],
+          [
+            72,
+            "Taunt"
+          ],
+          [
+            81,
+            "U-turn"
+          ],
+          [
+            82,
+            "Fling"
           ]
         ],
         "tms": [
@@ -161689,51 +161885,11 @@ var overrides = {
           ],
           [
             1,
-            "Withdraw"
-          ],
-          [
-            1,
-            "Astonish"
-          ],
-          [
-            6,
-            "Absorb"
-          ],
-          [
-            12,
-            "Life Dew"
-          ],
-          [
-            18,
-            "Foul Play"
-          ],
-          [
-            24,
             "Mega Drain"
           ],
           [
             30,
             "Hex"
-          ],
-          [
-            36,
-            "Rage Powder"
-          ],
-          [
-            42,
-            "Giga Drain"
-          ],
-          [
-            48,
-            "Shadow Ball"
-          ],
-          [
-            54,
-            "Memento"
-          ],
-          [
-            60,
-            "Leaf Storm"
           ]
         ],
         "tms": [
@@ -161775,16 +161931,16 @@ var overrides = {
         "Sinistcha"
       ],
       "evoMethods": [
-        "useItem"
+        "level"
       ],
       "evoMethodIds": [
-        7
+        4
       ],
       "evoParams": [
-        "Cracked Pot"
+        36
       ],
       "evoLevels": [
-        null
+        36
       ]
     },
     "Sinistcha": {
@@ -161817,8 +161973,12 @@ var overrides = {
       "learnset_info": {
         "learnset": [
           [
-            0,
+            1,
             "Matcha Gotcha"
+          ],
+          [
+            1,
+            "Phantom Force"
           ],
           [
             1,
@@ -161827,14 +161987,6 @@ var overrides = {
           [
             1,
             "Withdraw"
-          ],
-          [
-            1,
-            "Astonish"
-          ],
-          [
-            6,
-            "Absorb"
           ],
           [
             12,
@@ -161849,28 +162001,48 @@ var overrides = {
             "Mega Drain"
           ],
           [
-            30,
-            "Hex"
-          ],
-          [
             36,
             "Rage Powder"
           ],
           [
             42,
-            "Strength Sap"
+            "Hex"
+          ],
+          [
+            45,
+            "Giga Drain"
           ],
           [
             48,
-            "Shadow Ball"
+            "Scald"
           ],
           [
-            54,
+            50,
             "Memento"
           ],
           [
+            54,
+            "Energy Ball"
+          ],
+          [
             60,
+            "Shadow Ball"
+          ],
+          [
+            65,
+            "Life Dew"
+          ],
+          [
+            66,
+            "Matcha Gotcha"
+          ],
+          [
+            67,
             "Leaf Storm"
+          ],
+          [
+            84,
+            "Rage Powder"
           ]
         ],
         "tms": [
@@ -164714,7 +164886,7 @@ var overrides = {
           ],
           [
             1,
-            "Tackle"
+            "Body Press"
           ],
           [
             5,
@@ -164747,6 +164919,10 @@ var overrides = {
           [
             36,
             "Block"
+          ],
+          [
+            40,
+            "Psyshock"
           ],
           [
             43,
@@ -164806,7 +164982,6 @@ var overrides = {
           "Thunder Wave",
           "Foul Play",
           "Captivate",
-          "Tackle",
           "Sleep Talk",
           "Mud Shot",
           "Bulldoze",
@@ -164969,6 +165144,10 @@ var overrides = {
           [
             60,
             "Sludge Bomb"
+          ],
+          [
+            61,
+            "Reflect Type"
           ],
           [
             82,
@@ -168087,6 +168266,10 @@ var overrides = {
           ],
           [
             1,
+            "Aura Sphere"
+          ],
+          [
+            1,
             "Growl"
           ],
           [
@@ -170810,6 +170993,10 @@ var overrides = {
             "Recover"
           ],
           [
+            72,
+            "Future Sight"
+          ],
+          [
             77,
             "Psychic"
           ],
@@ -170986,7 +171173,7 @@ var overrides = {
           ],
           [
             49,
-            "Zen Headbutt"
+            "Psyshock"
           ],
           [
             55,
@@ -170999,6 +171186,10 @@ var overrides = {
           [
             69,
             "Aura Sphere"
+          ],
+          [
+            72,
+            "Future Sight"
           ],
           [
             77,
@@ -173653,10 +173844,6 @@ var overrides = {
             "Rapid Spin"
           ],
           [
-            3,
-            "Bide"
-          ],
-          [
             5,
             "Leer"
           ],
@@ -175713,7 +175900,7 @@ var overrides = {
             "Crunch"
           ],
           [
-            42,
+            40,
             "Payback"
           ],
           [
@@ -179118,7 +179305,7 @@ var overrides = {
       "weightkg": 16,
       "abs": [
         "Levitate",
-        "Neutralizing Gas",
+        "-",
         "Misty Surge"
       ],
       "items": [
@@ -180345,7 +180532,7 @@ var overrides = {
             "Charm"
           ],
           [
-            38,
+            40,
             "Sucker Punch"
           ],
           [
@@ -180486,7 +180673,7 @@ var overrides = {
             "Crunch"
           ],
           [
-            44,
+            48,
             "Sucker Punch"
           ],
           [
@@ -180901,31 +181088,19 @@ var overrides = {
         "learnset": [
           [
             1,
-            "Astonish"
+            "Scary Face"
           ],
           [
             1,
-            "Protect"
-          ],
-          [
-            4,
             "Haze"
           ],
           [
-            8,
+            1,
             "Night Shade"
           ],
           [
             12,
             "Disable"
-          ],
-          [
-            16,
-            "Brutal Swing"
-          ],
-          [
-            20,
-            "Crafty Shield"
           ],
           [
             24,
@@ -180936,32 +181111,8 @@ var overrides = {
             "Mean Look"
           ],
           [
-            32,
-            "Slam"
-          ],
-          [
-            36,
+            38,
             "Curse"
-          ],
-          [
-            40,
-            "Shadow Ball"
-          ],
-          [
-            44,
-            "Earthquake"
-          ],
-          [
-            48,
-            "Power Split"
-          ],
-          [
-            48,
-            "Guard Split"
-          ],
-          [
-            52,
-            "Destiny Bond"
           ]
         ],
         "tms": [
@@ -181007,16 +181158,16 @@ var overrides = {
         "Runerigus"
       ],
       "evoMethods": [
-        "damageTaken"
+        "level"
       ],
       "evoMethodIds": [
-        37
+        4
       ],
       "evoParams": [
-        49
+        36
       ],
       "evoLevels": [
-        null
+        36
       ]
     },
     "Stunfisk-Galar": {
@@ -186561,7 +186712,7 @@ var overrides = {
           ],
           [
             1,
-            "Thunder Shock"
+            "Weather Ball"
           ],
           [
             1,
@@ -186584,10 +186735,6 @@ var overrides = {
             "Knock Off"
           ],
           [
-            31,
-            "Volt Switch"
-          ],
-          [
             37,
             "Wild Charge"
           ],
@@ -186597,7 +186744,7 @@ var overrides = {
           ],
           [
             49,
-            "Electroweb"
+            "Volt Switch"
           ],
           [
             55,
@@ -186612,12 +186759,20 @@ var overrides = {
             "U-turn"
           ],
           [
-            74,
+            72,
             "Focus Blast"
           ],
           [
+            74,
+            "Tailwind"
+          ],
+          [
+            76,
+            "Supercell Slam"
+          ],
+          [
             81,
-            "Thunder"
+            "Wildbolt Storm"
           ]
         ],
         "tms": [
@@ -186634,6 +186789,7 @@ var overrides = {
           "Torment",
           "Facade",
           "Defog",
+          "Tailwind",
           "Focus Blast",
           "Fling",
           "Embargo",
@@ -188332,7 +188488,7 @@ var overrides = {
           ],
           [
             1,
-            "Ice Beam"
+            "Extrasensory"
           ],
           [
             1,
@@ -188383,11 +188539,11 @@ var overrides = {
             "Waterfall"
           ],
           [
-            35,
+            37,
             "Fling"
           ],
           [
-            37,
+            38,
             "Scald"
           ],
           [
@@ -188396,10 +188552,10 @@ var overrides = {
           ],
           [
             43,
-            "Extrasensory"
+            "Ice Beam"
           ],
           [
-            47,
+            48,
             "Sludge Wave"
           ],
           [
@@ -188413,6 +188569,10 @@ var overrides = {
           [
             65,
             "Hydro Cannon"
+          ],
+          [
+            72,
+            "Liquidation"
           ]
         ],
         "tms": [
@@ -188543,7 +188703,7 @@ var overrides = {
           ],
           [
             1,
-            "Ice Beam"
+            "Extrasensory"
           ],
           [
             1,
@@ -188594,11 +188754,11 @@ var overrides = {
             "Waterfall"
           ],
           [
-            35,
+            37,
             "Fling"
           ],
           [
-            37,
+            38,
             "Scald"
           ],
           [
@@ -188607,10 +188767,10 @@ var overrides = {
           ],
           [
             43,
-            "Extrasensory"
+            "Ice Beam"
           ],
           [
-            47,
+            48,
             "Sludge Wave"
           ],
           [
@@ -188624,6 +188784,10 @@ var overrides = {
           [
             65,
             "Hydro Cannon"
+          ],
+          [
+            72,
+            "Liquidation"
           ]
         ],
         "tms": [
@@ -196940,7 +197104,7 @@ var overrides = {
           ],
           [
             4,
-            "Sand Attack"
+            "Covet"
           ],
           [
             7,
@@ -196955,16 +197119,20 @@ var overrides = {
             "Roar"
           ],
           [
-            18,
-            "Attract"
-          ],
-          [
-            23,
+            20,
             "Rock Tomb"
           ],
           [
-            26,
+            24,
             "Snarl"
+          ],
+          [
+            27,
+            "Fire Fang"
+          ],
+          [
+            27,
+            "Thunder Fang"
           ],
           [
             29,
@@ -196973,6 +197141,10 @@ var overrides = {
           [
             34,
             "Rock Slide"
+          ],
+          [
+            36,
+            "Trailblaze"
           ],
           [
             37,
@@ -197125,12 +197297,12 @@ var overrides = {
             "Roar"
           ],
           [
-            18,
-            "Brick Break"
+            20,
+            "Rock Tomb"
           ],
           [
             23,
-            "Rock Tomb"
+            "Brick Break"
           ],
           [
             26,
@@ -197266,12 +197438,12 @@ var overrides = {
             "Roar"
           ],
           [
-            18,
-            "Crush Claw"
+            20,
+            "Rock Tomb"
           ],
           [
             23,
-            "Rock Tomb"
+            "Crush Claw"
           ],
           [
             26,
@@ -203584,7 +203756,7 @@ var overrides = {
           ],
           [
             1,
-            "Attract"
+            "Earth Power"
           ],
           [
             7,
@@ -203615,10 +203787,6 @@ var overrides = {
             "Superpower"
           ],
           [
-            49,
-            "Fly"
-          ],
-          [
             55,
             "Tailwind"
           ],
@@ -203631,12 +203799,24 @@ var overrides = {
             "Mystical Fire"
           ],
           [
+            71,
+            "Weather Ball"
+          ],
+          [
             74,
             "Hurricane"
           ],
           [
+            76,
+            "Springtide Storm"
+          ],
+          [
             81,
             "Moonblast"
+          ],
+          [
+            82,
+            "Misty Explosion"
           ]
         ],
         "tms": [
@@ -206934,7 +207114,7 @@ var overrides = {
             "Shadow Ball"
           ],
           [
-            55,
+            51,
             "Scald"
           ],
           [
@@ -206942,7 +207122,7 @@ var overrides = {
             "Water Spout"
           ],
           [
-            70,
+            64,
             "Recover"
           ]
         ],
@@ -207007,16 +207187,16 @@ var overrides = {
         "Jellicent-F"
       ],
       "evoMethods": [
-        "levelFemale"
+        "level"
       ],
       "evoMethodIds": [
-        23
+        4
       ],
       "evoParams": [
         40
       ],
       "evoLevels": [
-        null
+        40
       ]
     },
     "Jellicent-F": {
@@ -207051,6 +207231,14 @@ var overrides = {
           [
             1,
             "Wring Out"
+          ],
+          [
+            1,
+            "Water Sport"
+          ],
+          [
+            1,
+            "Giga Drain"
           ],
           [
             1,
@@ -211056,51 +211244,11 @@ var overrides = {
           ],
           [
             1,
-            "Withdraw"
-          ],
-          [
-            1,
-            "Astonish"
-          ],
-          [
-            6,
-            "Absorb"
-          ],
-          [
-            12,
-            "Life Dew"
-          ],
-          [
-            18,
-            "Foul Play"
-          ],
-          [
-            24,
             "Mega Drain"
           ],
           [
             30,
             "Hex"
-          ],
-          [
-            36,
-            "Rage Powder"
-          ],
-          [
-            42,
-            "Giga Drain"
-          ],
-          [
-            48,
-            "Shadow Ball"
-          ],
-          [
-            54,
-            "Memento"
-          ],
-          [
-            60,
-            "Leaf Storm"
           ]
         ],
         "tms": [
@@ -211183,8 +211331,12 @@ var overrides = {
       "learnset_info": {
         "learnset": [
           [
-            0,
+            1,
             "Matcha Gotcha"
+          ],
+          [
+            1,
+            "Phantom Force"
           ],
           [
             1,
@@ -211193,14 +211345,6 @@ var overrides = {
           [
             1,
             "Withdraw"
-          ],
-          [
-            1,
-            "Astonish"
-          ],
-          [
-            6,
-            "Absorb"
           ],
           [
             12,
@@ -211215,28 +211359,48 @@ var overrides = {
             "Mega Drain"
           ],
           [
-            30,
-            "Hex"
-          ],
-          [
             36,
             "Rage Powder"
           ],
           [
             42,
-            "Strength Sap"
+            "Hex"
+          ],
+          [
+            45,
+            "Giga Drain"
           ],
           [
             48,
-            "Shadow Ball"
+            "Scald"
           ],
           [
-            54,
+            50,
             "Memento"
           ],
           [
+            54,
+            "Energy Ball"
+          ],
+          [
             60,
+            "Shadow Ball"
+          ],
+          [
+            65,
+            "Life Dew"
+          ],
+          [
+            66,
+            "Matcha Gotcha"
+          ],
+          [
+            67,
             "Leaf Storm"
+          ],
+          [
+            84,
+            "Rage Powder"
           ]
         ],
         "tms": [
@@ -213874,6 +214038,10 @@ var overrides = {
           [
             60,
             "Sludge Bomb"
+          ],
+          [
+            61,
+            "Reflect Type"
           ],
           [
             82,
@@ -220070,10 +220238,6 @@ var overrides = {
           ],
           [
             40,
-            "Bulldoze"
-          ],
-          [
-            44,
             "Drill Run"
           ],
           [
@@ -221492,7 +221656,7 @@ var overrides = {
           ],
           [
             1,
-            "Ice Beam"
+            "Extrasensory"
           ],
           [
             1,
@@ -221543,11 +221707,11 @@ var overrides = {
             "Waterfall"
           ],
           [
-            35,
+            37,
             "Fling"
           ],
           [
-            37,
+            38,
             "Scald"
           ],
           [
@@ -221556,10 +221720,10 @@ var overrides = {
           ],
           [
             43,
-            "Extrasensory"
+            "Ice Beam"
           ],
           [
-            47,
+            48,
             "Sludge Wave"
           ],
           [
@@ -221573,6 +221737,10 @@ var overrides = {
           [
             65,
             "Hydro Cannon"
+          ],
+          [
+            72,
+            "Liquidation"
           ]
         ],
         "tms": [
@@ -241080,7 +241248,7 @@ var overrides = {
       "bp": 0,
       "cat": "Status",
       "pp": 20,
-      "acc": 100,
+      "acc": true,
       "prio": 0,
       "target": "normal",
       "desc": "The user takes the target trick-or-treating. This adds Ghost type to the target’s type.",
@@ -241144,7 +241312,7 @@ var overrides = {
       "bp": 0,
       "cat": "Status",
       "pp": 20,
-      "acc": 100,
+      "acc": true,
       "prio": 0,
       "target": "normal",
       "desc": "The user puts a forest curse on the target. This adds Grass type to the target’s type.",
@@ -244963,7 +245131,7 @@ var overrides = {
       "name": "Psyshield Bash",
       "num": 831,
       "t": "Psychic",
-      "bp": 90,
+      "bp": 70,
       "cat": "Physical",
       "pp": 10,
       "acc": 90,
@@ -246150,7 +246318,7 @@ var overrides = {
       "bp": 80,
       "cat": "Special",
       "pp": 15,
-      "acc": 90,
+      "acc": 100,
       "prio": 0,
       "target": "allAdjacentFoes",
       "desc": "The user fires a blast of tea, restoring HP by up to half the damage dealt. This may also burn the target.",
@@ -257737,7 +257905,7 @@ var overrides = {
             "mn": 3
           },
           {
-            "s": "Poochyena",
+            "s": "Maschiff",
             "mn": 3
           },
           {
@@ -257761,7 +257929,7 @@ var overrides = {
             "mn": 3
           },
           {
-            "s": "Poochyena",
+            "s": "Maschiff",
             "mn": 3
           },
           {
@@ -257911,7 +258079,7 @@ var overrides = {
             "mn": 3
           },
           {
-            "s": "Paras",
+            "s": "Shroomish",
             "mn": 3
           },
           {
@@ -257931,15 +258099,15 @@ var overrides = {
             "mn": 3
           },
           {
+            "s": "Deerling",
+            "mn": 3
+          },
+          {
+            "s": "Shroomish",
+            "mn": 3
+          },
+          {
             "s": "Budew",
-            "mn": 3
-          },
-          {
-            "s": "Lotad",
-            "mn": 3
-          },
-          {
-            "s": "Seedot",
             "mn": 3
           }
         ]
@@ -258160,7 +258328,7 @@ var overrides = {
             "mn": 5
           },
           {
-            "s": "Zigzagoon-Galar",
+            "s": "Maschiff",
             "mn": 5
           },
           {
@@ -258172,7 +258340,7 @@ var overrides = {
             "mn": 5
           },
           {
-            "s": "Poochyena",
+            "s": "Zigzagoon-Galar",
             "mn": 5
           },
           {
@@ -258184,7 +258352,7 @@ var overrides = {
             "mn": 5
           },
           {
-            "s": "Zigzagoon-Galar",
+            "s": "Maschiff",
             "mn": 5
           },
           {
@@ -258207,11 +258375,11 @@ var overrides = {
       "grass": {
         "encs": [
           {
-            "s": "Poochyena",
+            "s": "Maschiff",
             "mn": 5
           },
           {
-            "s": "Poochyena",
+            "s": "Maschiff",
             "mn": 5
           },
           {
@@ -258262,15 +258430,15 @@ var overrides = {
       "grass": {
         "encs": [
           {
-            "s": "Ekans",
-            "mn": 8
-          },
-          {
-            "s": "Ekans",
+            "s": "Skrelp",
             "mn": 8
           },
           {
             "s": "Skrelp",
+            "mn": 8
+          },
+          {
+            "s": "Shroodle",
             "mn": 8
           },
           {
@@ -258294,7 +258462,7 @@ var overrides = {
             "mn": 8
           },
           {
-            "s": "Skrelp",
+            "s": "Shroodle",
             "mn": 8
           },
           {
@@ -258377,7 +258545,7 @@ var overrides = {
             "mn": 8
           },
           {
-            "s": "Tynamo",
+            "s": "Tadbulb",
             "mn": 8
           },
           {
@@ -258401,7 +258569,7 @@ var overrides = {
             "mn": 8
           },
           {
-            "s": "Tynamo",
+            "s": "Tadbulb",
             "mn": 8
           },
           {
@@ -259345,7 +259513,7 @@ var overrides = {
             "mn": 35
           },
           {
-            "s": "Dhelmise",
+            "s": "Trevenant",
             "mn": 35
           },
           {
@@ -259824,7 +259992,7 @@ var overrides = {
             "mn": 15
           },
           {
-            "s": "Ekans",
+            "s": "Shroodle",
             "mn": 15
           },
           {
@@ -259871,7 +260039,7 @@ var overrides = {
             "mn": 28
           },
           {
-            "s": "Mightyena",
+            "s": "Mabosstiff",
             "mn": 28
           },
           {
@@ -259895,7 +260063,7 @@ var overrides = {
             "mn": 28
           },
           {
-            "s": "Mightyena",
+            "s": "Mabosstiff",
             "mn": 28
           },
           {
@@ -260115,7 +260283,7 @@ var overrides = {
             "mn": 28
           },
           {
-            "s": "Cufant",
+            "s": "Klang",
             "mn": 28
           },
           {
@@ -260274,9 +260442,8 @@ var overrides = {
       "old_rod": {
         "encs": [
           {
-            "s": "Shellder",
-            "mn": 5,
-            "mx": 35
+            "s": "Bellibolt",
+            "mn": 35
           },
           {
             "s": "Octillery",
@@ -260312,11 +260479,11 @@ var overrides = {
             "mx": 35
           },
           {
-            "s": "Basculin",
+            "s": "Wailord",
             "mn": 35
           },
           {
-            "s": "Wailord",
+            "s": "Basculin",
             "mn": 35
           },
           {
@@ -260723,7 +260890,7 @@ var overrides = {
             "mn": 50
           },
           {
-            "s": "Trevenant",
+            "s": "Sinistcha",
             "mn": 50
           },
           {
@@ -260767,7 +260934,7 @@ var overrides = {
             "mn": 50
           },
           {
-            "s": "Gourgeist",
+            "s": "Trevenant",
             "mn": 50
           },
           {
@@ -261707,7 +261874,7 @@ var overrides = {
             "mn": 75
           },
           {
-            "s": "Druddigon",
+            "s": "Flygon",
             "mn": 75
           },
           {
@@ -261802,7 +261969,7 @@ var overrides = {
             "mn": 68
           },
           {
-            "s": "Trevenant",
+            "s": "Runerigus",
             "mn": 68
           },
           {
@@ -261850,7 +262017,7 @@ var overrides = {
             "mn": 68
           },
           {
-            "s": "Gourgeist",
+            "s": "Jellicent",
             "mn": 68
           },
           {
@@ -261952,7 +262119,7 @@ var overrides = {
             "mn": 5
           },
           {
-            "s": "Cufant",
+            "s": "Klink",
             "mn": 5
           },
           {
@@ -261976,7 +262143,7 @@ var overrides = {
             "mn": 5
           },
           {
-            "s": "Cufant",
+            "s": "Klink",
             "mn": 5
           },
           {
@@ -262223,7 +262390,7 @@ var overrides = {
             "mn": 42
           },
           {
-            "s": "Dhelmise",
+            "s": "Trevenant",
             "mn": 42
           },
           {
@@ -262331,7 +262498,7 @@ var overrides = {
             "mn": 42
           },
           {
-            "s": "Ambipom",
+            "s": "Grafaiai",
             "mn": 42
           },
           {
@@ -262355,7 +262522,7 @@ var overrides = {
             "mn": 42
           },
           {
-            "s": "Ambipom",
+            "s": "Grafaiai",
             "mn": 42
           },
           {
@@ -262752,7 +262919,7 @@ var overrides = {
             "mn": 45
           },
           {
-            "s": "Noivern",
+            "s": "Bellibolt",
             "mn": 45
           }
         ]
@@ -262782,7 +262949,7 @@ var overrides = {
             "mn": 45
           },
           {
-            "s": "Jellicent",
+            "s": "Sinistcha",
             "mn": 45
           },
           {
@@ -263174,7 +263341,7 @@ var overrides = {
             "mn": 80
           },
           {
-            "s": "Gourgeist",
+            "s": "Runerigus",
             "mn": 80
           },
           {
@@ -263209,7 +263376,7 @@ var overrides = {
             "mn": 45
           },
           {
-            "s": "Copperajah",
+            "s": "Klinklang",
             "mn": 45
           },
           {
@@ -263808,7 +263975,7 @@ var overrides = {
             "mn": 80
           },
           {
-            "s": "Dhelmise",
+            "s": "Sinistcha",
             "mn": 80
           },
           {
@@ -263865,5 +264032,5 @@ var overrides = {
       }
     }
   },
-  "sourceRevision": "dfccd29cee84d4c78e0a7abad4e1f3ab03fda021"
+  "sourceRevision": "d7d46e3e57a7fac9d8dd132b3ffc0cde2c5c800f"
 };
