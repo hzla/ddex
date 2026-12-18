@@ -16003,23 +16003,18 @@ var overrides = {
       },
       "prevo": "",
       "evos": [
-        "Steelix",
         "Steelix"
       ],
       "evoMethods": [
-        "tradeItem",
         "useItem"
       ],
       "evoMethodIds": [
-        6,
         7
       ],
       "evoParams": [
-        "Metal Coat",
         "Metal Coat"
       ],
       "evoLevels": [
-        null,
         null
       ]
     },
@@ -47896,7 +47891,7 @@ var overrides = {
       ],
       "evoParams": [
         36,
-        "Dawn Stone"
+        "Dusk Stone"
       ],
       "evoLevels": [
         36,
@@ -61796,7 +61791,7 @@ var overrides = {
       ],
       "evoParams": [
         26,
-        "Dawn Stone"
+        "Dusk Stone"
       ],
       "evoLevels": [
         26,
@@ -73101,7 +73096,7 @@ var overrides = {
       "catchRate": 225,
       "weightkg": 19.2,
       "abs": [
-        "Keen Eye",
+        "Stench",
         "Aftermath",
         "Keen Eye"
       ],
@@ -73279,7 +73274,7 @@ var overrides = {
       "catchRate": 60,
       "weightkg": 38,
       "abs": [
-        "Keen Eye",
+        "Stench",
         "Aftermath",
         "Keen Eye"
       ],
@@ -102229,7 +102224,7 @@ var overrides = {
         7
       ],
       "evoParams": [
-        "Dusk Stone"
+        "Dawn Stone"
       ],
       "evoLevels": [
         null
@@ -235859,7 +235854,7 @@ var overrides = {
       "bp": 0,
       "cat": "Status",
       "pp": 20,
-      "acc": 100,
+      "acc": true,
       "prio": 0,
       "target": "allAdjacentFoes",
       "desc": "A sweet scent that lowers the foe’s evasiveness. It also lures wild Pokémon if used in grass, etc.",
@@ -264032,5 +264027,5 @@ var overrides = {
       }
     }
   },
-  "sourceRevision": "d7d46e3e57a7fac9d8dd132b3ffc0cde2c5c800f"
+  "sourceRevision": "d743973b7d070cfaba5cfc8f5a444fce52ce79ea"
 };
