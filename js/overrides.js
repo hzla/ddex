@@ -2380,7 +2380,7 @@ async function loadRequestedGameOverrides(gameName) {
     platinumkaizo: `?v=${PLATINUM_KAIZO_OVERRIDE_VERSION}`,
     pokemonnull: `?v=${POKEMON_NULL_OVERRIDE_VERSION}`,
     sterlingsilver: "?v=1.1.8",
-    wishywashywhite2redux: "?v=20261114",
+    wishywashywhite2redux: "?v=20261219",
   }[sourceGameName] || "";
   clearRomCache();
   game = sourceGameName;

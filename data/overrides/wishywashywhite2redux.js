@@ -1981,7 +1981,7 @@ overrides = {
           ],
           [
             27,
-            "Featherdance"
+            "Wing Attack"
           ],
           [
             32,
@@ -1989,7 +1989,7 @@ overrides = {
           ],
           [
             37,
-            "Wing Attack"
+            "Featherdance"
           ],
           [
             42,
@@ -2121,7 +2121,7 @@ overrides = {
           ],
           [
             27,
-            "Featherdance"
+            "Wing Attack"
           ],
           [
             32,
@@ -2129,7 +2129,7 @@ overrides = {
           ],
           [
             38,
-            "Wing Attack"
+            "Featherdance"
           ],
           [
             44,
@@ -43482,7 +43482,7 @@ overrides = {
           ],
           [
             45,
-            "Double-Edge"
+            "Encore"
           ]
         ],
         "tms": [
@@ -43534,7 +43534,7 @@ overrides = {
         ]
       },
       "abs": [
-        "Illuminate",
+        "Swarm",
         "Swarm",
         "Prankster"
       ]
@@ -43566,7 +43566,7 @@ overrides = {
           ],
           [
             5,
-            "Sweet Scent"
+            "Flatter"
           ],
           [
             9,
@@ -43590,7 +43590,7 @@ overrides = {
           ],
           [
             29,
-            "Flatter"
+            "Silver Wind"
           ],
           [
             33,
@@ -43656,7 +43656,7 @@ overrides = {
         ]
       },
       "abs": [
-        "Oblivious",
+        "Tinted Lens",
         "Tinted Lens",
         "Prankster"
       ]
@@ -45477,6 +45477,10 @@ overrides = {
           ],
           [
             50,
+            "Wish"
+          ],
+          [
+            1,
             "Flail"
           ],
           [
@@ -49842,7 +49846,7 @@ overrides = {
           ],
           [
             21,
-            "Sweet Scent"
+            "Magical Leaf"
           ],
           [
             27,
@@ -49850,7 +49854,7 @@ overrides = {
           ],
           [
             31,
-            "Magical Leaf"
+            "Leaf Tornado"
           ],
           [
             37,
@@ -49862,11 +49866,11 @@ overrides = {
           ],
           [
             47,
-            "Leaf Tornado"
+            "Air Slash"
           ],
           [
             51,
-            "Air Slash"
+            "Swords Dance"
           ],
           [
             57,
@@ -70390,7 +70394,7 @@ overrides = {
             "Slam"
           ],
           [
-            60,
+            55,
             "Work Up"
           ]
         ],
@@ -95068,9 +95072,9 @@ overrides = {
         "Ice"
       ],
       "items": [
-        "None",
-        "None",
-        "None"
+        "Never-Melt Ice",
+        "Never-Melt Ice",
+        "Never-Melt Ice"
       ],
       "bs": {
         "hp": 125,
@@ -99853,8 +99857,8 @@ overrides = {
       "num": 298,
       "desc": "The user launches a kick that lands a critical hit more easily. It may also leave the target with a burn.",
       "e_id": 200,
-      "secondaries": true,
-      "critRatio": 2
+      "critRatio": 2,
+      "secondaries": true
     },
     "Mud Sport": {
       "t": "Ground",
@@ -100425,8 +100429,8 @@ overrides = {
       "num": 341,
       "desc": "The user hits the target with its tail. It may also poison the target. Critical hits land more easily.",
       "e_id": 209,
-      "secondaries": true,
-      "critRatio": 2
+      "critRatio": 2,
+      "secondaries": true
     },
     "Covet": {
       "t": "Normal",
@@ -101268,13 +101272,13 @@ overrides = {
       "num": 408,
       "desc": "An energy-draining punch. The user's HP is restored by half the damage taken by the target.",
       "e_id": 3,
-      "flags": {
-        "punch": true
-      },
       "drain": [
         1,
         2
-      ]
+      ],
+      "flags": {
+        "punch": true
+      }
     },
     "Vacuum Wave": {
       "t": "Fighting",
@@ -101671,8 +101675,8 @@ overrides = {
       "num": 439,
       "desc": "A slashing attack with a poisonous blade that may also leave the target poisoned. Critical hits land more easily.",
       "e_id": 209,
-      "secondaries": true,
-      "critRatio": 2
+      "critRatio": 2,
+      "secondaries": true
     },
     "Gunk Shot": {
       "t": "Poison",
@@ -102190,8 +102194,8 @@ overrides = {
       "num": 479,
       "desc": "The user strikes the target with a fierce blow. This attack always results in a critical hit.",
       "e_id": 288,
-      "willCrit": true,
-      "critRatio": 7
+      "critRatio": 7,
+      "willCrit": true
     },
     "Flame Burst": {
       "t": "Fire",
@@ -102746,8 +102750,8 @@ overrides = {
       "num": 523,
       "desc": "The user blows a cold breath on the target. This attack always results in a critical hit.",
       "e_id": 288,
-      "willCrit": true,
-      "critRatio": 7
+      "critRatio": 7,
+      "willCrit": true
     },
     "Dragon Tail": {
       "t": "Dragon",
@@ -103875,6 +103879,20 @@ overrides = {
         4,
         1
       ],
+      "summer_surf_special": [
+        60,
+        30,
+        5,
+        4,
+        1
+      ],
+      "fall_surf_special": [
+        60,
+        30,
+        5,
+        4,
+        1
+      ],
       "winter_grass_doubles": [
         20,
         20,
@@ -103917,62 +103935,6 @@ overrides = {
         1,
         1
       ],
-      "summer_grass_special": [
-        20,
-        20,
-        10,
-        10,
-        10,
-        10,
-        5,
-        5,
-        4,
-        4,
-        1,
-        1
-      ],
-      "fall_grass_special": [
-        20,
-        20,
-        10,
-        10,
-        10,
-        10,
-        5,
-        5,
-        4,
-        4,
-        1,
-        1
-      ],
-      "fall_surf": [
-        60,
-        30,
-        5,
-        4,
-        1
-      ],
-      "fall_surf_special": [
-        60,
-        30,
-        5,
-        4,
-        1
-      ],
-      "fall_super_rod": [
-        60,
-        30,
-        5,
-        4,
-        1
-      ],
-      "fall_super_rod_special": [
-        60,
-        30,
-        5,
-        4,
-        1
-      ],
       "summer_surf": [
         60,
         30,
@@ -103980,7 +103942,7 @@ overrides = {
         4,
         1
       ],
-      "summer_surf_special": [
+      "fall_surf": [
         60,
         30,
         5,
@@ -103994,7 +103956,21 @@ overrides = {
         4,
         1
       ],
+      "fall_super_rod": [
+        60,
+        30,
+        5,
+        4,
+        1
+      ],
       "summer_super_rod_special": [
+        60,
+        30,
+        5,
+        4,
+        1
+      ],
+      "fall_super_rod_special": [
         60,
         30,
         5,
@@ -104721,17 +104697,6 @@ overrides = {
             "mx": 18
           }
         ]
-      },
-      "gift": {
-        "rates": [
-          100
-        ],
-        "encs": [
-          {
-            "s": "Eevee",
-            "mn": 10
-          }
-        ]
       }
     },
     "icirruscity": {
@@ -105101,6 +105066,7 @@ overrides = {
       "name": "Aspertia City",
       "wilds": [
         "Luvdisc",
+        "Finneon",
         "Qwilfish",
         "Goldeen",
         "Basculin",
@@ -105121,22 +105087,22 @@ overrides = {
             "mx": 15
           },
           {
-            "s": "Qwilfish",
+            "s": "Finneon",
             "mn": 5,
             "mx": 15
           },
           {
-            "s": "Qwilfish",
+            "s": "Finneon",
             "mn": 5,
             "mx": 15
           },
           {
-            "s": "Qwilfish",
+            "s": "Finneon",
             "mn": 5,
             "mx": 15
           },
           {
-            "s": "Qwilfish",
+            "s": "Finneon",
             "mn": 5,
             "mx": 15
           }
@@ -105176,6 +105142,118 @@ overrides = {
             "mn": 5,
             "mx": 15
           }
+        ],
+        "name": "Spring Surf Special"
+      },
+      "summer_surf_special": {
+        "name": "Summer Surf Special",
+        "rates": [
+          60,
+          30,
+          5,
+          4,
+          1
+        ],
+        "encs": [
+          {
+            "s": "Finneon",
+            "mn": 5,
+            "mx": 15
+          },
+          {
+            "s": "Luvdisc",
+            "mn": 5,
+            "mx": 15
+          },
+          {
+            "s": "Luvdisc",
+            "mn": 5,
+            "mx": 15
+          },
+          {
+            "s": "Luvdisc",
+            "mn": 5,
+            "mx": 15
+          },
+          {
+            "s": "Luvdisc",
+            "mn": 5,
+            "mx": 15
+          }
+        ]
+      },
+      "fall_surf_special": {
+        "name": "Fall Surf Special",
+        "rates": [
+          60,
+          30,
+          5,
+          4,
+          1
+        ],
+        "encs": [
+          {
+            "s": "Finneon",
+            "mn": 5,
+            "mx": 15
+          },
+          {
+            "s": "Luvdisc",
+            "mn": 5,
+            "mx": 15
+          },
+          {
+            "s": "Luvdisc",
+            "mn": 5,
+            "mx": 15
+          },
+          {
+            "s": "Luvdisc",
+            "mn": 5,
+            "mx": 15
+          },
+          {
+            "s": "Luvdisc",
+            "mn": 5,
+            "mx": 15
+          }
+        ]
+      },
+      "winter_surf_special": {
+        "name": "Winter Surf Special",
+        "rates": [
+          60,
+          30,
+          5,
+          4,
+          1
+        ],
+        "encs": [
+          {
+            "s": "Finneon",
+            "mn": 5,
+            "mx": 15
+          },
+          {
+            "s": "Luvdisc",
+            "mn": 5,
+            "mx": 15
+          },
+          {
+            "s": "Luvdisc",
+            "mn": 5,
+            "mx": 15
+          },
+          {
+            "s": "Luvdisc",
+            "mn": 5,
+            "mx": 15
+          },
+          {
+            "s": "Luvdisc",
+            "mn": 5,
+            "mx": 15
+          }
         ]
       },
       "super_rod": {
@@ -105190,7 +105268,7 @@ overrides = {
           {
             "s": "Goldeen",
             "mn": 40,
-            "mx": 60
+            "mx": 70
           },
           {
             "s": "Basculin",
@@ -105199,17 +105277,17 @@ overrides = {
           },
           {
             "s": "Goldeen",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           },
           {
             "s": "Goldeen",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           },
           {
             "s": "Goldeen",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           }
         ]
@@ -105247,17 +105325,6 @@ overrides = {
             "s": "Seaking",
             "mn": 50,
             "mx": 70
-          }
-        ]
-      },
-      "gift": {
-        "rates": [
-          100
-        ],
-        "encs": [
-          {
-            "s": "Clamperl",
-            "mn": 5
           }
         ]
       }
@@ -105379,6 +105446,44 @@ overrides = {
             "mn": 50,
             "mx": 70
           }
+        ],
+        "name": "Spring Super Rod"
+      },
+      "winter_super_rod": {
+        "name": "Winter Super Rod",
+        "rates": [
+          60,
+          30,
+          5,
+          4,
+          1
+        ],
+        "encs": [
+          {
+            "s": "Finneon",
+            "mn": 40,
+            "mx": 70
+          },
+          {
+            "s": "Krabby",
+            "mn": 40,
+            "mx": 60
+          },
+          {
+            "s": "Finneon",
+            "mn": 40,
+            "mx": 70
+          },
+          {
+            "s": "Qwilfish",
+            "mn": 50,
+            "mx": 70
+          },
+          {
+            "s": "Qwilfish",
+            "mn": 50,
+            "mx": 70
+          }
         ]
       },
       "super_rod_special": {
@@ -105433,10 +105538,9 @@ overrides = {
       "name": "Humilau City",
       "wilds": [
         "Seadra",
-        "Wailmer",
+        "Cloyster",
         "Luvdisc",
-        "Shellder",
-        "Cloyster"
+        "Shellder"
       ],
       "surf": {
         "rates": [
@@ -105453,22 +105557,22 @@ overrides = {
             "mx": 45
           },
           {
-            "s": "Wailmer",
+            "s": "Cloyster",
             "mn": 30,
             "mx": 45
           },
           {
-            "s": "Wailmer",
+            "s": "Cloyster",
+            "mn": 30,
+            "mx": 45
+          },
+          {
+            "s": "Cloyster",
             "mn": 35,
             "mx": 45
           },
           {
-            "s": "Wailmer",
-            "mn": 35,
-            "mx": 45
-          },
-          {
-            "s": "Wailmer",
+            "s": "Cloyster",
             "mn": 35,
             "mx": 45
           }
@@ -105484,7 +105588,7 @@ overrides = {
         ],
         "encs": [
           {
-            "s": "Wailmer",
+            "s": "Cloyster",
             "mn": 35,
             "mx": 45
           },
@@ -105522,7 +105626,7 @@ overrides = {
           {
             "s": "Luvdisc",
             "mn": 40,
-            "mx": 60
+            "mx": 70
           },
           {
             "s": "Shellder",
@@ -105531,17 +105635,17 @@ overrides = {
           },
           {
             "s": "Luvdisc",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           },
           {
             "s": "Luvdisc",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           },
           {
             "s": "Luvdisc",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           }
         ]
@@ -105558,7 +105662,7 @@ overrides = {
           {
             "s": "Shellder",
             "mn": 40,
-            "mx": 60
+            "mx": 70
           },
           {
             "s": "Luvdisc",
@@ -105567,7 +105671,7 @@ overrides = {
           },
           {
             "s": "Shellder",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           },
           {
@@ -106667,22 +106771,22 @@ overrides = {
           },
           {
             "s": "Mawile",
-            "mn": 19,
+            "mn": 18,
             "mx": 21
           },
           {
             "s": "Mawile",
-            "mn": 19,
+            "mn": 18,
             "mx": 21
           },
           {
             "s": "Elgyem",
-            "mn": 19,
+            "mn": 18,
             "mx": 21
           },
           {
             "s": "Elgyem",
-            "mn": 19,
+            "mn": 18,
             "mx": 21
           },
           {
@@ -106697,22 +106801,22 @@ overrides = {
           },
           {
             "s": "Mawile",
-            "mn": 19,
+            "mn": 18,
             "mx": 21
           },
           {
             "s": "Elgyem",
-            "mn": 19,
+            "mn": 18,
             "mx": 21
           },
           {
             "s": "Mawile",
-            "mn": 19,
+            "mn": 18,
             "mx": 21
           },
           {
             "s": "Elgyem",
-            "mn": 19,
+            "mn": 18,
             "mx": 21
           }
         ]
@@ -106770,22 +106874,22 @@ overrides = {
           },
           {
             "s": "Mawile",
-            "mn": 19,
+            "mn": 18,
             "mx": 21
           },
           {
             "s": "Mawile",
-            "mn": 19,
+            "mn": 18,
             "mx": 21
           },
           {
             "s": "Elgyem",
-            "mn": 19,
+            "mn": 18,
             "mx": 21
           },
           {
             "s": "Elgyem",
-            "mn": 19,
+            "mn": 18,
             "mx": 21
           },
           {
@@ -106800,22 +106904,22 @@ overrides = {
           },
           {
             "s": "Mawile",
-            "mn": 19,
+            "mn": 18,
             "mx": 21
           },
           {
             "s": "Elgyem",
-            "mn": 19,
+            "mn": 18,
             "mx": 21
           },
           {
             "s": "Mawile",
-            "mn": 19,
+            "mn": 18,
             "mx": 21
           },
           {
             "s": "Elgyem",
-            "mn": 19,
+            "mn": 18,
             "mx": 21
           }
         ]
@@ -106857,22 +106961,22 @@ overrides = {
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
@@ -106887,22 +106991,22 @@ overrides = {
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           }
         ]
@@ -106944,22 +107048,22 @@ overrides = {
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
@@ -106974,22 +107078,22 @@ overrides = {
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           }
         ]
@@ -107031,22 +107135,22 @@ overrides = {
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
@@ -107061,22 +107165,22 @@ overrides = {
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           }
         ]
@@ -107118,22 +107222,22 @@ overrides = {
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
@@ -107148,22 +107252,22 @@ overrides = {
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           }
         ]
@@ -107205,22 +107309,22 @@ overrides = {
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
@@ -107235,22 +107339,22 @@ overrides = {
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           }
         ]
@@ -107292,22 +107396,22 @@ overrides = {
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
@@ -107322,22 +107426,22 @@ overrides = {
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Mawile",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Elgyem",
-            "mn": 28,
+            "mn": 27,
             "mx": 30
           }
         ]
@@ -107539,36 +107643,6 @@ overrides = {
           },
           {
             "s": "Kadabra",
-            "mn": 29,
-            "mx": 31
-          },
-          {
-            "s": "Minun",
-            "mn": 28,
-            "mx": 31
-          },
-          {
-            "s": "Kadabra",
-            "mn": 29,
-            "mx": 31
-          },
-          {
-            "s": "Plusle",
-            "mn": 28,
-            "mx": 31
-          },
-          {
-            "s": "Plusle",
-            "mn": 28,
-            "mx": 31
-          },
-          {
-            "s": "Plusle",
-            "mn": 28,
-            "mx": 31
-          },
-          {
-            "s": "Plusle",
             "mn": 28,
             "mx": 31
           },
@@ -107579,7 +107653,37 @@ overrides = {
           },
           {
             "s": "Kadabra",
-            "mn": 29,
+            "mn": 28,
+            "mx": 31
+          },
+          {
+            "s": "Plusle",
+            "mn": 28,
+            "mx": 31
+          },
+          {
+            "s": "Plusle",
+            "mn": 28,
+            "mx": 31
+          },
+          {
+            "s": "Plusle",
+            "mn": 28,
+            "mx": 31
+          },
+          {
+            "s": "Plusle",
+            "mn": 28,
+            "mx": 31
+          },
+          {
+            "s": "Minun",
+            "mn": 28,
+            "mx": 31
+          },
+          {
+            "s": "Kadabra",
+            "mn": 28,
             "mx": 31
           },
           {
@@ -107704,36 +107808,6 @@ overrides = {
           },
           {
             "s": "Kadabra",
-            "mn": 29,
-            "mx": 31
-          },
-          {
-            "s": "Minun",
-            "mn": 28,
-            "mx": 31
-          },
-          {
-            "s": "Kadabra",
-            "mn": 29,
-            "mx": 31
-          },
-          {
-            "s": "Plusle",
-            "mn": 28,
-            "mx": 31
-          },
-          {
-            "s": "Plusle",
-            "mn": 28,
-            "mx": 31
-          },
-          {
-            "s": "Plusle",
-            "mn": 28,
-            "mx": 31
-          },
-          {
-            "s": "Plusle",
             "mn": 28,
             "mx": 31
           },
@@ -107744,7 +107818,37 @@ overrides = {
           },
           {
             "s": "Kadabra",
-            "mn": 29,
+            "mn": 28,
+            "mx": 31
+          },
+          {
+            "s": "Plusle",
+            "mn": 28,
+            "mx": 31
+          },
+          {
+            "s": "Plusle",
+            "mn": 28,
+            "mx": 31
+          },
+          {
+            "s": "Plusle",
+            "mn": 28,
+            "mx": 31
+          },
+          {
+            "s": "Plusle",
+            "mn": 28,
+            "mx": 31
+          },
+          {
+            "s": "Minun",
+            "mn": 28,
+            "mx": 31
+          },
+          {
+            "s": "Kadabra",
+            "mn": 28,
             "mx": 31
           },
           {
@@ -110062,7 +110166,7 @@ overrides = {
         "Hariyama",
         "Rhydon",
         "Cradily",
-        "Armaldo",
+        "Donphan",
         "Unown"
       ],
       "grass": {
@@ -110093,16 +110197,11 @@ overrides = {
           },
           {
             "s": "Rhydon",
-            "mn": 48,
+            "mn": 47,
             "mx": 50
           },
           {
             "s": "Rhydon",
-            "mn": 48,
-            "mx": 50
-          },
-          {
-            "s": "Cradily",
             "mn": 47,
             "mx": 50
           },
@@ -110112,32 +110211,37 @@ overrides = {
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Cradily",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
+            "mn": 47,
+            "mx": 50
+          },
+          {
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           }
@@ -110236,10 +110340,10 @@ overrides = {
     "giantchasm": {
       "name": "Giant Chasm",
       "wilds": [
-        "Glaceon",
-        "Xatu",
+        "Rampardos",
+        "Weezing",
         "Ursaring",
-        "Beartic",
+        "Lickilicky",
         "Raticate",
         "Unown"
       ],
@@ -110260,247 +110364,12 @@ overrides = {
         ],
         "encs": [
           {
-            "s": "Glaceon",
+            "s": "Rampardos",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Xatu",
-            "mn": 45,
-            "mx": 47
-          },
-          {
-            "s": "Ursaring",
-            "mn": 45,
-            "mx": 47
-          },
-          {
-            "s": "Ursaring",
-            "mn": 45,
-            "mx": 47
-          },
-          {
-            "s": "Beartic",
-            "mn": 46,
-            "mx": 47
-          },
-          {
-            "s": "Beartic",
-            "mn": 45,
-            "mx": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 45,
-            "mx": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 44,
-            "mx": 47
-          }
-        ],
-        "name": "Spring Grass"
-      },
-      "summer_grass": {
-        "name": "Summer Grass",
-        "rates": [
-          20,
-          20,
-          10,
-          10,
-          10,
-          10,
-          5,
-          5,
-          4,
-          4,
-          1,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Glaceon",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Xatu",
-            "mn": 45,
-            "mx": 47
-          },
-          {
-            "s": "Ursaring",
-            "mn": 45,
-            "mx": 47
-          },
-          {
-            "s": "Ursaring",
-            "mn": 45,
-            "mx": 47
-          },
-          {
-            "s": "Beartic",
-            "mn": 45,
-            "mx": 47
-          },
-          {
-            "s": "Beartic",
-            "mn": 45,
-            "mx": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 44,
-            "mx": 47
-          }
-        ]
-      },
-      "fall_grass": {
-        "name": "Fall Grass",
-        "rates": [
-          20,
-          20,
-          10,
-          10,
-          10,
-          10,
-          5,
-          5,
-          4,
-          4,
-          1,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Glaceon",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Xatu",
-            "mn": 45,
-            "mx": 47
-          },
-          {
-            "s": "Ursaring",
-            "mn": 45,
-            "mx": 47
-          },
-          {
-            "s": "Ursaring",
-            "mn": 45,
-            "mx": 47
-          },
-          {
-            "s": "Beartic",
-            "mn": 45,
-            "mx": 47
-          },
-          {
-            "s": "Beartic",
-            "mn": 45,
-            "mx": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Raticate",
-            "mn": 44,
-            "mx": 47
-          }
-        ]
-      },
-      "winter_grass": {
-        "name": "Winter Grass",
-        "rates": [
-          20,
-          20,
-          10,
-          10,
-          10,
-          10,
-          5,
-          5,
-          4,
-          4,
-          1,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Glaceon",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Xatu",
+            "s": "Weezing",
             "mn": 44,
             "mx": 47
           },
@@ -110515,12 +110384,12 @@ overrides = {
             "mx": 47
           },
           {
-            "s": "Beartic",
+            "s": "Lickilicky",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Beartic",
+            "s": "Lickilicky",
             "mn": 44,
             "mx": 47
           },
@@ -110573,47 +110442,34 @@ overrides = {
         ],
         "encs": [
           {
-            "s": "Glaceon",
+            "s": "Rampardos",
             "mn": 49,
             "mx": 52
           },
           {
-            "s": "Xatu",
-            "mn": 50,
+            "s": "Weezing",
+            "mn": 49,
             "mx": 52
           },
           {
             "s": "Ursaring",
-            "mn": 50,
+            "mn": 49,
             "mx": 52
           },
           {
             "s": "Ursaring",
-            "mn": 50,
+            "mn": 49,
             "mx": 52
           },
           {
-            "s": "Beartic",
-            "mn": 51,
+            "s": "Lickilicky",
+            "mn": 49,
             "mx": 52
           },
           {
-            "s": "Beartic",
-            "mn": 50,
+            "s": "Lickilicky",
+            "mn": 49,
             "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 52
           },
           {
             "s": "Raticate",
@@ -110622,486 +110478,32 @@ overrides = {
           },
           {
             "s": "Raticate",
-            "mn": 52
+            "mn": 49,
+            "mx": 52
           },
           {
             "s": "Raticate",
             "mn": 49,
             "mx": 52
-          }
-        ],
-        "name": "Spring Grass Doubles"
-      },
-      "summer_grass_doubles": {
-        "name": "Summer Grass Doubles",
-        "rates": [
-          20,
-          20,
-          10,
-          10,
-          10,
-          10,
-          5,
-          5,
-          4,
-          4,
-          1,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Glaceon",
-            "mn": 50,
-            "mx": 52
           },
           {
-            "s": "Xatu",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Ursaring",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Ursaring",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Beartic",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Beartic",
-            "mn": 50,
+            "s": "Raticate",
+            "mn": 49,
             "mx": 52
           },
           {
             "s": "Raticate",
-            "mn": 50,
+            "mn": 49,
             "mx": 52
           },
           {
             "s": "Raticate",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 50,
-            "mx": 52
-          }
-        ]
-      },
-      "fall_grass_doubles": {
-        "name": "Fall Grass Doubles",
-        "rates": [
-          20,
-          20,
-          10,
-          10,
-          10,
-          10,
-          5,
-          5,
-          4,
-          4,
-          1,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Glaceon",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Xatu",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Ursaring",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Ursaring",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Beartic",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Beartic",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 50,
-            "mx": 52
-          }
-        ]
-      },
-      "winter_grass_doubles": {
-        "name": "Winter Grass Doubles",
-        "rates": [
-          20,
-          20,
-          10,
-          10,
-          10,
-          10,
-          5,
-          5,
-          4,
-          4,
-          1,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Glaceon",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Xatu",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Ursaring",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Ursaring",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Beartic",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Beartic",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 50,
-            "mx": 52
-          },
-          {
-            "s": "Raticate",
-            "mn": 50,
+            "mn": 49,
             "mx": 52
           }
         ]
       },
       "grass_special": {
-        "rates": [
-          20,
-          20,
-          10,
-          10,
-          10,
-          10,
-          5,
-          5,
-          4,
-          4,
-          1,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 45,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 45,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 46,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 46,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 47
-          }
-        ],
-        "name": "Spring Grass Special"
-      },
-      "summer_grass_special": {
-        "name": "Summer Grass Special",
-        "rates": [
-          20,
-          20,
-          10,
-          10,
-          10,
-          10,
-          5,
-          5,
-          4,
-          4,
-          1,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          }
-        ]
-      },
-      "fall_grass_special": {
-        "name": "Fall Grass Special",
-        "rates": [
-          20,
-          20,
-          10,
-          10,
-          10,
-          10,
-          5,
-          5,
-          4,
-          4,
-          1,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Unown",
-            "mn": 44,
-            "mx": 47
-          }
-        ]
-      },
-      "winter_grass_special": {
-        "name": "Winter Grass Special",
         "rates": [
           20,
           20,
@@ -111197,8 +110599,8 @@ overrides = {
         "Cryogonal",
         "Jynx",
         "Vanilluxe",
-        "Rampardos",
-        "Bastiodon",
+        "Glaceon",
+        "Dewgong",
         "Unown",
         "Feebas",
         "Poliwag",
@@ -111243,42 +110645,42 @@ overrides = {
             "mx": 47
           },
           {
-            "s": "Rampardos",
+            "s": "Glaceon",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Rampardos",
+            "s": "Glaceon",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Bastiodon",
+            "s": "Dewgong",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Bastiodon",
+            "s": "Dewgong",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Bastiodon",
+            "s": "Dewgong",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Bastiodon",
+            "s": "Dewgong",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Bastiodon",
+            "s": "Dewgong",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Bastiodon",
+            "s": "Dewgong",
             "mn": 44,
             "mx": 47
           }
@@ -111526,15 +110928,10 @@ overrides = {
     "giantchasm2": {
       "name": "Giant Chasm 2",
       "wilds": [
-        "Cryogonal",
-        "Jynx",
-        "Vanilluxe",
         "Rampardos",
-        "Bastiodon",
-        "Glaceon",
-        "Xatu",
+        "Weezing",
         "Ursaring",
-        "Beartic",
+        "Lickilicky",
         "Raticate",
         "Unown"
       ],
@@ -111555,62 +110952,62 @@ overrides = {
         ],
         "encs": [
           {
-            "s": "Cryogonal",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Jynx",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Vanilluxe",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Vanilluxe",
-            "mn": 44,
-            "mx": 47
-          },
-          {
             "s": "Rampardos",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Rampardos",
+            "s": "Weezing",
+            "mn": 45,
+            "mx": 47
+          },
+          {
+            "s": "Ursaring",
+            "mn": 45,
+            "mx": 47
+          },
+          {
+            "s": "Ursaring",
+            "mn": 45,
+            "mx": 47
+          },
+          {
+            "s": "Lickilicky",
+            "mn": 45,
+            "mx": 47
+          },
+          {
+            "s": "Lickilicky",
+            "mn": 45,
+            "mx": 47
+          },
+          {
+            "s": "Raticate",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Bastiodon",
+            "s": "Raticate",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Bastiodon",
+            "s": "Raticate",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Bastiodon",
+            "s": "Raticate",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Bastiodon",
+            "s": "Raticate",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Bastiodon",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Bastiodon",
+            "s": "Raticate",
             "mn": 44,
             "mx": 47
           }
@@ -111633,33 +111030,33 @@ overrides = {
         ],
         "encs": [
           {
-            "s": "Glaceon",
+            "s": "Rampardos",
             "mn": 49,
             "mx": 52
           },
           {
-            "s": "Xatu",
-            "mn": 50,
+            "s": "Weezing",
+            "mn": 49,
             "mx": 52
           },
           {
             "s": "Ursaring",
-            "mn": 50,
+            "mn": 49,
             "mx": 52
           },
           {
             "s": "Ursaring",
-            "mn": 50,
+            "mn": 49,
             "mx": 52
           },
           {
-            "s": "Beartic",
-            "mn": 51,
+            "s": "Lickilicky",
+            "mn": 49,
             "mx": 52
           },
           {
-            "s": "Beartic",
-            "mn": 51,
+            "s": "Lickilicky",
+            "mn": 49,
             "mx": 52
           },
           {
@@ -111776,12 +111173,13 @@ overrides = {
     "giantchasm3": {
       "name": "Giant Chasm 3",
       "wilds": [
-        "Glaceon",
-        "Xatu",
+        "Rampardos",
+        "Weezing",
         "Ursaring",
-        "Beartic",
+        "Lickilicky",
         "Raticate",
-        "Unown"
+        "Unown",
+        "Xatu"
       ],
       "grass": {
         "rates": [
@@ -111800,33 +111198,33 @@ overrides = {
         ],
         "encs": [
           {
-            "s": "Glaceon",
+            "s": "Rampardos",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Xatu",
-            "mn": 44,
-            "mx": 47
-          },
-          {
-            "s": "Ursaring",
-            "mn": 44,
+            "s": "Weezing",
+            "mn": 45,
             "mx": 47
           },
           {
             "s": "Ursaring",
-            "mn": 44,
+            "mn": 45,
             "mx": 47
           },
           {
-            "s": "Beartic",
-            "mn": 44,
+            "s": "Ursaring",
+            "mn": 45,
             "mx": 47
           },
           {
-            "s": "Beartic",
-            "mn": 44,
+            "s": "Lickilicky",
+            "mn": 45,
+            "mx": 47
+          },
+          {
+            "s": "Lickilicky",
+            "mn": 45,
             "mx": 47
           },
           {
@@ -111878,33 +111276,192 @@ overrides = {
         ],
         "encs": [
           {
-            "s": "Glaceon",
+            "s": "Rampardos",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Weezing",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Ursaring",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Ursaring",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Lickilicky",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Lickilicky",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Raticate",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Raticate",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Raticate",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Raticate",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Raticate",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Raticate",
+            "mn": 49,
+            "mx": 52
+          }
+        ],
+        "name": "Spring Grass Doubles"
+      },
+      "fall_grass_doubles": {
+        "name": "Fall Grass Doubles",
+        "rates": [
+          20,
+          20,
+          10,
+          10,
+          10,
+          10,
+          5,
+          5,
+          4,
+          4,
+          1,
+          1
+        ],
+        "encs": [
+          {
+            "s": "Rampardos",
             "mn": 49,
             "mx": 52
           },
           {
             "s": "Xatu",
-            "mn": 50,
+            "mn": 49,
             "mx": 52
           },
           {
             "s": "Ursaring",
-            "mn": 50,
+            "mn": 49,
             "mx": 52
           },
           {
             "s": "Ursaring",
-            "mn": 50,
+            "mn": 49,
             "mx": 52
           },
           {
-            "s": "Beartic",
-            "mn": 51,
+            "s": "Lickilicky",
+            "mn": 49,
             "mx": 52
           },
           {
-            "s": "Beartic",
-            "mn": 51,
+            "s": "Lickilicky",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Raticate",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Raticate",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Raticate",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Raticate",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Raticate",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Raticate",
+            "mn": 49,
+            "mx": 52
+          }
+        ]
+      },
+      "winter_grass_doubles": {
+        "name": "Winter Grass Doubles",
+        "rates": [
+          20,
+          20,
+          10,
+          10,
+          10,
+          10,
+          5,
+          5,
+          4,
+          4,
+          1,
+          1
+        ],
+        "encs": [
+          {
+            "s": "Rampardos",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Xatu",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Ursaring",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Ursaring",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Lickilicky",
+            "mn": 49,
+            "mx": 52
+          },
+          {
+            "s": "Lickilicky",
+            "mn": 49,
             "mx": 52
           },
           {
@@ -112024,8 +111581,8 @@ overrides = {
         "Cryogonal",
         "Jynx",
         "Vanilluxe",
-        "Rampardos",
-        "Bastiodon",
+        "Glaceon",
+        "Dewgong",
         "Unown",
         "Feebas",
         "Poliwag",
@@ -112070,42 +111627,42 @@ overrides = {
             "mx": 47
           },
           {
-            "s": "Rampardos",
+            "s": "Glaceon",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Rampardos",
+            "s": "Glaceon",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Bastiodon",
+            "s": "Dewgong",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Bastiodon",
+            "s": "Dewgong",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Bastiodon",
+            "s": "Dewgong",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Bastiodon",
+            "s": "Dewgong",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Bastiodon",
+            "s": "Dewgong",
             "mn": 44,
             "mx": 47
           },
           {
-            "s": "Bastiodon",
+            "s": "Dewgong",
             "mn": 44,
             "mx": 47
           }
@@ -113772,8 +113329,8 @@ overrides = {
     "undellabay": {
       "name": "Undella Bay",
       "wilds": [
-        "Cloyster",
-        "Lumineon",
+        "Basculin",
+        "Qwilfish",
         "Chinchou",
         "Remoraid",
         "Lanturn",
@@ -113789,28 +113346,28 @@ overrides = {
         ],
         "encs": [
           {
-            "s": "Cloyster",
+            "s": "Basculin",
             "mn": 25,
             "mx": 40
           },
           {
-            "s": "Lumineon",
+            "s": "Qwilfish",
             "mn": 25,
             "mx": 40
           },
           {
-            "s": "Lumineon",
-            "mn": 30,
+            "s": "Qwilfish",
+            "mn": 25,
             "mx": 40
           },
           {
-            "s": "Lumineon",
-            "mn": 30,
+            "s": "Qwilfish",
+            "mn": 25,
             "mx": 40
           },
           {
-            "s": "Lumineon",
-            "mn": 30,
+            "s": "Qwilfish",
+            "mn": 25,
             "mx": 40
           }
         ]
@@ -113825,28 +113382,28 @@ overrides = {
         ],
         "encs": [
           {
-            "s": "Lumineon",
+            "s": "Qwilfish",
             "mn": 25,
             "mx": 40
           },
           {
-            "s": "Cloyster",
+            "s": "Basculin",
             "mn": 25,
             "mx": 40
           },
           {
-            "s": "Cloyster",
-            "mn": 30,
+            "s": "Basculin",
+            "mn": 25,
             "mx": 40
           },
           {
-            "s": "Cloyster",
-            "mn": 30,
+            "s": "Basculin",
+            "mn": 25,
             "mx": 40
           },
           {
-            "s": "Cloyster",
-            "mn": 30,
+            "s": "Basculin",
+            "mn": 25,
             "mx": 40
           }
         ]
@@ -113863,7 +113420,7 @@ overrides = {
           {
             "s": "Chinchou",
             "mn": 40,
-            "mx": 60
+            "mx": 70
           },
           {
             "s": "Remoraid",
@@ -113872,17 +113429,17 @@ overrides = {
           },
           {
             "s": "Chinchou",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           },
           {
             "s": "Chinchou",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           },
           {
             "s": "Chinchou",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           }
         ]
@@ -113925,14 +113482,9 @@ overrides = {
       },
       "static": {
         "rates": [
-          100,
           100
         ],
         "encs": [
-          {
-            "s": "Jellicent",
-            "mn": 40
-          },
           {
             "s": "Unown",
             "mn": 40
@@ -114965,8 +114517,8 @@ overrides = {
         "Sandslash",
         "Seviper",
         "Sudowoodo",
-        "Unown",
-        "Flareon"
+        "Marowak",
+        "Unown"
       ],
       "grass": {
         "rates": [
@@ -114995,7 +114547,22 @@ overrides = {
             "mx": 34
           },
           {
-            "s": "Sandslash",
+            "s": "Sudowoodo",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Marowak",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Sudowoodo",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Marowak",
             "mn": 31,
             "mx": 34
           },
@@ -115010,17 +114577,12 @@ overrides = {
             "mx": 34
           },
           {
-            "s": "Sudowoodo",
+            "s": "Sandslash",
             "mn": 31,
             "mx": 34
           },
           {
-            "s": "Sudowoodo",
-            "mn": 31,
-            "mx": 34
-          },
-          {
-            "s": "Sudowoodo",
+            "s": "Marowak",
             "mn": 31,
             "mx": 34
           },
@@ -115030,17 +114592,7 @@ overrides = {
             "mx": 34
           },
           {
-            "s": "Seviper",
-            "mn": 31,
-            "mx": 34
-          },
-          {
-            "s": "Sudowoodo",
-            "mn": 31,
-            "mx": 34
-          },
-          {
-            "s": "Sudowoodo",
+            "s": "Marowak",
             "mn": 31,
             "mx": 34
           }
@@ -115073,7 +114625,22 @@ overrides = {
             "mx": 34
           },
           {
-            "s": "Sandslash",
+            "s": "Sudowoodo",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Marowak",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Sudowoodo",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Marowak",
             "mn": 31,
             "mx": 34
           },
@@ -115088,17 +114655,12 @@ overrides = {
             "mx": 34
           },
           {
-            "s": "Sudowoodo",
+            "s": "Sandslash",
             "mn": 31,
             "mx": 34
           },
           {
-            "s": "Sudowoodo",
-            "mn": 31,
-            "mx": 34
-          },
-          {
-            "s": "Sudowoodo",
+            "s": "Marowak",
             "mn": 31,
             "mx": 34
           },
@@ -115108,257 +114670,9 @@ overrides = {
             "mx": 34
           },
           {
-            "s": "Seviper",
+            "s": "Marowak",
             "mn": 31,
             "mx": 34
-          },
-          {
-            "s": "Sudowoodo",
-            "mn": 31,
-            "mx": 34
-          },
-          {
-            "s": "Sudowoodo",
-            "mn": 31,
-            "mx": 34
-          }
-        ],
-        "name": "Spring Grass Doubles"
-      },
-      "summer_grass_doubles": {
-        "name": "Summer Grass Doubles",
-        "rates": [
-          20,
-          20,
-          10,
-          10,
-          10,
-          10,
-          5,
-          5,
-          4,
-          4,
-          1,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Sandslash",
-            "mn": 35,
-            "mx": 38
-          },
-          {
-            "s": "Seviper",
-            "mn": 35,
-            "mx": 38
-          },
-          {
-            "s": "Sudowoodo",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Sudowoodo",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Flareon",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Flareon",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Sandslash",
-            "mn": 35,
-            "mx": 38
-          },
-          {
-            "s": "Seviper",
-            "mn": 35,
-            "mx": 38
-          },
-          {
-            "s": "Sudowoodo",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Flareon",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Sudowoodo",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Flareon",
-            "mn": 36,
-            "mx": 38
-          }
-        ]
-      },
-      "fall_grass_doubles": {
-        "name": "Fall Grass Doubles",
-        "rates": [
-          20,
-          20,
-          10,
-          10,
-          10,
-          10,
-          5,
-          5,
-          4,
-          4,
-          1,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Sandslash",
-            "mn": 35,
-            "mx": 38
-          },
-          {
-            "s": "Seviper",
-            "mn": 35,
-            "mx": 38
-          },
-          {
-            "s": "Sudowoodo",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Sudowoodo",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Flareon",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Flareon",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Sandslash",
-            "mn": 35,
-            "mx": 38
-          },
-          {
-            "s": "Seviper",
-            "mn": 35,
-            "mx": 38
-          },
-          {
-            "s": "Sudowoodo",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Flareon",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Sudowoodo",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Flareon",
-            "mn": 36,
-            "mx": 38
-          }
-        ]
-      },
-      "winter_grass_doubles": {
-        "name": "Winter Grass Doubles",
-        "rates": [
-          20,
-          20,
-          10,
-          10,
-          10,
-          10,
-          5,
-          5,
-          4,
-          4,
-          1,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Sandslash",
-            "mn": 35,
-            "mx": 38
-          },
-          {
-            "s": "Seviper",
-            "mn": 35,
-            "mx": 38
-          },
-          {
-            "s": "Sudowoodo",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Sudowoodo",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Flareon",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Flareon",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Sandslash",
-            "mn": 35,
-            "mx": 38
-          },
-          {
-            "s": "Seviper",
-            "mn": 35,
-            "mx": 38
-          },
-          {
-            "s": "Sudowoodo",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Flareon",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Sudowoodo",
-            "mn": 36,
-            "mx": 38
-          },
-          {
-            "s": "Flareon",
-            "mn": 36,
-            "mx": 38
           }
         ]
       },
@@ -117460,7 +116774,6 @@ overrides = {
       "wilds": [
         "Dunsparce",
         "Haunter",
-        "Marowak",
         "Porygon"
       ],
       "grass": {
@@ -117490,50 +116803,54 @@ overrides = {
             "mx": 34
           },
           {
-            "s": "Marowak",
-            "mn": 32,
+            "s": "Dunsparce",
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Porygon",
-            "mn": 32,
+            "mn": 31,
             "mx": 34
           },
           {
-            "s": "Marowak",
-            "mn": 33,
+            "s": "Haunter",
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Porygon",
-            "mn": 32,
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Dunsparce",
-            "mn": 33,
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Porygon",
-            "mn": 33,
+            "mn": 31,
             "mx": 34
           },
           {
-            "s": "Marowak",
-            "mn": 34
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
           },
           {
-            "s": "Haunter",
-            "mn": 34
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
-            "s": "Marowak",
-            "mn": 34
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           }
         ]
       }
@@ -117543,7 +116860,6 @@ overrides = {
       "wilds": [
         "Dunsparce",
         "Haunter",
-        "Marowak",
         "Porygon"
       ],
       "grass": {
@@ -117573,50 +116889,54 @@ overrides = {
             "mx": 34
           },
           {
-            "s": "Marowak",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 32,
+            "s": "Dunsparce",
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Porygon",
-            "mn": 33,
-            "mx": 34
-          },
-          {
-            "s": "Porygon",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Porygon",
-            "mn": 33,
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 33,
+            "mn": 31,
             "mx": 34
           },
           {
-            "s": "Marowak",
-            "mn": 34
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Dunsparce",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
           },
           {
-            "s": "Dunsparce",
-            "mn": 34
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
-            "s": "Marowak",
-            "mn": 34
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Haunter",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           }
         ]
       }
@@ -117626,8 +116946,7 @@ overrides = {
       "wilds": [
         "Dunsparce",
         "Haunter",
-        "Porygon",
-        "Marowak"
+        "Porygon"
       ],
       "grass": {
         "rates": [
@@ -117656,50 +116975,54 @@ overrides = {
             "mx": 34
           },
           {
-            "s": "Porygon",
-            "mn": 32,
+            "s": "Dunsparce",
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Porygon",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 33,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 33,
-            "mx": 34
-          },
-          {
-            "s": "Porygon",
-            "mn": 33,
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Dunsparce",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
           },
           {
-            "s": "Dunsparce",
-            "mn": 34
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           }
         ]
       }
@@ -117709,8 +117032,7 @@ overrides = {
       "wilds": [
         "Dunsparce",
         "Haunter",
-        "Porygon",
-        "Marowak"
+        "Porygon"
       ],
       "grass": {
         "rates": [
@@ -117739,50 +117061,54 @@ overrides = {
             "mx": 34
           },
           {
-            "s": "Porygon",
-            "mn": 32,
+            "s": "Dunsparce",
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Porygon",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 33,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 33,
-            "mx": 34
-          },
-          {
-            "s": "Porygon",
-            "mn": 33,
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Dunsparce",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
           },
           {
-            "s": "Dunsparce",
-            "mn": 34
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           }
         ]
       }
@@ -117792,8 +117118,7 @@ overrides = {
       "wilds": [
         "Dunsparce",
         "Haunter",
-        "Porygon",
-        "Marowak"
+        "Porygon"
       ],
       "grass": {
         "rates": [
@@ -117822,50 +117147,54 @@ overrides = {
             "mx": 34
           },
           {
-            "s": "Porygon",
-            "mn": 32,
+            "s": "Dunsparce",
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Porygon",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 33,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 33,
-            "mx": 34
-          },
-          {
-            "s": "Porygon",
-            "mn": 33,
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Dunsparce",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
           },
           {
-            "s": "Dunsparce",
-            "mn": 34
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           }
         ]
       }
@@ -117875,8 +117204,7 @@ overrides = {
       "wilds": [
         "Dunsparce",
         "Haunter",
-        "Porygon",
-        "Marowak"
+        "Porygon"
       ],
       "grass": {
         "rates": [
@@ -117905,50 +117233,54 @@ overrides = {
             "mx": 34
           },
           {
-            "s": "Porygon",
-            "mn": 32,
+            "s": "Dunsparce",
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Porygon",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 33,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 33,
-            "mx": 34
-          },
-          {
-            "s": "Porygon",
-            "mn": 33,
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Dunsparce",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
           },
           {
-            "s": "Dunsparce",
-            "mn": 34
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           }
         ]
       }
@@ -117958,8 +117290,7 @@ overrides = {
       "wilds": [
         "Dunsparce",
         "Haunter",
-        "Porygon",
-        "Marowak"
+        "Porygon"
       ],
       "grass": {
         "rates": [
@@ -117988,50 +117319,54 @@ overrides = {
             "mx": 34
           },
           {
-            "s": "Porygon",
-            "mn": 32,
+            "s": "Dunsparce",
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Porygon",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 33,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 33,
-            "mx": 34
-          },
-          {
-            "s": "Porygon",
-            "mn": 33,
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Dunsparce",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
           },
           {
-            "s": "Dunsparce",
-            "mn": 34
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           }
         ]
       }
@@ -118041,8 +117376,7 @@ overrides = {
       "wilds": [
         "Dunsparce",
         "Haunter",
-        "Porygon",
-        "Marowak"
+        "Porygon"
       ],
       "grass": {
         "rates": [
@@ -118071,50 +117405,54 @@ overrides = {
             "mx": 34
           },
           {
-            "s": "Porygon",
-            "mn": 32,
+            "s": "Dunsparce",
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Porygon",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 33,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 33,
-            "mx": 34
-          },
-          {
-            "s": "Porygon",
-            "mn": 33,
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Dunsparce",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
           },
           {
-            "s": "Dunsparce",
-            "mn": 34
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           }
         ]
       }
@@ -118124,8 +117462,7 @@ overrides = {
       "wilds": [
         "Dunsparce",
         "Haunter",
-        "Porygon",
-        "Marowak"
+        "Porygon"
       ],
       "grass": {
         "rates": [
@@ -118154,50 +117491,54 @@ overrides = {
             "mx": 34
           },
           {
-            "s": "Porygon",
-            "mn": 32,
+            "s": "Dunsparce",
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Porygon",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 33,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 33,
-            "mx": 34
-          },
-          {
-            "s": "Porygon",
-            "mn": 33,
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Dunsparce",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
           },
           {
-            "s": "Dunsparce",
-            "mn": 34
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           }
         ]
       }
@@ -118207,8 +117548,7 @@ overrides = {
       "wilds": [
         "Dunsparce",
         "Haunter",
-        "Porygon",
-        "Marowak"
+        "Porygon"
       ],
       "grass": {
         "rates": [
@@ -118237,50 +117577,54 @@ overrides = {
             "mx": 34
           },
           {
-            "s": "Porygon",
-            "mn": 32,
+            "s": "Dunsparce",
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Porygon",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 33,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 32,
-            "mx": 34
-          },
-          {
-            "s": "Marowak",
-            "mn": 33,
-            "mx": 34
-          },
-          {
-            "s": "Porygon",
-            "mn": 33,
+            "mn": 31,
             "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Dunsparce",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           },
           {
             "s": "Haunter",
-            "mn": 34
+            "mn": 31,
+            "mx": 34
           },
           {
-            "s": "Dunsparce",
-            "mn": 34
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
+          },
+          {
+            "s": "Porygon",
+            "mn": 31,
+            "mx": 34
           }
         ]
       }
@@ -118292,7 +117636,7 @@ overrides = {
         "Hariyama",
         "Rhydon",
         "Cradily",
-        "Armaldo",
+        "Donphan",
         "Feebas",
         "Poliwag",
         "Basculin",
@@ -118327,204 +117671,50 @@ overrides = {
           },
           {
             "s": "Rhydon",
-            "mn": 48,
+            "mn": 47,
             "mx": 50
           },
           {
             "s": "Rhydon",
-            "mn": 48,
+            "mn": 47,
             "mx": 50
           },
           {
             "s": "Cradily",
-            "mn": 49,
+            "mn": 47,
             "mx": 50
           },
           {
             "s": "Cradily",
-            "mn": 49,
+            "mn": 47,
             "mx": 50
           },
           {
-            "s": "Cradily",
+            "s": "Donphan",
+            "mn": 47,
+            "mx": 50
+          },
+          {
+            "s": "Donphan",
+            "mn": 47,
+            "mx": 50
+          },
+          {
+            "s": "Donphan",
             "mn": 50
           },
           {
-            "s": "Druddigon",
-            "mn": 50
-          },
-          {
-            "s": "Hariyama",
-            "mn": 50
-          },
-          {
-            "s": "Rhydon",
-            "mn": 50
-          },
-          {
-            "s": "Hariyama",
-            "mn": 50
-          },
-          {
-            "s": "Rhydon",
-            "mn": 50
-          }
-        ],
-        "name": "Spring Grass"
-      },
-      "fall_grass": {
-        "name": "Fall Grass",
-        "rates": [
-          20,
-          20,
-          10,
-          10,
-          10,
-          10,
-          5,
-          5,
-          4,
-          4,
-          1,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Druddigon",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Hariyama",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Rhydon",
-            "mn": 48,
-            "mx": 50
-          },
-          {
-            "s": "Rhydon",
-            "mn": 48,
-            "mx": 50
-          },
-          {
-            "s": "Cradily",
-            "mn": 47,
-            "mx": 50
-          },
-          {
-            "s": "Cradily",
-            "mn": 47,
-            "mx": 50
-          },
-          {
-            "s": "Armaldo",
-            "mn": 47,
-            "mx": 50
-          },
-          {
-            "s": "Armaldo",
-            "mn": 47,
-            "mx": 50
-          },
-          {
-            "s": "Armaldo",
-            "mn": 47,
-            "mx": 50
-          },
-          {
-            "s": "Armaldo",
-            "mn": 47,
-            "mx": 50
-          },
-          {
-            "s": "Armaldo",
-            "mn": 47,
-            "mx": 50
-          },
-          {
-            "s": "Armaldo",
-            "mn": 47,
-            "mx": 50
-          }
-        ]
-      },
-      "winter_grass": {
-        "name": "Winter Grass",
-        "rates": [
-          20,
-          20,
-          10,
-          10,
-          10,
-          10,
-          5,
-          5,
-          4,
-          4,
-          1,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Druddigon",
-            "mn": 47,
-            "mx": 50
-          },
-          {
-            "s": "Hariyama",
-            "mn": 47,
-            "mx": 50
-          },
-          {
-            "s": "Rhydon",
-            "mn": 48,
-            "mx": 50
-          },
-          {
-            "s": "Rhydon",
-            "mn": 48,
-            "mx": 50
-          },
-          {
-            "s": "Cradily",
-            "mn": 47,
-            "mx": 50
-          },
-          {
-            "s": "Cradily",
-            "mn": 47,
-            "mx": 50
-          },
-          {
-            "s": "Armaldo",
-            "mn": 47,
-            "mx": 50
-          },
-          {
-            "s": "Armaldo",
-            "mn": 47,
-            "mx": 50
-          },
-          {
-            "s": "Armaldo",
-            "mn": 47,
-            "mx": 50
-          },
-          {
-            "s": "Armaldo",
-            "mn": 47,
-            "mx": 50
-          },
-          {
-            "s": "Armaldo",
-            "mn": 47,
-            "mx": 50
-          },
-          {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           }
@@ -118564,81 +117754,6 @@ overrides = {
             "mn": 40,
             "mx": 50
           }
-        ],
-        "name": "Spring Surf"
-      },
-      "fall_surf": {
-        "name": "Fall Surf",
-        "rates": [
-          60,
-          30,
-          5,
-          4,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          },
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          },
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          },
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          },
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          }
-        ]
-      },
-      "winter_surf": {
-        "name": "Winter Surf",
-        "rates": [
-          60,
-          30,
-          5,
-          4,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          },
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          },
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          },
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          },
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          }
         ]
       },
       "surf_special": {
@@ -118673,81 +117788,6 @@ overrides = {
           {
             "s": "Feebas",
             "mn": 40,
-            "mx": 50
-          }
-        ],
-        "name": "Spring Surf Special"
-      },
-      "fall_surf_special": {
-        "name": "Fall Surf Special",
-        "rates": [
-          60,
-          30,
-          5,
-          4,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          },
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          },
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          },
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          },
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          }
-        ]
-      },
-      "winter_surf_special": {
-        "name": "Winter Surf Special",
-        "rates": [
-          60,
-          30,
-          5,
-          4,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          },
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          },
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          },
-          {
-            "s": "Feebas",
-            "mn": 35,
-            "mx": 50
-          },
-          {
-            "s": "Feebas",
-            "mn": 35,
             "mx": 50
           }
         ]
@@ -118786,81 +117826,6 @@ overrides = {
             "mn": 50,
             "mx": 55
           }
-        ],
-        "name": "Spring Super Rod"
-      },
-      "fall_super_rod": {
-        "name": "Fall Super Rod",
-        "rates": [
-          60,
-          30,
-          5,
-          4,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Poliwag",
-            "mn": 40,
-            "mx": 55
-          },
-          {
-            "s": "Basculin",
-            "mn": 40,
-            "mx": 55
-          },
-          {
-            "s": "Poliwag",
-            "mn": 40,
-            "mx": 55
-          },
-          {
-            "s": "Poliwag",
-            "mn": 40,
-            "mx": 55
-          },
-          {
-            "s": "Poliwag",
-            "mn": 40,
-            "mx": 55
-          }
-        ]
-      },
-      "winter_super_rod": {
-        "name": "Winter Super Rod",
-        "rates": [
-          60,
-          30,
-          5,
-          4,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Poliwag",
-            "mn": 40,
-            "mx": 55
-          },
-          {
-            "s": "Basculin",
-            "mn": 40,
-            "mx": 55
-          },
-          {
-            "s": "Poliwag",
-            "mn": 40,
-            "mx": 55
-          },
-          {
-            "s": "Poliwag",
-            "mn": 40,
-            "mx": 55
-          },
-          {
-            "s": "Poliwag",
-            "mn": 40,
-            "mx": 55
-          }
         ]
       },
       "super_rod_special": {
@@ -118897,81 +117862,6 @@ overrides = {
             "mn": 50,
             "mx": 60
           }
-        ],
-        "name": "Spring Super Rod Special"
-      },
-      "fall_super_rod_special": {
-        "name": "Fall Super Rod Special",
-        "rates": [
-          60,
-          30,
-          5,
-          4,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Poliwhirl",
-            "mn": 40,
-            "mx": 60
-          },
-          {
-            "s": "Basculin",
-            "mn": 40,
-            "mx": 60
-          },
-          {
-            "s": "Poliwhirl",
-            "mn": 40,
-            "mx": 60
-          },
-          {
-            "s": "Poliwrath",
-            "mn": 50,
-            "mx": 60
-          },
-          {
-            "s": "Poliwrath",
-            "mn": 50,
-            "mx": 60
-          }
-        ]
-      },
-      "winter_super_rod_special": {
-        "name": "Winter Super Rod Special",
-        "rates": [
-          60,
-          30,
-          5,
-          4,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Poliwhirl",
-            "mn": 40,
-            "mx": 60
-          },
-          {
-            "s": "Basculin",
-            "mn": 40,
-            "mx": 60
-          },
-          {
-            "s": "Poliwhirl",
-            "mn": 40,
-            "mx": 60
-          },
-          {
-            "s": "Poliwrath",
-            "mn": 50,
-            "mx": 60
-          },
-          {
-            "s": "Poliwrath",
-            "mn": 50,
-            "mx": 60
-          }
         ]
       }
     },
@@ -118979,9 +117869,9 @@ overrides = {
       "name": "Victory Road Outside",
       "wilds": [
         "Nuzleaf",
-        "Lickilicky",
-        "Donphan",
+        "Bastiodon",
         "Accelgor",
+        "Armaldo",
         "Exeggcute",
         "Unown"
       ],
@@ -119007,27 +117897,27 @@ overrides = {
             "mx": 50
           },
           {
-            "s": "Lickilicky",
+            "s": "Bastiodon",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Donphan",
-            "mn": 48,
-            "mx": 50
-          },
-          {
-            "s": "Donphan",
+            "s": "Accelgor",
             "mn": 48,
             "mx": 50
           },
           {
             "s": "Accelgor",
+            "mn": 48,
+            "mx": 50
+          },
+          {
+            "s": "Armaldo",
             "mn": 49,
             "mx": 50
           },
           {
-            "s": "Accelgor",
+            "s": "Armaldo",
             "mn": 49,
             "mx": 50
           },
@@ -119079,17 +117969,17 @@ overrides = {
             "mx": 55
           },
           {
-            "s": "Lickilicky",
+            "s": "Bastiodon",
             "mn": 52,
             "mx": 55
           },
           {
-            "s": "Donphan",
+            "s": "Armaldo",
             "mn": 52,
             "mx": 55
           },
           {
-            "s": "Donphan",
+            "s": "Armaldo",
             "mn": 52,
             "mx": 55
           },
@@ -119218,8 +118108,8 @@ overrides = {
       "name": "Victory Road Outside 2",
       "wilds": [
         "Nuzleaf",
-        "Lickilicky",
-        "Donphan",
+        "Bastiodon",
+        "Armaldo",
         "Accelgor",
         "Exeggcute",
         "Unown",
@@ -119252,53 +118142,59 @@ overrides = {
             "mx": 50
           },
           {
-            "s": "Lickilicky",
+            "s": "Bastiodon",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Donphan",
-            "mn": 48,
+            "s": "Armaldo",
+            "mn": 47,
             "mx": 50
           },
           {
-            "s": "Donphan",
-            "mn": 48,
-            "mx": 50
-          },
-          {
-            "s": "Accelgor",
-            "mn": 49,
+            "s": "Armaldo",
+            "mn": 47,
             "mx": 50
           },
           {
             "s": "Accelgor",
-            "mn": 49,
+            "mn": 47,
+            "mx": 50
+          },
+          {
+            "s": "Accelgor",
+            "mn": 47,
             "mx": 50
           },
           {
             "s": "Exeggcute",
-            "mn": 50
+            "mn": 47,
+            "mx": 50
           },
           {
             "s": "Exeggcute",
-            "mn": 50
+            "mn": 47,
+            "mx": 50
           },
           {
             "s": "Exeggcute",
-            "mn": 50
+            "mn": 47,
+            "mx": 50
           },
           {
             "s": "Exeggcute",
-            "mn": 50
+            "mn": 47,
+            "mx": 50
           },
           {
             "s": "Exeggcute",
-            "mn": 50
+            "mn": 47,
+            "mx": 50
           },
           {
             "s": "Exeggcute",
-            "mn": 50
+            "mn": 47,
+            "mx": 50
           }
         ]
       },
@@ -119324,17 +118220,17 @@ overrides = {
             "mx": 55
           },
           {
-            "s": "Lickilicky",
+            "s": "Bastiodon",
             "mn": 52,
             "mx": 55
           },
           {
-            "s": "Donphan",
+            "s": "Armaldo",
             "mn": 52,
             "mx": 55
           },
           {
-            "s": "Donphan",
+            "s": "Armaldo",
             "mn": 52,
             "mx": 55
           },
@@ -119610,7 +118506,7 @@ overrides = {
         "Hariyama",
         "Rhydon",
         "Cradily",
-        "Armaldo",
+        "Donphan",
         "Unown"
       ],
       "grass": {
@@ -119660,32 +118556,32 @@ overrides = {
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           }
@@ -119777,9 +118673,8 @@ overrides = {
         "Hariyama",
         "Rhydon",
         "Cradily",
-        "Armaldo",
+        "Donphan",
         "Unown",
-        "Phione",
         "Feebas",
         "Poliwag",
         "Basculin",
@@ -119814,16 +118709,11 @@ overrides = {
           },
           {
             "s": "Rhydon",
-            "mn": 48,
+            "mn": 47,
             "mx": 50
           },
           {
             "s": "Rhydon",
-            "mn": 48,
-            "mx": 50
-          },
-          {
-            "s": "Cradily",
             "mn": 47,
             "mx": 50
           },
@@ -119833,32 +118723,37 @@ overrides = {
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Cradily",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
+            "mn": 47,
+            "mx": 50
+          },
+          {
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           }
@@ -119952,27 +118847,27 @@ overrides = {
         ],
         "encs": [
           {
-            "s": "Phione",
+            "s": "Feebas",
             "mn": 40,
             "mx": 50
           },
           {
-            "s": "Phione",
+            "s": "Feebas",
             "mn": 40,
             "mx": 50
           },
           {
-            "s": "Phione",
+            "s": "Feebas",
             "mn": 40,
             "mx": 50
           },
           {
-            "s": "Phione",
+            "s": "Feebas",
             "mn": 40,
             "mx": 50
           },
           {
-            "s": "Phione",
+            "s": "Feebas",
             "mn": 40,
             "mx": 50
           }
@@ -120091,11 +118986,10 @@ overrides = {
       "name": "Victory Road Outside 3",
       "wilds": [
         "Nuzleaf",
-        "Lickilicky",
-        "Donphan",
+        "Bastiodon",
+        "Armaldo",
         "Accelgor",
         "Exeggcute",
-        "Electabuzz",
         "Unown"
       ],
       "grass": {
@@ -120120,53 +119014,59 @@ overrides = {
             "mx": 50
           },
           {
-            "s": "Lickilicky",
+            "s": "Bastiodon",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Donphan",
-            "mn": 48,
+            "s": "Armaldo",
+            "mn": 47,
             "mx": 50
           },
           {
-            "s": "Donphan",
-            "mn": 48,
-            "mx": 50
-          },
-          {
-            "s": "Accelgor",
-            "mn": 49,
+            "s": "Armaldo",
+            "mn": 47,
             "mx": 50
           },
           {
             "s": "Accelgor",
-            "mn": 49,
+            "mn": 47,
+            "mx": 50
+          },
+          {
+            "s": "Accelgor",
+            "mn": 47,
             "mx": 50
           },
           {
             "s": "Exeggcute",
-            "mn": 50
+            "mn": 47,
+            "mx": 50
           },
           {
             "s": "Exeggcute",
-            "mn": 50
+            "mn": 47,
+            "mx": 50
           },
           {
             "s": "Exeggcute",
-            "mn": 50
+            "mn": 47,
+            "mx": 50
           },
           {
             "s": "Exeggcute",
-            "mn": 50
+            "mn": 47,
+            "mx": 50
           },
           {
             "s": "Exeggcute",
-            "mn": 50
+            "mn": 47,
+            "mx": 50
           },
           {
             "s": "Exeggcute",
-            "mn": 50
+            "mn": 47,
+            "mx": 50
           }
         ]
       },
@@ -120187,7 +119087,7 @@ overrides = {
         ],
         "encs": [
           {
-            "s": "Lickilicky",
+            "s": "Bastiodon",
             "mn": 52,
             "mx": 55
           },
@@ -120197,48 +119097,54 @@ overrides = {
             "mx": 55
           },
           {
-            "s": "Electabuzz",
-            "mn": 53,
+            "s": "Armaldo",
+            "mn": 52,
             "mx": 55
           },
           {
-            "s": "Electabuzz",
-            "mn": 53,
+            "s": "Armaldo",
+            "mn": 52,
             "mx": 55
           },
           {
-            "s": "Donphan",
-            "mn": 54,
+            "s": "Exeggcute",
+            "mn": 52,
             "mx": 55
           },
           {
-            "s": "Donphan",
-            "mn": 54,
+            "s": "Exeggcute",
+            "mn": 52,
             "mx": 55
           },
           {
             "s": "Nuzleaf",
-            "mn": 55
+            "mn": 52,
+            "mx": 55
           },
           {
             "s": "Nuzleaf",
-            "mn": 55
+            "mn": 52,
+            "mx": 55
           },
           {
             "s": "Nuzleaf",
-            "mn": 55
+            "mn": 52,
+            "mx": 55
           },
           {
             "s": "Nuzleaf",
-            "mn": 55
+            "mn": 52,
+            "mx": 55
           },
           {
             "s": "Nuzleaf",
-            "mn": 55
+            "mn": 52,
+            "mx": 55
           },
           {
             "s": "Nuzleaf",
-            "mn": 55
+            "mn": 52,
+            "mx": 55
           }
         ]
       },
@@ -120328,7 +119234,7 @@ overrides = {
         "Hariyama",
         "Rhydon",
         "Cradily",
-        "Armaldo",
+        "Donphan",
         "Unown"
       ],
       "grass": {
@@ -120378,32 +119284,32 @@ overrides = {
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           }
@@ -120495,7 +119401,7 @@ overrides = {
         "Hariyama",
         "Rhydon",
         "Cradily",
-        "Armaldo",
+        "Donphan",
         "Phione",
         "Poliwag",
         "Basculin",
@@ -120549,32 +119455,32 @@ overrides = {
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           }
@@ -120729,8 +119635,8 @@ overrides = {
       "name": "Victory Road Outside 4",
       "wilds": [
         "Nuzleaf",
-        "Lickilicky",
-        "Donphan",
+        "Bastiodon",
+        "Armaldo",
         "Accelgor",
         "Exeggcute",
         "Unown",
@@ -120762,17 +119668,17 @@ overrides = {
             "mx": 50
           },
           {
-            "s": "Lickilicky",
+            "s": "Bastiodon",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Donphan",
+            "s": "Armaldo",
             "mn": 48,
             "mx": 50
           },
           {
-            "s": "Donphan",
+            "s": "Armaldo",
             "mn": 48,
             "mx": 50
           },
@@ -120834,17 +119740,17 @@ overrides = {
             "mx": 55
           },
           {
-            "s": "Lickilicky",
+            "s": "Bastiodon",
             "mn": 52,
             "mx": 55
           },
           {
-            "s": "Donphan",
+            "s": "Armaldo",
             "mn": 52,
             "mx": 55
           },
           {
-            "s": "Donphan",
+            "s": "Armaldo",
             "mn": 52,
             "mx": 55
           },
@@ -121120,7 +120026,7 @@ overrides = {
         "Hariyama",
         "Rhydon",
         "Cradily",
-        "Armaldo",
+        "Donphan",
         "Unown"
       ],
       "grass": {
@@ -121170,32 +120076,32 @@ overrides = {
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           },
           {
-            "s": "Armaldo",
+            "s": "Donphan",
             "mn": 47,
             "mx": 50
           }
@@ -123520,12 +122426,13 @@ overrides = {
     "seasidecave": {
       "name": "Seaside Cave",
       "wilds": [
-        "Octillery",
+        "Glalie",
         "Hitmontop",
         "Hitmonlee",
         "Hitmonchan",
-        "Dewgong",
+        "Beartic",
         "Unown",
+        "Phione",
         "Feebas",
         "Luvdisc",
         "Shellder",
@@ -123548,7 +122455,7 @@ overrides = {
         ],
         "encs": [
           {
-            "s": "Octillery",
+            "s": "Glalie",
             "mn": 34,
             "mx": 37
           },
@@ -123559,50 +122466,132 @@ overrides = {
           },
           {
             "s": "Hitmonlee",
-            "mn": 35,
+            "mn": 34,
             "mx": 37
           },
           {
             "s": "Hitmonlee",
-            "mn": 35,
+            "mn": 34,
             "mx": 37
           },
           {
             "s": "Hitmonchan",
-            "mn": 35,
+            "mn": 34,
             "mx": 37
           },
           {
             "s": "Hitmonchan",
-            "mn": 35,
+            "mn": 34,
             "mx": 37
           },
           {
-            "s": "Dewgong",
-            "mn": 37
-          },
-          {
-            "s": "Dewgong",
-            "mn": 37
-          },
-          {
-            "s": "Dewgong",
-            "mn": 36,
+            "s": "Beartic",
+            "mn": 34,
             "mx": 37
           },
           {
-            "s": "Dewgong",
-            "mn": 36,
+            "s": "Beartic",
+            "mn": 34,
             "mx": 37
           },
           {
-            "s": "Dewgong",
-            "mn": 36,
+            "s": "Beartic",
+            "mn": 34,
             "mx": 37
           },
           {
-            "s": "Dewgong",
-            "mn": 36,
+            "s": "Beartic",
+            "mn": 34,
+            "mx": 37
+          },
+          {
+            "s": "Beartic",
+            "mn": 34,
+            "mx": 37
+          },
+          {
+            "s": "Beartic",
+            "mn": 34,
+            "mx": 37
+          }
+        ],
+        "name": "Spring Grass"
+      },
+      "winter_grass": {
+        "name": "Winter Grass",
+        "rates": [
+          20,
+          20,
+          10,
+          10,
+          10,
+          10,
+          5,
+          5,
+          4,
+          4,
+          1,
+          1
+        ],
+        "encs": [
+          {
+            "s": "Phione",
+            "mn": 34,
+            "mx": 37
+          },
+          {
+            "s": "Hitmontop",
+            "mn": 34,
+            "mx": 37
+          },
+          {
+            "s": "Hitmonlee",
+            "mn": 34,
+            "mx": 37
+          },
+          {
+            "s": "Hitmonlee",
+            "mn": 34,
+            "mx": 37
+          },
+          {
+            "s": "Hitmonchan",
+            "mn": 34,
+            "mx": 37
+          },
+          {
+            "s": "Hitmonchan",
+            "mn": 34,
+            "mx": 37
+          },
+          {
+            "s": "Beartic",
+            "mn": 34,
+            "mx": 37
+          },
+          {
+            "s": "Beartic",
+            "mn": 34,
+            "mx": 37
+          },
+          {
+            "s": "Beartic",
+            "mn": 34,
+            "mx": 37
+          },
+          {
+            "s": "Beartic",
+            "mn": 34,
+            "mx": 37
+          },
+          {
+            "s": "Beartic",
+            "mn": 34,
+            "mx": 37
+          },
+          {
+            "s": "Beartic",
+            "mn": 34,
             "mx": 37
           }
         ]
@@ -123625,51 +122614,63 @@ overrides = {
         "encs": [
           {
             "s": "Unown",
-            "mn": 34
+            "mn": 34,
+            "mx": 37
           },
           {
             "s": "Unown",
-            "mn": 34
+            "mn": 34,
+            "mx": 37
           },
           {
             "s": "Unown",
-            "mn": 35
+            "mn": 34,
+            "mx": 37
           },
           {
             "s": "Unown",
-            "mn": 35
+            "mn": 34,
+            "mx": 37
           },
           {
             "s": "Unown",
-            "mn": 36
+            "mn": 34,
+            "mx": 37
           },
           {
             "s": "Unown",
-            "mn": 36
+            "mn": 34,
+            "mx": 37
           },
           {
             "s": "Unown",
-            "mn": 37
+            "mn": 34,
+            "mx": 37
           },
           {
             "s": "Unown",
-            "mn": 37
+            "mn": 34,
+            "mx": 37
           },
           {
             "s": "Unown",
-            "mn": 37
+            "mn": 34,
+            "mx": 37
           },
           {
             "s": "Unown",
-            "mn": 37
+            "mn": 34,
+            "mx": 37
           },
           {
             "s": "Unown",
-            "mn": 37
+            "mn": 34,
+            "mx": 37
           },
           {
             "s": "Unown",
-            "mn": 37
+            "mn": 34,
+            "mx": 37
           }
         ]
       },
@@ -123694,17 +122695,17 @@ overrides = {
           },
           {
             "s": "Feebas",
-            "mn": 30,
+            "mn": 25,
             "mx": 40
           },
           {
             "s": "Feebas",
-            "mn": 30,
+            "mn": 25,
             "mx": 40
           },
           {
             "s": "Feebas",
-            "mn": 30,
+            "mn": 25,
             "mx": 40
           }
         ]
@@ -123730,17 +122731,17 @@ overrides = {
           },
           {
             "s": "Feebas",
-            "mn": 30,
+            "mn": 25,
             "mx": 40
           },
           {
             "s": "Feebas",
-            "mn": 30,
+            "mn": 25,
             "mx": 40
           },
           {
             "s": "Feebas",
-            "mn": 30,
+            "mn": 25,
             "mx": 40
           }
         ]
@@ -123757,7 +122758,7 @@ overrides = {
           {
             "s": "Luvdisc",
             "mn": 40,
-            "mx": 60
+            "mx": 70
           },
           {
             "s": "Shellder",
@@ -123766,17 +122767,17 @@ overrides = {
           },
           {
             "s": "Luvdisc",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           },
           {
             "s": "Luvdisc",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           },
           {
             "s": "Luvdisc",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           }
         ]
@@ -123793,7 +122794,7 @@ overrides = {
           {
             "s": "Shellder",
             "mn": 40,
-            "mx": 60
+            "mx": 70
           },
           {
             "s": "Luvdisc",
@@ -123802,7 +122803,7 @@ overrides = {
           },
           {
             "s": "Shellder",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           },
           {
@@ -123832,11 +122833,11 @@ overrides = {
     "seasidecave2": {
       "name": "Seaside Cave 2",
       "wilds": [
-        "Octillery",
+        "Phione",
         "Hitmontop",
         "Hitmonlee",
         "Hitmonchan",
-        "Dewgong",
+        "Beartic",
         "Unown"
       ],
       "grass": {
@@ -123856,62 +122857,64 @@ overrides = {
         ],
         "encs": [
           {
-            "s": "Octillery",
-            "mn": 39,
-            "mx": 42
+            "s": "Phione",
+            "mn": 34,
+            "mx": 37
           },
           {
             "s": "Hitmontop",
-            "mn": 39,
-            "mx": 42
+            "mn": 34,
+            "mx": 37
           },
           {
             "s": "Hitmonlee",
-            "mn": 40,
-            "mx": 42
+            "mn": 34,
+            "mx": 37
           },
           {
             "s": "Hitmonlee",
-            "mn": 40,
-            "mx": 42
+            "mn": 34,
+            "mx": 37
           },
           {
             "s": "Hitmonchan",
-            "mn": 40,
-            "mx": 42
+            "mn": 34,
+            "mx": 37
           },
           {
             "s": "Hitmonchan",
-            "mn": 40,
-            "mx": 42
+            "mn": 34,
+            "mx": 37
           },
           {
-            "s": "Dewgong",
-            "mn": 42
+            "s": "Beartic",
+            "mn": 34,
+            "mx": 37
           },
           {
-            "s": "Dewgong",
-            "mn": 42
+            "s": "Beartic",
+            "mn": 34,
+            "mx": 37
           },
           {
-            "s": "Dewgong",
-            "mn": 41,
-            "mx": 42
+            "s": "Beartic",
+            "mn": 34,
+            "mx": 37
           },
           {
-            "s": "Dewgong",
-            "mn": 41,
-            "mx": 42
+            "s": "Beartic",
+            "mn": 34,
+            "mx": 37
           },
           {
-            "s": "Dewgong",
-            "mn": 41,
-            "mx": 42
+            "s": "Beartic",
+            "mn": 34,
+            "mx": 37
           },
           {
-            "s": "Dewgong",
-            "mn": 41,
-            "mx": 42
+            "s": "Beartic",
+            "mn": 34,
+            "mx": 37
           }
         ]
       },
@@ -123933,51 +122936,63 @@ overrides = {
         "encs": [
           {
             "s": "Unown",
-            "mn": 39
+            "mn": 39,
+            "mx": 42
           },
           {
             "s": "Unown",
-            "mn": 39
+            "mn": 39,
+            "mx": 42
           },
           {
             "s": "Unown",
-            "mn": 40
+            "mn": 39,
+            "mx": 42
           },
           {
             "s": "Unown",
-            "mn": 40
+            "mn": 39,
+            "mx": 42
           },
           {
             "s": "Unown",
-            "mn": 41
+            "mn": 39,
+            "mx": 42
           },
           {
             "s": "Unown",
-            "mn": 41
+            "mn": 39,
+            "mx": 42
           },
           {
             "s": "Unown",
-            "mn": 42
+            "mn": 39,
+            "mx": 42
           },
           {
             "s": "Unown",
-            "mn": 42
+            "mn": 39,
+            "mx": 42
           },
           {
             "s": "Unown",
-            "mn": 42
+            "mn": 39,
+            "mx": 42
           },
           {
             "s": "Unown",
-            "mn": 42
+            "mn": 39,
+            "mx": 42
           },
           {
             "s": "Unown",
-            "mn": 42
+            "mn": 39,
+            "mx": 42
           },
           {
             "s": "Unown",
-            "mn": 42
+            "mn": 39,
+            "mx": 42
           }
         ]
       }
@@ -124347,7 +123362,7 @@ overrides = {
     "driftveildrawbridge": {
       "name": "Driftveil Drawbridge",
       "wilds": [
-        "Ducklett",
+        "Pidgeotto",
         "FarfetchD",
         "Fearow",
         "Chatot"
@@ -124369,7 +123384,7 @@ overrides = {
         ],
         "encs": [
           {
-            "s": "Ducklett",
+            "s": "Pidgeotto",
             "mn": 23,
             "mx": 26
           },
@@ -124399,7 +123414,7 @@ overrides = {
             "mx": 26
           },
           {
-            "s": "Ducklett",
+            "s": "Pidgeotto",
             "mn": 23,
             "mx": 26
           },
@@ -124438,6 +123453,7 @@ overrides = {
         "Stunfisk",
         "Quagsire",
         "Golduck",
+        "Octillery",
         "Unown",
         "Feebas",
         "Carvanha",
@@ -124491,30 +123507,34 @@ overrides = {
             "mx": 39
           },
           {
-            "s": "Quagsire",
-            "mn": 38,
+            "s": "Octillery",
+            "mn": 37,
             "mx": 39
           },
           {
-            "s": "Golduck",
-            "mn": 38,
+            "s": "Octillery",
+            "mn": 37,
             "mx": 39
           },
           {
-            "s": "Stunfisk",
-            "mn": 39
+            "s": "Octillery",
+            "mn": 37,
+            "mx": 39
           },
           {
-            "s": "Shuckle",
-            "mn": 39
+            "s": "Octillery",
+            "mn": 37,
+            "mx": 39
           },
           {
-            "s": "Shuckle",
-            "mn": 39
+            "s": "Octillery",
+            "mn": 37,
+            "mx": 39
           },
           {
-            "s": "Stunfisk",
-            "mn": 39
+            "s": "Octillery",
+            "mn": 37,
+            "mx": 39
           }
         ]
       },
@@ -124546,49 +123566,53 @@ overrides = {
           },
           {
             "s": "Quagsire",
-            "mn": 41,
+            "mn": 40,
             "mx": 43
           },
           {
             "s": "Quagsire",
-            "mn": 41,
+            "mn": 40,
             "mx": 43
           },
           {
             "s": "Stunfisk",
-            "mn": 41,
+            "mn": 40,
             "mx": 43
           },
           {
             "s": "Stunfisk",
-            "mn": 41,
+            "mn": 40,
             "mx": 43
           },
           {
-            "s": "Stunfisk",
-            "mn": 42,
+            "s": "Octillery",
+            "mn": 40,
             "mx": 43
           },
           {
-            "s": "Quagsire",
-            "mn": 42,
+            "s": "Octillery",
+            "mn": 40,
             "mx": 43
           },
           {
-            "s": "Shuckle",
-            "mn": 43
+            "s": "Octillery",
+            "mn": 40,
+            "mx": 43
           },
           {
-            "s": "Golduck",
-            "mn": 43
+            "s": "Octillery",
+            "mn": 40,
+            "mx": 43
           },
           {
-            "s": "Golduck",
-            "mn": 43
+            "s": "Octillery",
+            "mn": 40,
+            "mx": 43
           },
           {
-            "s": "Shuckle",
-            "mn": 43
+            "s": "Octillery",
+            "mn": 40,
+            "mx": 43
           }
         ]
       },
@@ -124610,51 +123634,63 @@ overrides = {
         "encs": [
           {
             "s": "Unown",
-            "mn": 36
+            "mn": 36,
+            "mx": 39
           },
           {
             "s": "Unown",
-            "mn": 36
+            "mn": 36,
+            "mx": 39
           },
           {
             "s": "Unown",
-            "mn": 37
+            "mn": 36,
+            "mx": 39
           },
           {
             "s": "Unown",
-            "mn": 37
+            "mn": 36,
+            "mx": 39
           },
           {
             "s": "Unown",
-            "mn": 38
+            "mn": 36,
+            "mx": 39
           },
           {
             "s": "Unown",
-            "mn": 38
+            "mn": 36,
+            "mx": 39
           },
           {
             "s": "Unown",
-            "mn": 39
+            "mn": 36,
+            "mx": 39
           },
           {
             "s": "Unown",
-            "mn": 39
+            "mn": 36,
+            "mx": 39
           },
           {
             "s": "Unown",
-            "mn": 39
+            "mn": 36,
+            "mx": 39
           },
           {
             "s": "Unown",
-            "mn": 39
+            "mn": 36,
+            "mx": 39
           },
           {
             "s": "Unown",
-            "mn": 39
+            "mn": 36,
+            "mx": 39
           },
           {
             "s": "Unown",
-            "mn": 39
+            "mn": 36,
+            "mx": 39
           }
         ]
       },
@@ -124679,17 +123715,17 @@ overrides = {
           },
           {
             "s": "Feebas",
-            "mn": 30,
+            "mn": 25,
             "mx": 40
           },
           {
             "s": "Feebas",
-            "mn": 30,
+            "mn": 25,
             "mx": 40
           },
           {
             "s": "Feebas",
-            "mn": 30,
+            "mn": 25,
             "mx": 40
           }
         ]
@@ -124715,17 +123751,17 @@ overrides = {
           },
           {
             "s": "Feebas",
-            "mn": 30,
+            "mn": 25,
             "mx": 40
           },
           {
             "s": "Feebas",
-            "mn": 30,
+            "mn": 25,
             "mx": 40
           },
           {
             "s": "Feebas",
-            "mn": 30,
+            "mn": 25,
             "mx": 40
           }
         ]
@@ -124742,7 +123778,7 @@ overrides = {
           {
             "s": "Carvanha",
             "mn": 40,
-            "mx": 60
+            "mx": 70
           },
           {
             "s": "Basculin",
@@ -124751,17 +123787,17 @@ overrides = {
           },
           {
             "s": "Carvanha",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           },
           {
             "s": "Carvanha",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           },
           {
             "s": "Carvanha",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           }
         ]
@@ -126568,14 +125604,9 @@ overrides = {
       },
       "static": {
         "rates": [
-          100,
           100
         ],
         "encs": [
-          {
-            "s": "Mandibuzz",
-            "mn": 25
-          },
           {
             "s": "Unown",
             "mn": 25
@@ -128126,6 +127157,7 @@ overrides = {
         "Ninjask",
         "Tropius",
         "Emolga",
+        "Ducklett",
         "Unown"
       ],
       "grass": {
@@ -128175,32 +127207,32 @@ overrides = {
             "mx": 33
           },
           {
-            "s": "Butterfree",
+            "s": "Ducklett",
             "mn": 30,
             "mx": 33
           },
           {
-            "s": "Ninjask",
+            "s": "Ducklett",
             "mn": 30,
             "mx": 33
           },
           {
-            "s": "Tropius",
+            "s": "Ducklett",
             "mn": 30,
             "mx": 33
           },
           {
-            "s": "Emolga",
+            "s": "Ducklett",
             "mn": 30,
             "mx": 33
           },
           {
-            "s": "Tropius",
+            "s": "Ducklett",
             "mn": 30,
             "mx": 33
           },
           {
-            "s": "Emolga",
+            "s": "Ducklett",
             "mn": 30,
             "mx": 33
           }
@@ -128253,32 +127285,32 @@ overrides = {
             "mx": 36
           },
           {
-            "s": "Butterfree",
+            "s": "Ducklett",
             "mn": 33,
             "mx": 36
           },
           {
-            "s": "Ninjask",
+            "s": "Ducklett",
             "mn": 33,
             "mx": 36
           },
           {
-            "s": "Tropius",
+            "s": "Ducklett",
             "mn": 33,
             "mx": 36
           },
           {
-            "s": "Emolga",
+            "s": "Ducklett",
             "mn": 33,
             "mx": 36
           },
           {
-            "s": "Tropius",
+            "s": "Ducklett",
             "mn": 33,
             "mx": 36
           },
           {
-            "s": "Emolga",
+            "s": "Ducklett",
             "mn": 33,
             "mx": 36
           }
@@ -128368,7 +127400,7 @@ overrides = {
       "wilds": [
         "Lunatone",
         "Solrock",
-        "Duskull",
+        "Gothita",
         "Spoink"
       ],
       "grass": {
@@ -128398,47 +127430,54 @@ overrides = {
             "mx": 30
           },
           {
-            "s": "Duskull",
-            "mn": 28,
+            "s": "Gothita",
+            "mn": 27,
             "mx": 30
           },
           {
-            "s": "Duskull",
-            "mn": 28,
-            "mx": 30
-          },
-          {
-            "s": "Spoink",
-            "mn": 29,
+            "s": "Gothita",
+            "mn": 27,
             "mx": 30
           },
           {
             "s": "Spoink",
-            "mn": 29
+            "mn": 27,
+            "mx": 30
           },
           {
             "s": "Spoink",
-            "mn": 30
+            "mn": 27,
+            "mx": 30
           },
           {
-            "s": "Duskull",
-            "mn": 30
+            "s": "Spoink",
+            "mn": 27,
+            "mx": 30
+          },
+          {
+            "s": "Gothita",
+            "mn": 27,
+            "mx": 30
           },
           {
             "s": "Solrock",
-            "mn": 30
+            "mn": 27,
+            "mx": 30
           },
           {
             "s": "Lunatone",
-            "mn": 30
+            "mn": 27,
+            "mx": 30
           },
           {
             "s": "Lunatone",
-            "mn": 30
+            "mn": 27,
+            "mx": 30
           },
           {
             "s": "Solrock",
-            "mn": 30
+            "mn": 27,
+            "mx": 30
           }
         ]
       },
@@ -128459,7 +127498,7 @@ overrides = {
       "wilds": [
         "Solrock",
         "Lunatone",
-        "Duskull",
+        "Gothita",
         "Spoink"
       ],
       "grass": {
@@ -128489,48 +127528,54 @@ overrides = {
             "mx": 31
           },
           {
-            "s": "Duskull",
-            "mn": 29,
+            "s": "Gothita",
+            "mn": 28,
             "mx": 31
           },
           {
-            "s": "Duskull",
-            "mn": 29,
-            "mx": 31
-          },
-          {
-            "s": "Spoink",
-            "mn": 30,
+            "s": "Gothita",
+            "mn": 28,
             "mx": 31
           },
           {
             "s": "Spoink",
-            "mn": 30,
+            "mn": 28,
             "mx": 31
           },
           {
             "s": "Spoink",
-            "mn": 31
+            "mn": 28,
+            "mx": 31
           },
           {
-            "s": "Duskull",
-            "mn": 31
+            "s": "Spoink",
+            "mn": 28,
+            "mx": 31
+          },
+          {
+            "s": "Gothita",
+            "mn": 28,
+            "mx": 31
           },
           {
             "s": "Solrock",
-            "mn": 31
+            "mn": 28,
+            "mx": 31
           },
           {
             "s": "Lunatone",
-            "mn": 31
+            "mn": 28,
+            "mx": 31
           },
           {
             "s": "Lunatone",
-            "mn": 31
+            "mn": 28,
+            "mx": 31
           },
           {
             "s": "Solrock",
-            "mn": 31
+            "mn": 28,
+            "mx": 31
           }
         ]
       }
@@ -128540,7 +127585,7 @@ overrides = {
       "wilds": [
         "Solrock",
         "Lunatone",
-        "Duskull",
+        "Gothita",
         "Spoink"
       ],
       "grass": {
@@ -128570,48 +127615,54 @@ overrides = {
             "mx": 32
           },
           {
-            "s": "Duskull",
-            "mn": 30,
+            "s": "Gothita",
+            "mn": 29,
             "mx": 32
           },
           {
-            "s": "Duskull",
-            "mn": 30,
-            "mx": 32
-          },
-          {
-            "s": "Spoink",
-            "mn": 31,
+            "s": "Gothita",
+            "mn": 29,
             "mx": 32
           },
           {
             "s": "Spoink",
-            "mn": 31,
+            "mn": 29,
             "mx": 32
           },
           {
             "s": "Spoink",
-            "mn": 32
+            "mn": 29,
+            "mx": 32
           },
           {
-            "s": "Duskull",
-            "mn": 32
+            "s": "Spoink",
+            "mn": 29,
+            "mx": 32
+          },
+          {
+            "s": "Gothita",
+            "mn": 29,
+            "mx": 32
           },
           {
             "s": "Solrock",
-            "mn": 32
+            "mn": 29,
+            "mx": 32
           },
           {
             "s": "Lunatone",
-            "mn": 32
+            "mn": 29,
+            "mx": 32
           },
           {
             "s": "Lunatone",
-            "mn": 32
+            "mn": 29,
+            "mx": 32
           },
           {
             "s": "Solrock",
-            "mn": 32
+            "mn": 29,
+            "mx": 32
           }
         ]
       }
@@ -128621,7 +127672,7 @@ overrides = {
       "wilds": [
         "Lunatone",
         "Solrock",
-        "Duskull",
+        "Gothita",
         "Spoink"
       ],
       "grass": {
@@ -128651,48 +127702,54 @@ overrides = {
             "mx": 33
           },
           {
-            "s": "Duskull",
-            "mn": 31,
+            "s": "Gothita",
+            "mn": 30,
             "mx": 33
           },
           {
-            "s": "Duskull",
-            "mn": 31,
+            "s": "Gothita",
+            "mn": 30,
             "mx": 33
           },
           {
             "s": "Spoink",
-            "mn": 33
-          },
-          {
-            "s": "Spoink",
-            "mn": 33
-          },
-          {
-            "s": "Spoink",
-            "mn": 32,
+            "mn": 30,
             "mx": 33
           },
           {
-            "s": "Duskull",
-            "mn": 32,
+            "s": "Spoink",
+            "mn": 30,
+            "mx": 33
+          },
+          {
+            "s": "Spoink",
+            "mn": 30,
+            "mx": 33
+          },
+          {
+            "s": "Gothita",
+            "mn": 30,
             "mx": 33
           },
           {
             "s": "Lunatone",
-            "mn": 33
+            "mn": 30,
+            "mx": 33
           },
           {
             "s": "Solrock",
-            "mn": 33
+            "mn": 30,
+            "mx": 33
           },
           {
             "s": "Solrock",
-            "mn": 33
+            "mn": 30,
+            "mx": 33
           },
           {
             "s": "Lunatone",
-            "mn": 33
+            "mn": 30,
+            "mx": 33
           }
         ]
       }
@@ -129723,13 +128780,94 @@ overrides = {
       "name": "Route 9",
       "wilds": [
         "Zebstrika",
-        "Weezing",
+        "Xatu",
         "Golduck",
         "Flaaffy",
         "Electrode",
-        "Unown"
+        "Unown",
+        "Weezing"
       ],
       "grass": {
+        "rates": [
+          20,
+          20,
+          10,
+          10,
+          10,
+          10,
+          5,
+          5,
+          4,
+          4,
+          1,
+          1
+        ],
+        "encs": [
+          {
+            "s": "Zebstrika",
+            "mn": 37,
+            "mx": 40
+          },
+          {
+            "s": "Xatu",
+            "mn": 37,
+            "mx": 40
+          },
+          {
+            "s": "Golduck",
+            "mn": 37,
+            "mx": 40
+          },
+          {
+            "s": "Golduck",
+            "mn": 37,
+            "mx": 40
+          },
+          {
+            "s": "Flaaffy",
+            "mn": 37,
+            "mx": 40
+          },
+          {
+            "s": "Flaaffy",
+            "mn": 37,
+            "mx": 40
+          },
+          {
+            "s": "Electrode",
+            "mn": 37,
+            "mx": 40
+          },
+          {
+            "s": "Electrode",
+            "mn": 37,
+            "mx": 40
+          },
+          {
+            "s": "Electrode",
+            "mn": 37,
+            "mx": 40
+          },
+          {
+            "s": "Electrode",
+            "mn": 37,
+            "mx": 40
+          },
+          {
+            "s": "Electrode",
+            "mn": 37,
+            "mx": 40
+          },
+          {
+            "s": "Electrode",
+            "mn": 37,
+            "mx": 40
+          }
+        ],
+        "name": "Spring Grass"
+      },
+      "winter_grass": {
+        "name": "Winter Grass",
         "rates": [
           20,
           20,
@@ -129829,7 +128967,7 @@ overrides = {
             "mx": 44
           },
           {
-            "s": "Weezing",
+            "s": "Xatu",
             "mn": 41,
             "mx": 44
           },
@@ -130379,7 +129517,7 @@ overrides = {
         "Leafeon",
         "Weepinbell",
         "Gloom",
-        "Yanma",
+        "Swadloon",
         "Unown"
       ],
       "grass": {
@@ -130429,114 +129567,34 @@ overrides = {
             "mx": 38
           },
           {
-            "s": "Yanma",
+            "s": "Swadloon",
             "mn": 35,
             "mx": 38
           },
           {
-            "s": "Yanma",
+            "s": "Swadloon",
             "mn": 35,
             "mx": 38
           },
           {
-            "s": "Yanma",
+            "s": "Swadloon",
             "mn": 35,
             "mx": 38
           },
           {
-            "s": "Yanma",
+            "s": "Swadloon",
             "mn": 35,
             "mx": 38
           },
           {
-            "s": "Yanma",
+            "s": "Swadloon",
             "mn": 35,
             "mx": 38
           },
           {
-            "s": "Yanma",
+            "s": "Swadloon",
             "mn": 35,
             "mx": 38
-          }
-        ],
-        "name": "Spring Grass"
-      },
-      "winter_grass": {
-        "name": "Winter Grass",
-        "rates": [
-          20,
-          20,
-          10,
-          10,
-          10,
-          10,
-          5,
-          5,
-          4,
-          4,
-          1,
-          1
-        ],
-        "encs": [
-          {
-            "s": "Cottonee",
-            "mn": 39,
-            "mx": 42
-          },
-          {
-            "s": "Leafeon",
-            "mn": 39,
-            "mx": 42
-          },
-          {
-            "s": "Weepinbell",
-            "mn": 39,
-            "mx": 42
-          },
-          {
-            "s": "Weepinbell",
-            "mn": 39,
-            "mx": 42
-          },
-          {
-            "s": "Gloom",
-            "mn": 39,
-            "mx": 42
-          },
-          {
-            "s": "Gloom",
-            "mn": 39,
-            "mx": 42
-          },
-          {
-            "s": "Yanma",
-            "mn": 39,
-            "mx": 42
-          },
-          {
-            "s": "Yanma",
-            "mn": 39,
-            "mx": 42
-          },
-          {
-            "s": "Yanma",
-            "mn": 39,
-            "mx": 42
-          },
-          {
-            "s": "Yanma",
-            "mn": 39,
-            "mx": 42
-          },
-          {
-            "s": "Yanma",
-            "mn": 39,
-            "mx": 42
-          },
-          {
-            "s": "Yanma",
-            "mn": 39,
-            "mx": 42
           }
         ]
       },
@@ -130587,32 +129645,32 @@ overrides = {
             "mx": 42
           },
           {
-            "s": "Yanma",
+            "s": "Swadloon",
             "mn": 39,
             "mx": 42
           },
           {
-            "s": "Yanma",
+            "s": "Swadloon",
             "mn": 39,
             "mx": 42
           },
           {
-            "s": "Yanma",
+            "s": "Swadloon",
             "mn": 39,
             "mx": 42
           },
           {
-            "s": "Yanma",
+            "s": "Swadloon",
             "mn": 39,
             "mx": 42
           },
           {
-            "s": "Yanma",
+            "s": "Swadloon",
             "mn": 39,
             "mx": 42
           },
           {
-            "s": "Yanma",
+            "s": "Swadloon",
             "mn": 39,
             "mx": 42
           }
@@ -130703,7 +129761,7 @@ overrides = {
         "Girafarig",
         "Lopunny",
         "Burmy",
-        "Skuntank",
+        "Tranquill",
         "Unown",
         "Feebas",
         "Luvdisc",
@@ -130747,12 +129805,12 @@ overrides = {
             "mx": 37
           },
           {
-            "s": "Skuntank",
+            "s": "Tranquill",
             "mn": 34,
             "mx": 37
           },
           {
-            "s": "Skuntank",
+            "s": "Tranquill",
             "mn": 34,
             "mx": 37
           },
@@ -130772,7 +129830,7 @@ overrides = {
             "mx": 37
           },
           {
-            "s": "Skuntank",
+            "s": "Tranquill",
             "mn": 34,
             "mx": 37
           },
@@ -130782,7 +129840,7 @@ overrides = {
             "mx": 37
           },
           {
-            "s": "Skuntank",
+            "s": "Tranquill",
             "mn": 34,
             "mx": 37
           }
@@ -130815,12 +129873,12 @@ overrides = {
             "mx": 41
           },
           {
-            "s": "Skuntank",
+            "s": "Tranquill",
             "mn": 38,
             "mx": 41
           },
           {
-            "s": "Skuntank",
+            "s": "Tranquill",
             "mn": 38,
             "mx": 41
           },
@@ -130845,7 +129903,7 @@ overrides = {
             "mx": 41
           },
           {
-            "s": "Skuntank",
+            "s": "Tranquill",
             "mn": 38,
             "mx": 41
           },
@@ -130855,7 +129913,7 @@ overrides = {
             "mx": 41
           },
           {
-            "s": "Skuntank",
+            "s": "Tranquill",
             "mn": 38,
             "mx": 41
           },
@@ -131112,6 +130170,7 @@ overrides = {
         "Kingler",
         "Noctowl",
         "Floatzel",
+        "Pelipper",
         "Unown",
         "Feebas",
         "Goldeen",
@@ -131165,32 +130224,32 @@ overrides = {
             "mx": 36
           },
           {
-            "s": "Crawdaunt",
+            "s": "Pelipper",
             "mn": 33,
             "mx": 36
           },
           {
-            "s": "Kingler",
+            "s": "Pelipper",
             "mn": 33,
             "mx": 36
           },
           {
-            "s": "Noctowl",
+            "s": "Pelipper",
             "mn": 33,
             "mx": 36
           },
           {
-            "s": "Floatzel",
+            "s": "Pelipper",
             "mn": 33,
             "mx": 36
           },
           {
-            "s": "Noctowl",
+            "s": "Pelipper",
             "mn": 33,
             "mx": 36
           },
           {
-            "s": "Floatzel",
+            "s": "Pelipper",
             "mn": 33,
             "mx": 36
           }
@@ -131214,7 +130273,7 @@ overrides = {
         "encs": [
           {
             "s": "Crawdaunt",
-            "mn": 38,
+            "mn": 37,
             "mx": 40
           },
           {
@@ -131234,42 +130293,42 @@ overrides = {
           },
           {
             "s": "Floatzel",
-            "mn": 38,
-            "mx": 40
-          },
-          {
-            "s": "Floatzel",
-            "mn": 38,
-            "mx": 40
-          },
-          {
-            "s": "Crawdaunt",
-            "mn": 38,
-            "mx": 40
-          },
-          {
-            "s": "Kingler",
-            "mn": 37,
-            "mx": 40
-          },
-          {
-            "s": "Noctowl",
             "mn": 37,
             "mx": 40
           },
           {
             "s": "Floatzel",
-            "mn": 38,
-            "mx": 40
-          },
-          {
-            "s": "Noctowl",
             "mn": 37,
             "mx": 40
           },
           {
-            "s": "Floatzel",
-            "mn": 38,
+            "s": "Pelipper",
+            "mn": 37,
+            "mx": 40
+          },
+          {
+            "s": "Pelipper",
+            "mn": 37,
+            "mx": 40
+          },
+          {
+            "s": "Pelipper",
+            "mn": 37,
+            "mx": 40
+          },
+          {
+            "s": "Pelipper",
+            "mn": 37,
+            "mx": 40
+          },
+          {
+            "s": "Pelipper",
+            "mn": 37,
+            "mx": 40
+          },
+          {
+            "s": "Pelipper",
+            "mn": 37,
             "mx": 40
           }
         ]
@@ -131504,6 +130563,7 @@ overrides = {
         "Granbull",
         "Panpour",
         "Pansear",
+        "Cinccino",
         "Unown",
         "Feebas",
         "Goldeen",
@@ -131557,32 +130617,32 @@ overrides = {
             "mx": 36
           },
           {
-            "s": "Pansage",
+            "s": "Cinccino",
             "mn": 32,
             "mx": 36
           },
           {
-            "s": "Granbull",
+            "s": "Cinccino",
             "mn": 32,
             "mx": 36
           },
           {
-            "s": "Panpour",
+            "s": "Cinccino",
             "mn": 32,
             "mx": 36
           },
           {
-            "s": "Pansear",
+            "s": "Cinccino",
             "mn": 32,
             "mx": 36
           },
           {
-            "s": "Panpour",
+            "s": "Cinccino",
             "mn": 32,
             "mx": 36
           },
           {
-            "s": "Pansear",
+            "s": "Cinccino",
             "mn": 32,
             "mx": 36
           }
@@ -131635,32 +130695,32 @@ overrides = {
             "mx": 40
           },
           {
-            "s": "Pansear",
+            "s": "Cinccino",
             "mn": 37,
             "mx": 40
           },
           {
-            "s": "Granbull",
+            "s": "Cinccino",
             "mn": 37,
             "mx": 40
           },
           {
-            "s": "Pansage",
+            "s": "Cinccino",
             "mn": 37,
             "mx": 40
           },
           {
-            "s": "Panpour",
+            "s": "Cinccino",
             "mn": 37,
             "mx": 40
           },
           {
-            "s": "Pansage",
+            "s": "Cinccino",
             "mn": 37,
             "mx": 40
           },
           {
-            "s": "Panpour",
+            "s": "Cinccino",
             "mn": 37,
             "mx": 40
           }
@@ -132107,7 +131167,6 @@ overrides = {
       "wilds": [
         "Sunkern",
         "Illumise",
-        "Gothita",
         "Volbeat",
         "Unown"
       ],
@@ -132138,12 +131197,12 @@ overrides = {
             "mx": 24
           },
           {
-            "s": "Gothita",
+            "s": "Sunkern",
             "mn": 21,
             "mx": 24
           },
           {
-            "s": "Gothita",
+            "s": "Illumise",
             "mn": 23,
             "mx": 24
           },
@@ -132157,7 +131216,7 @@ overrides = {
             "mn": 24
           },
           {
-            "s": "Gothita",
+            "s": "Illumise",
             "mn": 22,
             "mx": 24
           },
@@ -132167,12 +131226,12 @@ overrides = {
             "mx": 24
           },
           {
-            "s": "Illumise",
+            "s": "Volbeat",
             "mn": 23,
             "mx": 24
           },
           {
-            "s": "Sunkern",
+            "s": "Volbeat",
             "mn": 23,
             "mx": 24
           },
@@ -132181,7 +131240,7 @@ overrides = {
             "mn": 24
           },
           {
-            "s": "Illumise",
+            "s": "Volbeat",
             "mn": 24
           }
         ]
@@ -132213,51 +131272,54 @@ overrides = {
             "mx": 26
           },
           {
-            "s": "Gothita",
+            "s": "Sunkern",
             "mn": 23,
             "mx": 26
           },
           {
-            "s": "Gothita",
-            "mn": 25,
+            "s": "Illumise",
+            "mn": 23,
             "mx": 26
           },
           {
             "s": "Volbeat",
-            "mn": 24,
+            "mn": 23,
             "mx": 26
           },
           {
             "s": "Volbeat",
-            "mn": 26
+            "mn": 23,
+            "mx": 26
+          },
+          {
+            "s": "Illumise",
+            "mn": 23,
+            "mx": 26
+          },
+          {
+            "s": "Volbeat",
+            "mn": 23,
+            "mx": 26
+          },
+          {
+            "s": "Volbeat",
+            "mn": 23,
+            "mx": 26
+          },
+          {
+            "s": "Volbeat",
+            "mn": 23,
+            "mx": 26
           },
           {
             "s": "Sunkern",
-            "mn": 24,
+            "mn": 23,
             "mx": 26
           },
           {
             "s": "Volbeat",
-            "mn": 24,
+            "mn": 23,
             "mx": 26
-          },
-          {
-            "s": "Illumise",
-            "mn": 25,
-            "mx": 26
-          },
-          {
-            "s": "Gothita",
-            "mn": 25,
-            "mx": 26
-          },
-          {
-            "s": "Gothita",
-            "mn": 26
-          },
-          {
-            "s": "Illumise",
-            "mn": 26
           }
         ]
       },
@@ -133726,11 +132788,12 @@ overrides = {
     "route22": {
       "name": "Route 22",
       "wilds": [
-        "Pidgeot",
+        "Skuntank",
         "Absol",
         "Electabuzz",
         "Drifblim",
         "Unfezant",
+        "Pidgeot",
         "Unown",
         "Feebas",
         "Goldeen",
@@ -133754,7 +132817,7 @@ overrides = {
         ],
         "encs": [
           {
-            "s": "Pidgeot",
+            "s": "Skuntank",
             "mn": 39,
             "mx": 42
           },
@@ -134852,7 +133915,7 @@ overrides = {
       "name": "Route 21",
       "wilds": [
         "Mantyke",
-        "Basculin",
+        "Wailmer",
         "Luvdisc",
         "Remoraid",
         "Octillery"
@@ -134872,23 +133935,23 @@ overrides = {
             "mx": 45
           },
           {
-            "s": "Basculin",
+            "s": "Wailmer",
             "mn": 30,
             "mx": 45
           },
           {
-            "s": "Basculin",
-            "mn": 35,
+            "s": "Wailmer",
+            "mn": 30,
             "mx": 45
           },
           {
-            "s": "Basculin",
-            "mn": 35,
+            "s": "Wailmer",
+            "mn": 30,
             "mx": 45
           },
           {
-            "s": "Basculin",
-            "mn": 35,
+            "s": "Wailmer",
+            "mn": 30,
             "mx": 45
           }
         ]
@@ -134903,7 +133966,7 @@ overrides = {
         ],
         "encs": [
           {
-            "s": "Basculin",
+            "s": "Wailmer",
             "mn": 30,
             "mx": 45
           },
@@ -134914,17 +133977,17 @@ overrides = {
           },
           {
             "s": "Mantyke",
-            "mn": 35,
+            "mn": 30,
             "mx": 45
           },
           {
             "s": "Mantyke",
-            "mn": 35,
+            "mn": 30,
             "mx": 45
           },
           {
             "s": "Mantyke",
-            "mn": 35,
+            "mn": 30,
             "mx": 45
           }
         ]
@@ -134941,7 +134004,7 @@ overrides = {
           {
             "s": "Luvdisc",
             "mn": 40,
-            "mx": 60
+            "mx": 70
           },
           {
             "s": "Remoraid",
@@ -134950,17 +134013,17 @@ overrides = {
           },
           {
             "s": "Luvdisc",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           },
           {
             "s": "Luvdisc",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           },
           {
             "s": "Luvdisc",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           }
         ]
@@ -134977,7 +134040,7 @@ overrides = {
           {
             "s": "Remoraid",
             "mn": 40,
-            "mx": 60
+            "mx": 70
           },
           {
             "s": "Luvdisc",
@@ -134986,7 +134049,7 @@ overrides = {
           },
           {
             "s": "Remoraid",
-            "mn": 50,
+            "mn": 40,
             "mx": 70
           },
           {
@@ -135610,7 +134673,7 @@ overrides = {
     },
     "hpup": {
       "name": "HP Up",
-      "desc": "A nutritious drink for Pokémon. It raises the base HP of a single Pokémon.",
+      "desc": "Useless. Sell it?",
       "location": "Sold at SM9 Top Left Cashier",
       "marts": [
         "SM9 Top Left Cashier"
@@ -135618,7 +134681,7 @@ overrides = {
     },
     "protein": {
       "name": "Protein",
-      "desc": "A nutritious drink for Pokémon. It raises the base Attack stat of a single Pokémon.",
+      "desc": "Useless. Sell it?",
       "location": "Reward from Linebacker Jonah - Nimbasa City, Reward from Linebacker Dan - Nimbasa City, Reward from Linebacker Bob - Nimbasa City, Sold at SM9 Top Left Cashier",
       "rewards": [
         "Linebacker Jonah - Nimbasa City",
@@ -135631,7 +134694,7 @@ overrides = {
     },
     "iron": {
       "name": "Iron",
-      "desc": "A nutritious drink for Pokémon. It raises the base Defense stat of a single Pokémon.",
+      "desc": "Useless. Sell it?",
       "location": "Reward from Infielder Todd - Nimbasa City, Reward from Infielder Alex - Nimbasa City, Reward from Infielder Connor - Nimbasa City, Sold at SM9 Top Left Cashier",
       "rewards": [
         "Infielder Todd - Nimbasa City",
@@ -135644,7 +134707,7 @@ overrides = {
     },
     "carbos": {
       "name": "Carbos",
-      "desc": "A nutritious drink for Pokémon. It raises the base Speed stat of a single Pokémon.",
+      "desc": "Useless. Sell it?",
       "location": "Reward from Striker Marco - Nimbasa City, Reward from Striker Tony - Nimbasa City, Reward from Striker Roberto - Nimbasa City, Sold at SM9 Top Left Cashier",
       "rewards": [
         "Striker Marco - Nimbasa City",
@@ -135657,7 +134720,7 @@ overrides = {
     },
     "calcium": {
       "name": "Calcium",
-      "desc": "A nutritious drink for Pokémon. It raises the base Sp. Atk (Special Attack) stat of a single Pokémon.",
+      "desc": "Useless. Sell it?",
       "location": "Reward from Hoopster Lamarcus - Nimbasa City, Reward from Hoopster Bobby - Nimbasa City, Reward from Hoopster John - Nimbasa City, Sold at SM9 Top Left Cashier",
       "rewards": [
         "Hoopster Lamarcus - Nimbasa City",
@@ -135699,7 +134762,7 @@ overrides = {
     },
     "zinc": {
       "name": "Zinc",
-      "desc": "A nutritious drink for Pokémon. It raises the base Sp. Def (Special Defense) stat of a single Pokémon.",
+      "desc": "Useless. Sell it?",
       "location": "Reward from Smasher Mari - Nimbasa City, Reward from Smasher Elena - Nimbasa City, Reward from Smasher Aspen - Nimbasa City, Sold at SM9 Top Left Cashier",
       "rewards": [
         "Smasher Mari - Nimbasa City",
@@ -135880,19 +134943,16 @@ overrides = {
     "superrepel": {
       "name": "Super Repel",
       "desc": "An item that prevents weak wild Pokémon from appearing for 200 steps after its use.",
-      "location": "Sold at Stock 3+Badges, Sold at Stock 5+Badges, Sold at Stock 7+Badges, Sold at Stock 8+Badges, Sold at SM9 Bottom Section",
+      "location": "Sold at Stock 5+Badges, Sold at SM9 Bottom Section",
       "marts": [
-        "Stock 3+Badges",
         "Stock 5+Badges",
-        "Stock 7+Badges",
-        "Stock 8+Badges",
         "SM9 Bottom Section"
       ]
     },
     "maxrepel": {
       "name": "Max Repel",
       "desc": "An item that prevents weak wild Pokémon from appearing for 250 steps after its use.",
-      "location": "Reward from Pkmn Ranger Alain, Reward from Pkmn Ranger Heidi, Reward from Backpacker Patty, Reward from Backpacker Alexander, Sold at Stock 5+Badges, Sold at Stock 7+Badges, Sold at Stock 8+Badges, Sold at SM9 Bottom Section",
+      "location": "Reward from Pkmn Ranger Alain, Reward from Pkmn Ranger Heidi, Reward from Backpacker Patty, Reward from Backpacker Alexander, Sold at Stock 1+Badges, Sold at Stock 3+Badges, Sold at Stock 5+Badges, Sold at Stock 7+Badges, Sold at Stock 8+Badges, Sold at SM9 Bottom Section",
       "rewards": [
         "Pkmn Ranger Alain",
         "Pkmn Ranger Heidi",
@@ -135900,6 +134960,8 @@ overrides = {
         "Backpacker Alexander"
       ],
       "marts": [
+        "Stock 1+Badges",
+        "Stock 3+Badges",
         "Stock 5+Badges",
         "Stock 7+Badges",
         "Stock 8+Badges",
@@ -135922,9 +134984,8 @@ overrides = {
     "repel": {
       "name": "Repel",
       "desc": "An item that prevents weak wild Pokémon from appearing for 100 steps after its use.",
-      "location": "Sold at Stock 1+Badges, Sold at Stock 3+Badges, Sold at Stock 5+Badges, Sold at Stock 7+Badges, Sold at Stock 8+Badges, Sold at SM9 Bottom Section",
+      "location": "Sold at Stock 3+Badges, Sold at Stock 5+Badges, Sold at Stock 7+Badges, Sold at Stock 8+Badges, Sold at SM9 Bottom Section",
       "marts": [
-        "Stock 1+Badges",
         "Stock 3+Badges",
         "Stock 5+Badges",
         "Stock 7+Badges",
@@ -136526,7 +135587,7 @@ overrides = {
     "persimberry": {
       "name": "Persim Berry",
       "desc": "If held by a Pokémon, it recovers from confusion.",
-      "location": "Wild held by Girafarig, Wild held by Spoink, Wild held by Grumpig, Wild held by Kecleon, Wild held by Gothita, Wild held by Gothorita, Wild held by Gothitelle, Wild held by Solosis, Wild held by Duosion, Wild held by Reuniclus, Reward from Pkmn Ranger Johan - Seaside Cave, Reward from Pkmn Ranger Mikiko - Seaside Cave, Reward from Pkmn Ranger Lewis - Reversal Mountain Cave, Reward from Pkmn Ranger Eliza - Reversal Mountain Cave",
+      "location": "Wild held by Girafarig, Wild held by Spoink, Wild held by Grumpig, Wild held by Kecleon, Wild held by Gothita, Wild held by Gothorita, Wild held by Gothitelle, Wild held by Solosis, Wild held by Duosion, Wild held by Reuniclus, Reward from Pkmn Ranger Johan - Seaside Cave, Reward from Pkmn Ranger Mikiko - Seaside Cave, Reward from Pkmn Ranger Lewis - Reversal Mountain Cave, Reward from Pkmn Ranger Eliza - Reversal Mountain Cave, Sold at Castelia City Upper Cashier",
       "rewards": [
         "Pkmn Ranger Johan - Seaside Cave",
         "Pkmn Ranger Mikiko - Seaside Cave",
@@ -136544,6 +135605,9 @@ overrides = {
         "Solosis",
         "Duosion",
         "Reuniclus"
+      ],
+      "marts": [
+        "Castelia City Upper Cashier"
       ]
     },
     "lumberry": {
@@ -137036,10 +136100,13 @@ overrides = {
     "smokeball": {
       "name": "Smoke Ball",
       "desc": "An item to be held by a Pokémon. It enables the holder to flee from any wild Pokémon without fail.",
-      "location": "Wild held by Koffing, Wild held by Weezing",
+      "location": "Wild held by Koffing, Wild held by Weezing, Sold at Castelia City Upper Cashier",
       "wilds": [
         "Koffing",
         "Weezing"
+      ],
+      "marts": [
+        "Castelia City Upper Cashier"
       ]
     },
     "everstone": {
@@ -137221,11 +136288,12 @@ overrides = {
     "nevermeltice": {
       "name": "NeverMeltIce",
       "desc": "An item to be held by a Pokémon. It is a piece of ice that repels heat and boosts Ice-type moves.",
-      "location": "Wild held by Snover, Wild held by Abomasnow, Wild held by Cryogonal",
+      "location": "Wild held by Snover, Wild held by Abomasnow, Wild held by Cryogonal, Wild held by Kyurem-White",
       "wilds": [
         "Snover",
         "Abomasnow",
-        "Cryogonal"
+        "Cryogonal",
+        "Kyurem-White"
       ]
     },
     "spelltag": {
@@ -137820,7 +136888,7 @@ overrides = {
     },
     "tm10": {
       "name": "TM10",
-      "desc": "A unique attack that varies in type and intensity depending on the Pokémon using it.",
+      "desc": "The user goes to sleep for two turns. Heals HP and any status problem..",
       "location": "Sold at Mistralton City TM Dept, Sold at SM9 Middle Right Cashier",
       "marts": [
         "Mistralton City TM Dept",
@@ -137900,7 +136968,7 @@ overrides = {
     },
     "tm21": {
       "name": "TM21",
-      "desc": "A full-power attack that grows more powerful the less the user likes its Trainer.",
+      "desc": "45 Base Power bop enjoy.",
       "location": ""
     },
     "tm22": {
@@ -137942,7 +137010,7 @@ overrides = {
     },
     "tm27": {
       "name": "TM27",
-      "desc": "A full-power attack that grows more powerful the more the user likes its Trainer.",
+      "desc": "102 Base Power bop enjoy.",
       "location": "Sold at Victory Road Upper 2",
       "marts": [
         "Victory Road Upper 2"
@@ -137973,7 +137041,7 @@ overrides = {
     },
     "tm32": {
       "name": "TM32",
-      "desc": "By moving rapidly, the user makes illusory copies of itself to raise its evasiveness.",
+      "desc": "Attacks with a secret power. Its added effects vary on the environment.",
       "location": "Sold at Mistralton City TM Dept",
       "marts": [
         "Mistralton City TM Dept"
@@ -138054,7 +137122,7 @@ overrides = {
     },
     "tm44": {
       "name": "TM44",
-      "desc": "The user goes to sleep for two turns. It fully restores the user's HP and heals any status problem.",
+      "desc": "A unique attack that varies in type and intensity depending on the Pokémon using it.",
       "location": ""
     },
     "tm45": {
@@ -138064,7 +137132,7 @@ overrides = {
     },
     "tm46": {
       "name": "TM46",
-      "desc": "The user attacks and steals the target's held item simultaneously. It can't steal if the user holds an item.",
+      "desc": "Double Base Power if foe switches.",
       "location": ""
     },
     "tm47": {
@@ -138524,8 +137592,15 @@ overrides = {
     },
     "azureflute": {
       "name": "Azure Flute",
-      "desc": "A flute that puts out echoing sounds that do not seem to be of this world. It is unknown who made it.",
-      "location": ""
+      "desc": "Fully restores HP, PP Heals Status. Single use.",
+      "location": "Sold at Stock 1+Badges, Sold at Stock 3+Badges, Sold at Stock 5+Badges, Sold at Stock 7+Badges, Sold at Stock 8+Badges",
+      "marts": [
+        "Stock 1+Badges",
+        "Stock 3+Badges",
+        "Stock 5+Badges",
+        "Stock 7+Badges",
+        "Stock 8+Badges"
+      ]
     },
     "ssticket": {
       "name": "S.S. Ticket",
@@ -139132,37 +138207,37 @@ overrides = {
     },
     "healthwing": {
       "name": "Health Wing",
-      "desc": "An item for use on a Pokémon. It slightly increases the base HP of a single Pokémon.",
+      "desc": "Useless.",
       "location": ""
     },
     "musclewing": {
       "name": "Muscle Wing",
-      "desc": "An item for use on a Pokémon. It slightly increases the base Attack stat of a single Pokémon.",
+      "desc": "Useless.",
       "location": ""
     },
     "resistwing": {
       "name": "Resist Wing",
-      "desc": "An item for use on a Pokémon. It slightly increases the base Defense stat of a single Pokémon.",
+      "desc": "Useless.",
       "location": ""
     },
     "geniuswing": {
       "name": "Genius Wing",
-      "desc": "An item for use on a Pokémon. It slightly increases the base Sp. Atk stat of a single Pokémon.",
+      "desc": "Useless.",
       "location": ""
     },
     "cleverwing": {
       "name": "Clever Wing",
-      "desc": "An item for use on a Pokémon. It slightly increases the base Sp. Def stat of a single Pokémon.",
+      "desc": "Useless.",
       "location": ""
     },
     "swiftwing": {
       "name": "Swift Wing",
-      "desc": "An item for use on a Pokémon. It slightly increases the base Speed stat of a single Pokémon.",
+      "desc": "Useless.",
       "location": ""
     },
     "prettywing": {
       "name": "Pretty Wing",
-      "desc": "Though this feather is beautiful, it's just a regular feather and has no effect on Pokémon.",
+      "desc": "Useless.",
       "location": ""
     },
     "coverfossil": {
