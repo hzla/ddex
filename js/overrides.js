@@ -2374,7 +2374,7 @@ async function loadRequestedGameOverrides(gameName) {
   const sourceGameName = normalizeGameSourceKey(gameName);
   if (!sourceGameName) return false;
   const versionQuery = {
-    badem: "?v=1.0.8.3-full",
+    badem: "?v=1.0.9.1",
     hardlove: `?v=${HARDLOVE_OVERRIDE_VERSION}`,
     frd: `?v=${FRD_OVERRIDE_VERSION}`,
     platinumkaizo: `?v=${PLATINUM_KAIZO_OVERRIDE_VERSION}`,
