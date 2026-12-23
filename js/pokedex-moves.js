@@ -176,7 +176,7 @@ var PokedexMovePanel = PokedexResultPanel.extend({
     buf +=
       '<dl class="ppentry"><dt>PP:</dt> <dd>' +
       move.pp +
-      (move.pp > 1
+      (move.pp > 1 && currentOverrides?.hideMaxPp !== true
         ? ' <small class="minor">(max: ' + (8 / 5) * move.pp + ")</small>"
         : "") +
       "</dd>";
